@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1397" height="1381" viewBox="0 0 1397 1381" font-family="ui-monospace, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="1397" height="1461" viewBox="0 0 1397 1461" font-family="ui-monospace, monospace">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="24" y="18" font-size="13" fill="#31313a">editor-behaviour-rich — Éditeur de comportement — réactions et propriétés</text>
-<text x="24" y="1367" font-size="10" fill="#8a8a95">viewport 1920×900 · racine 1349×1305 · liseré orange = target ≠ current</text>
+<text x="24" y="1447" font-size="10" fill="#8a8a95">viewport 1920×900 · racine 1349×1385 · liseré orange = target ≠ current</text>
 <g transform="translate(24, 28)">
 <g data-node="behaviourRich.page" data-role="container" data-depth="0">
-<rect x="0.0" y="0.0" width="1349.0" height="1305.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<rect x="0.0" y="0.0" width="1349.0" height="1385.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.page — Misc</text>
-<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1349×1305</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1349×1385</text>
 <g data-node="behaviourRich.misc-2" data-role="control" data-depth="1">
 <rect x="8.0" y="0.0" width="1333.0" height="21.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.misc-2 — Misc</text>
@@ -318,7 +318,7 @@
 </g>
 </g>
 <g data-node="behaviourRich.columnsIsMultiline-2" data-role="container" data-depth="1">
-<rect x="15980.0" y="939.0" width="0.0" height="304.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<rect x="15980.0" y="939.0" width="0.0" height="383.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <g data-node="behaviourRich.columns" data-role="container" data-depth="2">
 <rect x="15980.0" y="939.0" width="0.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <g data-node="behaviourRich.reactives" data-role="text" data-depth="3">
@@ -392,88 +392,88 @@
 </g>
 </g>
 <g data-node="behaviourRich.columns-3" data-role="container" data-depth="2">
-<rect x="15980.0" y="1065.0" width="0.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<rect x="15980.0" y="1078.0" width="0.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <g data-node="behaviourRich.buttonIsRounded-5" data-role="control" data-depth="3">
-<rect x="15987.0" y="1065.0" width="110.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="15991.0" y="1078.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.bu</text>
-<text x="15991.0" y="1091.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">110×40</text>
+<rect x="15987.0" y="1078.0" width="110.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="15991.0" y="1091.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.bu</text>
+<text x="15991.0" y="1104.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">110×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRounded-6" data-role="control" data-depth="3">
-<rect x="16434.0" y="1065.0" width="148.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="16438.0" y="1078.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIsR</text>
-<text x="16438.0" y="1091.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">148×40</text>
+<rect x="16434.0" y="1078.0" width="148.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="16438.0" y="1091.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIsR</text>
+<text x="16438.0" y="1104.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">148×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall-3" data-role="control" data-depth="3">
-<rect x="16815.0" y="1073.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="16819.0" y="1086.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="16815.0" y="1086.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="16819.0" y="1099.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 <g data-node="behaviourRich.buttonIsRounded-7" data-role="control" data-depth="3">
-<rect x="17405.0" y="1065.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="17409.0" y="1078.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
-<text x="17409.0" y="1091.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="17405.0" y="1078.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17409.0" y="1091.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="17409.0" y="1104.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall-2" data-role="control" data-depth="3">
-<rect x="17701.0" y="1065.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="17705.0" y="1078.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="17701.0" y="1078.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17705.0" y="1091.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 </g>
 <g data-node="behaviourRich.columns-4" data-role="container" data-depth="2">
-<rect x="15980.0" y="1127.0" width="0.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<rect x="15980.0" y="1166.0" width="0.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <g data-node="behaviourRich.buttonIsRounded-8" data-role="control" data-depth="3">
-<rect x="15987.0" y="1127.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="15991.0" y="1140.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
-<text x="15991.0" y="1153.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="15987.0" y="1166.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="15991.0" y="1179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="15991.0" y="1192.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRounded-9" data-role="control" data-depth="3">
-<rect x="16444.0" y="1127.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="16448.0" y="1140.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
-<text x="16448.0" y="1153.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="16444.0" y="1166.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="16448.0" y="1179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="16448.0" y="1192.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall-4" data-role="control" data-depth="3">
-<rect x="16797.0" y="1135.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="16801.0" y="1148.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="16797.0" y="1174.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="16801.0" y="1187.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 <g data-node="behaviourRich.buttonIsRounded-10" data-role="control" data-depth="3">
-<rect x="17387.0" y="1127.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="17391.0" y="1140.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
-<text x="17391.0" y="1153.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="17387.0" y="1166.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17391.0" y="1179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="17391.0" y="1192.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall-3" data-role="control" data-depth="3">
-<rect x="17683.0" y="1127.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="17687.0" y="1140.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="17683.0" y="1166.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17687.0" y="1179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 </g>
 <g data-node="behaviourRich.columns-5" data-role="container" data-depth="2">
-<rect x="15980.0" y="1189.0" width="0.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<rect x="15980.0" y="1255.0" width="0.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <g data-node="behaviourRich.buttonIsRounded-11" data-role="control" data-depth="3">
-<rect x="15987.0" y="1189.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="15991.0" y="1202.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
-<text x="15991.0" y="1215.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="15987.0" y="1255.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="15991.0" y="1268.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="15991.0" y="1281.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRounded-12" data-role="control" data-depth="3">
-<rect x="16444.0" y="1189.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="16448.0" y="1202.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
-<text x="16448.0" y="1215.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="16444.0" y="1255.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="16448.0" y="1268.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="16448.0" y="1281.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall-5" data-role="control" data-depth="3">
-<rect x="16797.0" y="1197.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="16801.0" y="1210.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="16797.0" y="1263.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="16801.0" y="1276.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 <g data-node="behaviourRich.buttonIsRounded-13" data-role="control" data-depth="3">
-<rect x="17387.0" y="1189.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="17391.0" y="1202.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
-<text x="17391.0" y="1215.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="17387.0" y="1255.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17391.0" y="1268.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="17391.0" y="1281.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall-4" data-role="control" data-depth="3">
-<rect x="17683.0" y="1189.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="17687.0" y="1202.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="17683.0" y="1255.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17687.0" y="1268.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 </g>
 </g>
 <g data-node="behaviourRich.thePropertiesColumnChoosesAPropert" data-role="text" data-depth="1">
-<rect x="15988.0" y="1259.0" width="1333.0" height="38.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="15992.0" y="1272.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.thePropertiesColumnChoosesAPropert — The Properties column chooses a property, an operation (copy, transfer, exchange, add, sub) and the source reactive; the destination is the product of the line. The ope</text>
-<text x="15992.0" y="1285.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1333×38</text>
+<rect x="15988.0" y="1339.0" width="1333.0" height="38.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="15992.0" y="1352.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.thePropertiesColumnChoosesAPropert — The Properties column chooses a property, an operation (copy, transfer, exchange, add, sub) and the source reactive; the destination is the product of the line. The ope</text>
+<text x="15992.0" y="1365.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1333×38</text>
 </g>
 </g>
 </g></svg>

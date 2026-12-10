@@ -24,7 +24,7 @@ root:
     padding: { current: '0px 8px 8px', target: '0px 8px 8px' }
     size:
       width: { current: 719px, target: 719px, rule: fixed }
-      height: { current: 1343px, target: 1343px, rule: fixed }
+      height: { current: 1423px, target: 1423px, rule: fixed }
   style:
     background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
     border: { radius: { current: '0px 6px 6px', target: '0px 6px 6px' } }
@@ -1492,7 +1492,7 @@ root:
         margin: { current: '-8px -8px 16px', target: '-8px -8px 16px' }
         size:
           width: { current: 719px, target: 719px, rule: fill }
-          height: { current: 304px, target: 304px, rule: fixed }
+          height: { current: 383px, target: 383px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
@@ -1837,14 +1837,14 @@ root:
           layout:
             display: { current: flex, target: flex }
             direction: { current: row, target: row }
-            margin: { current: '-8px', target: '-8px' }
+            margin: { current: '8px -8px 5.6px', target: '8px -8px 5.6px' }
             size:
               width: { current: 719px, target: 719px, rule: fill }
               height: { current: 54px, target: 54px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 0px, y: 126px }
+            offset: { x: 0px, y: 139px }
             snap: { grid: 1px }
           children:
             - id: behaviourRich.buttonIsRounded-5
@@ -1951,14 +1951,14 @@ root:
           layout:
             display: { current: flex, target: flex }
             direction: { current: row, target: row }
-            margin: { current: '-8px', target: '-8px' }
+            margin: { current: '8px -8px 5.6px', target: '8px -8px 5.6px' }
             size:
               width: { current: 719px, target: 719px, rule: fill }
               height: { current: 54px, target: 54px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 0px, y: 188px }
+            offset: { x: 0px, y: 227px }
             snap: { grid: 1px }
           children:
             - id: behaviourRich.buttonIsRounded-8
@@ -2065,14 +2065,14 @@ root:
           layout:
             display: { current: flex, target: flex }
             direction: { current: row, target: row }
-            margin: { current: '-8px', target: '-8px' }
+            margin: { current: '8px -8px 5.6px', target: '8px -8px 5.6px' }
             size:
               width: { current: 719px, target: 719px, rule: fill }
               height: { current: 54px, target: 54px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 0px, y: 250px }
+            offset: { x: 0px, y: 316px }
             snap: { grid: 1px }
           children:
             - id: behaviourRich.buttonIsRounded-11
@@ -2184,7 +2184,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 1259px }
+        offset: { x: 0px, y: 1339px }
         snap: { grid: 1px }
       text:
         key: 'The Properties column chooses a property, an operation (copy, transfer, exchange, add, sub) and the source reactive; the destination is the product of the line. The operation applies only when both agents declare the same property with the same type.'
