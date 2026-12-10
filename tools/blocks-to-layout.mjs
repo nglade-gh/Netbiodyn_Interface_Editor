@@ -232,13 +232,17 @@ function header(screen, viewport) {
 
 /* ------------------------------------------------------------------ programme */
 
-const wanted = process.argv[2];
+const args = process.argv.slice(2);
+const widthArg = args.find((arg) => /^\d{3,4}$/.test(arg));
+const wanted = args.find((arg) => arg !== widthArg);
+const BLOCK_DIR = widthArg ? path.join(BLOCKS, widthArg) : BLOCKS;
+const outName = (file) => (widthArg ? file.replace(/\.yaml$/, `@${widthArg}.yaml`) : file);
 let written = 0;
 for (const screen of SCREENS) {
   if (wanted && screen.key !== wanted) continue;
-  const blockFile = path.join(BLOCKS, `${screen.key}.json`);
+  const blockFile = path.join(BLOCK_DIR, `${screen.key}.json`);
   if (!fs.existsSync(blockFile)) {
-    console.warn(`! relevé absent : ${screen.key}`);
+    console.warn(`! relevé absent : ${screen.key}${widthArg ? ` @ ${widthArg}` : ""}`);
     continue;
   }
   const data = JSON.parse(fs.readFileSync(blockFile, "utf8"));
@@ -247,8 +251,9 @@ for (const screen of SCREENS) {
   const body = render(root, ctx, null, 0, false);
   body[0] = `id: ${screen.prefix}.page`;
   const lines = [...header(screen, data.viewport), "root:", ...body.map((line) => `  ${line}`), ""];
-  fs.writeFileSync(path.join(LAYOUTS, screen.file), lines.join("\n"));
-  console.log(`${screen.file} — ${countNodes(root)} nœuds`);
+  const target = path.join(LAYOUTS, outName(screen.file));
+  fs.writeFileSync(target, lines.join("\n"));
+  console.log(`${outName(screen.file)} — ${countNodes(root)} nœuds`);
   written++;
 }
 console.log(`${written} fichier(s) écrit(s)`);

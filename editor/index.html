@@ -231,10 +231,14 @@
 
       <h3>Fenêtre simulée</h3>
       <p>À la largeur du relevé (1280 px), la géométrie mesurée est rendue exactement. Aux autres
-      largeurs (1080, 1440, 1920 ou libre), la géométrie mesurée est abandonnée et la feuille de
-      style de l'application remet en page, chaque bloc étant borné à la largeur de la fenêtre :
-      on voit la déformation réelle de l'interface. L'aperçu est alors en <strong>lecture seule</strong>
-      — ni déplacement ni redimensionnement — et une note sous l'aperçu le rappelle.</p>
+      largeurs, l'éditeur cherche d'abord une <strong>variante mesurée</strong>
+      (<code>&lt;fichier&gt;@1080.yaml</code>, <code>@1440</code>, <code>@1920</code>) : c'est alors
+      le relevé réel de l'application à cette largeur. Simulation, Modèle et Paramètres ont leurs
+      trois variantes.</p>
+      <p>Faute de variante, la géométrie mesurée est abandonnée et la feuille de style de
+      l'application remet en page, chaque bloc borné à la largeur de la fenêtre. Dans les deux cas
+      l'aperçu est en <strong>lecture seule</strong> — ni déplacement ni redimensionnement — et une
+      note sous l'aperçu le rappelle.</p>
       <p>Au-dessus de l'aperçu, une règle graduée en pixels simulés : trait fin tous les 10 px,
       trait haut tous les 100 px avec la valeur, et marqueurs rouges aux quatre résolutions — plus
       la largeur libre dès qu'elle a été saisie. Le marqueur de la largeur courante est plus foncé.

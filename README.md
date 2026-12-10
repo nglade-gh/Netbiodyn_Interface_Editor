@@ -103,9 +103,10 @@ YAML → maquette.
   courbes, tables) — quels que soient les axes cochés ; quand « Style (css) » est décoché, ces zones
   sont en plus remplies de gris très clair. Les trois couleurs se règlent dans l'onglet **Réglages** ;
 - **fenêtre simulée** : à la largeur du relevé (1280), la géométrie mesurée est exacte ; aux autres
-  largeurs (1080 / 1440 / 1920 / libre), la géométrie mesurée est abandonnée et la feuille de style
-  de l'application remet en page, largeur bornée à la fenêtre. L'aperçu est alors en lecture seule
-  (ni déplacement ni redimensionnement) ; une note sous l'aperçu le rappelle ;
+  largeurs, l'éditeur charge la **variante mesurée** (`layouts/<nom>@1080.yaml`, `@1440`, `@1920`)
+  quand elle existe — Simulation, Modèle et Paramètres l'ont. Sans variante, la géométrie mesurée est
+  abandonnée au profit de la feuille de style, chaque bloc borné à la fenêtre. Dans les deux cas
+  l'aperçu est en lecture seule ; une note sous l'aperçu le rappelle ;
 - **règle** : au-dessus de l'aperçu, graduations tous les 10 px, hautes tous les 100 px avec la
   valeur, et marqueurs rouges aux quatre résolutions plus la largeur libre ; elle suit le
   défilement horizontal ;

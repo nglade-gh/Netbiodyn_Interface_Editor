@@ -1,0 +1,3042 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: model
+title: 'Onglet Modèle — structure et éditeur'
+notes: >
+  Espace de travail de l'onglet Modèle en mode normal : barre principale, en-tête d'édition, colonne de structure (agents, champs, comportements) et zone d'édition.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt
+  measured_at: 2026-12-09
+  viewport: [1080, 900]
+
+root:
+  id: model.page
+  role: container
+  title: 'columns is-multiline is-centered'
+  css: { tag: div, class: 'columns is-multiline is-centered' }
+  layout:
+    display: { current: flex, target: flex }
+    direction: { current: row, target: row }
+    wrap: { current: wrap, target: wrap }
+    justify: { current: center, target: center }
+    margin: { current: '-8px', target: '-8px' }
+    size:
+      width: { current: 1017px, target: 1017px, rule: fixed }
+      height: { current: 844px, target: 844px, rule: fixed }
+  children:
+    - id: model.level
+      role: widget
+      title: level
+      css: { tag: div, class: level }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        align: { current: center, target: center }
+        justify: { current: space-between, target: space-between }
+        size:
+          width: { current: 1001px, target: 1001px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 8px }
+        snap: { grid: 1px }
+      children:
+        - id: model.netbiodyn
+          role: widget
+          title: NetBioDyn
+          css: { tag: div, class: level-left }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            align: { current: center, target: center }
+            justify: { current: start, target: start }
+            size:
+              width: { current: 144px, target: 144px, rule: fixed }
+              height: { current: 28px, target: 28px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 6px }
+            snap: { grid: 1px }
+          text:
+            key: NetBioDyn
+            en: { current: NetBioDyn, target: NetBioDyn }
+            fr: { current: NetBioDyn, target: NetBioDyn }
+          children:
+            - id: model.netbiodyn-2
+              role: control
+              title: NetBioDyn
+              css: { tag: label, class: 'label is-large level-item tutorial-target' }
+              layout:
+                display: { current: flex, target: flex }
+                direction: { current: row, target: row }
+                align: { current: center, target: center }
+                justify: { current: center, target: center }
+                size:
+                  width: { current: 144px, target: 144px, rule: fill }
+                  height: { current: 28px, target: 28px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { radius: { current: 4px, target: 4px } }
+                font: { size: { current: 24px, target: 24px }, weight: { current: 700, target: 700 } }
+              text:
+                key: NetBioDyn
+                en: { current: NetBioDyn, target: NetBioDyn }
+                fr: { current: NetBioDyn, target: NetBioDyn }
+        - id: model.fieldIsGroupedIsGroupedMultiline
+          role: control
+          title: 'field is-grouped is-grouped-multiline'
+          css: { tag: div, class: 'field is-grouped is-grouped-multiline' }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            wrap: { current: wrap, target: wrap }
+            justify: { current: start, target: start }
+            margin: { current: '0px 0px -12px', target: '0px 0px -12px' }
+            size:
+              width: { current: 972px, target: 972px, rule: fixed }
+              height: { current: 52px, target: 52px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 144px, y: 0px }
+            snap: { grid: 1px }
+          children:
+            - id: model.buttonIsPrimary
+              role: control
+              title: 'button is-primary'
+              css: { tag: button, class: 'button is-primary', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 110px, target: 110px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(91, 75, 214)', target: 'rgb(91, 75, 214)' }
+                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: model.buttonIsPrimary-2
+              role: control
+              title: 'button is-primary'
+              css: { tag: button, class: 'button is-primary', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 141px, target: 141px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 121px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: model.fileInput
+              role: control
+              title: file-input
+              css: { tag: input, class: file-input, type: file }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 111px, target: 111px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 275px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                font: { size: { current: 13.3333px, target: 13.3333px } }
+            - id: model.buttonIsPrimary-3
+              role: control
+              title: 'button is-primary'
+              css: { tag: button, class: 'button is-primary', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 117px, target: 117px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 398px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: model.buttonIsSuccess
+              role: control
+              title: 'button is-success'
+              css: { tag: button, class: 'button is-success', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 112px, target: 112px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 526px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: model.buttonIsSuccess-2
+              role: control
+              title: 'button is-success'
+              css: { tag: button, class: 'button is-success', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 89px, target: 89px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 650px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: model.buttonIsSuccess-3
+              role: control
+              title: 'button is-success'
+              css: { tag: button, class: 'button is-success', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 100px, target: 100px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 752px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: model.buttonIsRoundedIsWarning
+              role: control
+              title: 'button is-rounded is-warning'
+              css: { tag: button, class: 'button is-rounded is-warning', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 20px', target: '7px 20px' }
+                size:
+                  width: { current: 48px, target: 48px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 864px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(255, 221, 87)', target: 'rgb(255, 221, 87)' }
+                color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+            - id: model.buttonIsRoundedIsWarning-2
+              role: control
+              title: 'button is-rounded is-warning'
+              css: { tag: button, class: 'button is-rounded is-warning', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 20px', target: '7px 20px' }
+                size:
+                  width: { current: 48px, target: 48px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 924px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(255, 221, 87)', target: 'rgb(255, 221, 87)' }
+                color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+        - id: model.expertMode
+          role: control
+          title: 'Expert Mode'
+          css: { tag: div, class: 'field level-item' }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            align: { current: center, target: center }
+            justify: { current: center, target: center }
+            size:
+              width: { current: 157px, target: 157px, rule: fixed }
+              height: { current: 22px, target: 22px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 1116px, y: 9px }
+            snap: { grid: 1px }
+          text:
+            key: 'Expert Mode'
+            en: { current: 'Expert Mode', target: 'Expert Mode' }
+            fr: { current: 'Mode Expert', target: 'Mode Expert' }
+          children:
+            - id: model.expertModeSwitch
+              role: control
+              title: 'switch is-primary is-rounded'
+              css: { tag: input, class: 'switch is-primary is-rounded', type: checkbox }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 13px, target: 13px, rule: fixed }
+                  height: { current: 13px, target: 13px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 72px, y: 5px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: model.columnIsFull
+      role: container
+      title: 'column is-full'
+      css: { tag: div, class: 'column is-full' }
+      layout:
+        display: { current: block, target: block }
+        padding: { current: 8px, target: 8px }
+        size:
+          width: { current: 1017px, target: 1017px, rule: fill }
+          height: { current: 788px, target: 788px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 56px }
+        snap: { grid: 1px }
+      children:
+        - id: model.fieldIsGrouped
+          role: control
+          title: 'field is-grouped'
+          css: { tag: div, class: 'field is-grouped' }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            justify: { current: start, target: start }
+            margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+            size:
+              width: { current: 1001px, target: 1001px, rule: fill }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          children:
+            - id: model.button
+              role: control
+              title: button
+              css: { tag: button, class: button, type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 198px, target: 198px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(224, 33, 138)', target: 'rgb(224, 33, 138)' }
+                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(224, 33, 138)', target: 'rgb(224, 33, 138)' }, radius: { current: 4px, target: 4px } }
+            - id: model.buttonIsDangerCentyTooltip
+              role: control
+              title: 'button is-danger centy-tooltip'
+              css: { tag: button, class: 'button is-danger centy-tooltip', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 40px, target: 40px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 210px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
+                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+        - id: model.columnsIsMultiline
+          role: container
+          title: 'columns is-multiline'
+          css: { tag: div, class: 'columns is-multiline' }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            wrap: { current: wrap, target: wrap }
+            margin: { current: '-8px', target: '-8px' }
+            size:
+              width: { current: 1001px, target: 1001px, rule: fill }
+              height: { current: 720px, target: 720px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 52px }
+            snap: { grid: 1px }
+          children:
+            - id: model.columnIs3
+              role: container
+              title: 'column is-3'
+              css: { tag: div, class: 'column is-3' }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: 8px, target: 8px }
+                size:
+                  width: { current: 250px, target: 250px, rule: fixed }
+                  height: { current: 720px, target: 720px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              children:
+                - id: model.fieldHasAddons
+                  role: control
+                  title: 'field has-addons'
+                  css: { tag: div, class: 'field has-addons' }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    justify: { current: start, target: start }
+                    margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+                    size:
+                      width: { current: 219px, target: 219px, rule: fixed }
+                      height: { current: 30px, target: 30px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 0px }
+                    snap: { grid: 1px }
+                  children:
+                    - id: model.inputIsSmallIsRounded
+                      role: control
+                      title: 'input is-small is-rounded'
+                      css: { tag: input, class: 'input is-small is-rounded', type: text }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: '5px 12.5px 5px 30px', target: '5px 12.5px 5px 30px' }
+                        size:
+                          width: { current: 184px, target: 184px, rule: fixed }
+                          height: { current: 30px, target: 30px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 0px, y: 0px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
+                        font: { size: { current: 12px, target: 12px } }
+                    - id: model.buttonIsRoundedIsSmall
+                      role: control
+                      title: 'button is-rounded is-small'
+                      css: { tag: button, class: 'button is-rounded is-small', type: submit }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: '5px 15px', target: '5px 15px' }
+                        size:
+                          width: { current: 36px, target: 36px, rule: fixed }
+                          height: { current: 30px, target: 30px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 183px, y: 0px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
+                        font: { size: { current: 12px, target: 12px } }
+                - id: model.levelIsMobile
+                  role: widget
+                  title: 'level is-mobile'
+                  css: { tag: div, class: 'level is-mobile' }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    align: { current: center, target: center }
+                    justify: { current: space-between, target: space-between }
+                    margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                    size:
+                      width: { current: 219px, target: 219px, rule: fixed }
+                      height: { current: 30px, target: 30px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 42px }
+                    snap: { grid: 1px }
+                  children:
+                    - id: model.agents
+                      role: text
+                      title: Agents
+                      css: { tag: h1, class: 'title is-4 level-item' }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: center, target: center }
+                        size:
+                          width: { current: 95px, target: 95px, rule: fixed }
+                          height: { current: 27px, target: 27px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 36px, y: 2px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        font: { size: { current: 24px, target: 24px }, weight: { current: 600, target: 600 } }
+                      text:
+                        key: Agents
+                        en: { current: Agents, target: Agents }
+                        fr: { current: Agents, target: Agents }
+                    - id: model.levelRight
+                      role: widget
+                      title: level-right
+                      css: { tag: div, class: level-right }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: end, target: end }
+                        size:
+                          width: { current: 84px, target: 84px, rule: fixed }
+                          height: { current: 30px, target: 30px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 135px, y: 0px }
+                        snap: { grid: 1px }
+                      children:
+                        - id: model.buttonIsRoundedIsSmallLevelItem
+                          role: control
+                          title: 'button is-rounded is-small level-item'
+                          css: { tag: button, class: 'button is-rounded is-small level-item', type: submit }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            padding: { current: '5px 15px', target: '5px 15px' }
+                            margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                            size:
+                              width: { current: 36px, target: 36px, rule: fixed }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+                            font: { size: { current: 12px, target: 12px } }
+                        - id: model.buttonIsRoundedIsPrimaryIsSmallLev
+                          role: control
+                          title: 'button is-rounded is-primary is-small level-item'
+                          css: { tag: button, class: 'button is-rounded is-primary is-small level-item', type: submit }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            padding: { current: '5px 15px', target: '5px 15px' }
+                            size:
+                              width: { current: 36px, target: 36px, rule: fixed }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 48px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                            font: { size: { current: 12px, target: 12px } }
+                - id: model.columnsIsMultiline-2
+                  role: container
+                  title: 'columns is-multiline'
+                  css: { tag: div, class: 'columns is-multiline' }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    wrap: { current: wrap, target: wrap }
+                    margin: { current: '-8px -8px 16px', target: '-8px -8px 16px' }
+                    size:
+                      width: { current: 235px, target: 235px, rule: fill }
+                      height: { current: 336px, target: 336px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: -8px, y: 88px }
+                    snap: { grid: 1px }
+                  children:
+                    - id: model.box
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 8px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-2
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 24px, target: 24px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.show
+                              role: container
+                              title: 'Show ?'
+                              css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Show ?'
+                                en: { current: 'Show ?', target: 'Show ?' }
+                                fr: { current: 'Show ?', target: 'Show ?' }
+                              children:
+                                - id: model.showSwitch
+                                  role: control
+                                  title: 'switch is-small'
+                                  css: { tag: input, class: 'switch is-small', type: checkbox }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 54px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.axoneA0
+                              role: container
+                              title: 'Axone_A (0)'
+                              css: { tag: div, class: level-item }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 108px, target: 108px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 146px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Axone_A (0)'
+                                en: { current: 'Axone_A (0)', target: 'Axone_A (0)' }
+                                fr: { current: 'Axone_A (0)', target: 'Axone_A (0)' }
+                              children:
+                                - id: model.axoneA0-2
+                                  role: control
+                                  title: 'Axone_A (0)'
+                                  css: { tag: label, class: label }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 108px, target: 108px, rule: fill }
+                                      height: { current: 19px, target: 19px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                                    font: { weight: { current: 700, target: 700 } }
+                                  text:
+                                    key: 'Axone_A (0)'
+                                    en: { current: 'Axone_A (0)', target: 'Axone_A (0)' }
+                                    fr: { current: 'Axone_A (0)', target: 'Axone_A (0)' }
+                            - id: model.deleteLevelItem
+                              role: control
+                              title: 'delete level-item'
+                              css: { tag: button, class: 'delete level-item', type: submit }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                padding: { current: '1px 6px', target: '1px 6px' }
+                                size:
+                                  width: { current: 20px, target: 20px, rule: fixed }
+                                  height: { current: 20px, target: 20px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 278px, y: 2px }
+                                snap: { grid: 1px }
+                              style:
+                                background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                border: { radius: { current: 290486px, target: 290486px } }
+                                font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-2
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 64px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-3
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 24px, target: 24px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.show-2
+                              role: container
+                              title: 'Show ?'
+                              css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Show ?'
+                                en: { current: 'Show ?', target: 'Show ?' }
+                                fr: { current: 'Show ?', target: 'Show ?' }
+                              children:
+                                - id: model.showSwitch-2
+                                  role: control
+                                  title: 'switch is-small'
+                                  css: { tag: input, class: 'switch is-small', type: checkbox }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 54px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.axoneI1
+                              role: container
+                              title: 'Axone_I (1)'
+                              css: { tag: div, class: level-item }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 101px, target: 101px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 146px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Axone_I (1)'
+                                en: { current: 'Axone_I (1)', target: 'Axone_I (1)' }
+                                fr: { current: 'Axone_I (1)', target: 'Axone_I (1)' }
+                              children:
+                                - id: model.axoneI1-2
+                                  role: control
+                                  title: 'Axone_I (1)'
+                                  css: { tag: label, class: label }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 101px, target: 101px, rule: fill }
+                                      height: { current: 19px, target: 19px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                                    font: { weight: { current: 700, target: 700 } }
+                                  text:
+                                    key: 'Axone_I (1)'
+                                    en: { current: 'Axone_I (1)', target: 'Axone_I (1)' }
+                                    fr: { current: 'Axone_I (1)', target: 'Axone_I (1)' }
+                            - id: model.deleteLevelItem-2
+                              role: control
+                              title: 'delete level-item'
+                              css: { tag: button, class: 'delete level-item', type: submit }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                padding: { current: '1px 6px', target: '1px 6px' }
+                                size:
+                                  width: { current: 20px, target: 20px, rule: fixed }
+                                  height: { current: 20px, target: 20px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 271px, y: 2px }
+                                snap: { grid: 1px }
+                              style:
+                                background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                border: { radius: { current: 290486px, target: 290486px } }
+                                font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-3
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 120px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-4
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 24px, target: 24px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.show-3
+                              role: container
+                              title: 'Show ?'
+                              css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Show ?'
+                                en: { current: 'Show ?', target: 'Show ?' }
+                                fr: { current: 'Show ?', target: 'Show ?' }
+                              children:
+                                - id: model.showSwitch-3
+                                  role: control
+                                  title: 'switch is-small'
+                                  css: { tag: input, class: 'switch is-small', type: checkbox }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 54px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.axone02
+                              role: container
+                              title: 'Axone_0 (2)'
+                              css: { tag: div, class: level-item }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 106px, target: 106px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 146px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Axone_0 (2)'
+                                en: { current: 'Axone_0 (2)', target: 'Axone_0 (2)' }
+                                fr: { current: 'Axone_0 (2)', target: 'Axone_0 (2)' }
+                              children:
+                                - id: model.axone02-2
+                                  role: control
+                                  title: 'Axone_0 (2)'
+                                  css: { tag: label, class: label }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 106px, target: 106px, rule: fill }
+                                      height: { current: 19px, target: 19px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                                    font: { weight: { current: 700, target: 700 } }
+                                  text:
+                                    key: 'Axone_0 (2)'
+                                    en: { current: 'Axone_0 (2)', target: 'Axone_0 (2)' }
+                                    fr: { current: 'Axone_0 (2)', target: 'Axone_0 (2)' }
+                            - id: model.deleteLevelItem-3
+                              role: control
+                              title: 'delete level-item'
+                              css: { tag: button, class: 'delete level-item', type: submit }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                padding: { current: '1px 6px', target: '1px 6px' }
+                                size:
+                                  width: { current: 20px, target: 20px, rule: fixed }
+                                  height: { current: 20px, target: 20px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 276px, y: 2px }
+                                snap: { grid: 1px }
+                              style:
+                                background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                border: { radius: { current: 290486px, target: 290486px } }
+                                font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-4
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 176px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-5
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 24px, target: 24px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.show-4
+                              role: container
+                              title: 'Show ?'
+                              css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Show ?'
+                                en: { current: 'Show ?', target: 'Show ?' }
+                                fr: { current: 'Show ?', target: 'Show ?' }
+                              children:
+                                - id: model.showSwitch-4
+                                  role: control
+                                  title: 'switch is-small'
+                                  css: { tag: input, class: 'switch is-small', type: checkbox }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 54px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.pulseA3
+                              role: container
+                              title: 'pulse_A (3)'
+                              css: { tag: div, class: level-item }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 100px, target: 100px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 146px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'pulse_A (3)'
+                                en: { current: 'pulse_A (3)', target: 'pulse_A (3)' }
+                                fr: { current: 'pulse_A (3)', target: 'pulse_A (3)' }
+                              children:
+                                - id: model.pulseA3-2
+                                  role: control
+                                  title: 'pulse_A (3)'
+                                  css: { tag: label, class: label }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 100px, target: 100px, rule: fill }
+                                      height: { current: 19px, target: 19px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                                    font: { weight: { current: 700, target: 700 } }
+                                  text:
+                                    key: 'pulse_A (3)'
+                                    en: { current: 'pulse_A (3)', target: 'pulse_A (3)' }
+                                    fr: { current: 'pulse_A (3)', target: 'pulse_A (3)' }
+                            - id: model.deleteLevelItem-4
+                              role: control
+                              title: 'delete level-item'
+                              css: { tag: button, class: 'delete level-item', type: submit }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                padding: { current: '1px 6px', target: '1px 6px' }
+                                size:
+                                  width: { current: 20px, target: 20px, rule: fixed }
+                                  height: { current: 20px, target: 20px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 270px, y: 2px }
+                                snap: { grid: 1px }
+                              style:
+                                background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                border: { radius: { current: 290486px, target: 290486px } }
+                                font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-5
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 232px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-6
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 24px, target: 24px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.show-5
+                              role: container
+                              title: 'Show ?'
+                              css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Show ?'
+                                en: { current: 'Show ?', target: 'Show ?' }
+                                fr: { current: 'Show ?', target: 'Show ?' }
+                              children:
+                                - id: model.showSwitch-5
+                                  role: control
+                                  title: 'switch is-small'
+                                  css: { tag: input, class: 'switch is-small', type: checkbox }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 54px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.pulseI4
+                              role: container
+                              title: 'Pulse_I (4)'
+                              css: { tag: div, class: level-item }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 94px, target: 94px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 146px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Pulse_I (4)'
+                                en: { current: 'Pulse_I (4)', target: 'Pulse_I (4)' }
+                                fr: { current: 'Pulse_I (4)', target: 'Pulse_I (4)' }
+                              children:
+                                - id: model.pulseI4-2
+                                  role: control
+                                  title: 'Pulse_I (4)'
+                                  css: { tag: label, class: label }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 94px, target: 94px, rule: fill }
+                                      height: { current: 19px, target: 19px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                                    font: { weight: { current: 700, target: 700 } }
+                                  text:
+                                    key: 'Pulse_I (4)'
+                                    en: { current: 'Pulse_I (4)', target: 'Pulse_I (4)' }
+                                    fr: { current: 'Pulse_I (4)', target: 'Pulse_I (4)' }
+                            - id: model.deleteLevelItem-5
+                              role: control
+                              title: 'delete level-item'
+                              css: { tag: button, class: 'delete level-item', type: submit }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                padding: { current: '1px 6px', target: '1px 6px' }
+                                size:
+                                  width: { current: 20px, target: 20px, rule: fixed }
+                                  height: { current: 20px, target: 20px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 264px, y: 2px }
+                                snap: { grid: 1px }
+                              style:
+                                background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                border: { radius: { current: 290486px, target: 290486px } }
+                                font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-6
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 288px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-7
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 24px, target: 24px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.show-6
+                              role: container
+                              title: 'Show ?'
+                              css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Show ?'
+                                en: { current: 'Show ?', target: 'Show ?' }
+                                fr: { current: 'Show ?', target: 'Show ?' }
+                              children:
+                                - id: model.showSwitch-6
+                                  role: control
+                                  title: 'switch is-small'
+                                  css: { tag: input, class: 'switch is-small', type: checkbox }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 54px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.cell5
+                              role: container
+                              title: 'Cell (5)'
+                              css: { tag: div, class: level-item }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                size:
+                                  width: { current: 65px, target: 65px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 146px, y: 3px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Cell (5)'
+                                en: { current: 'Cell (5)', target: 'Cell (5)' }
+                                fr: { current: 'Cell (5)', target: 'Cell (5)' }
+                              children:
+                                - id: model.cell5-2
+                                  role: control
+                                  title: 'Cell (5)'
+                                  css: { tag: label, class: label }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 65px, target: 65px, rule: fill }
+                                      height: { current: 19px, target: 19px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                                    font: { weight: { current: 700, target: 700 } }
+                                  text:
+                                    key: 'Cell (5)'
+                                    en: { current: 'Cell (5)', target: 'Cell (5)' }
+                                    fr: { current: 'Cell (5)', target: 'Cell (5)' }
+                            - id: model.deleteLevelItem-6
+                              role: control
+                              title: 'delete level-item'
+                              css: { tag: button, class: 'delete level-item', type: submit }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: center, target: center }
+                                padding: { current: '1px 6px', target: '1px 6px' }
+                                size:
+                                  width: { current: 20px, target: 20px, rule: fixed }
+                                  height: { current: 20px, target: 20px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 259px, y: 2px }
+                                snap: { grid: 1px }
+                              style:
+                                background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                border: { radius: { current: 290486px, target: 290486px } }
+                                font: { size: { current: 0px, target: 0px } }
+                - id: model.levelIsMobile-8
+                  role: widget
+                  title: 'level is-mobile'
+                  css: { tag: div, class: 'level is-mobile' }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    align: { current: center, target: center }
+                    justify: { current: space-between, target: space-between }
+                    margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                    size:
+                      width: { current: 219px, target: 219px, rule: fixed }
+                      height: { current: 30px, target: 30px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 440px }
+                    snap: { grid: 1px }
+                  children:
+                    - id: model.fields
+                      role: text
+                      title: Fields
+                      css: { tag: h1, class: 'title is-4 level-item' }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: center, target: center }
+                        size:
+                          width: { current: 81px, target: 81px, rule: fixed }
+                          height: { current: 27px, target: 27px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 36px, y: 2px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        font: { size: { current: 24px, target: 24px }, weight: { current: 600, target: 600 } }
+                      text:
+                        key: Fields
+                        en: { current: Fields, target: Fields }
+                        fr: { current: Champs, target: Champs }
+                    - id: model.levelRight-2
+                      role: widget
+                      title: level-right
+                      css: { tag: div, class: level-right }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: end, target: end }
+                        size:
+                          width: { current: 84px, target: 84px, rule: fixed }
+                          height: { current: 30px, target: 30px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 135px, y: 0px }
+                        snap: { grid: 1px }
+                      children:
+                        - id: model.buttonIsRoundedIsSmallLevelItem-2
+                          role: control
+                          title: 'button is-rounded is-small level-item'
+                          css: { tag: button, class: 'button is-rounded is-small level-item', type: submit }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            padding: { current: '5px 15px', target: '5px 15px' }
+                            margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                            size:
+                              width: { current: 36px, target: 36px, rule: fixed }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+                            font: { size: { current: 12px, target: 12px } }
+                        - id: model.buttonIsRoundedIsPrimaryIsSmallLev-2
+                          role: control
+                          title: 'button is-rounded is-primary is-small level-item'
+                          css: { tag: button, class: 'button is-rounded is-primary is-small level-item', type: submit }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            padding: { current: '5px 15px', target: '5px 15px' }
+                            size:
+                              width: { current: 36px, target: 36px, rule: fixed }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 48px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                            font: { size: { current: 12px, target: 12px } }
+                - id: model.box-7
+                  role: container
+                  title: box
+                  css: { tag: div, class: box }
+                  layout:
+                    display: { current: block, target: block }
+                    padding: { current: 8px, target: 8px }
+                    size:
+                      width: { current: 219px, target: 219px, rule: fixed }
+                      height: { current: 40px, target: 40px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 494px }
+                    snap: { grid: 1px }
+                  style:
+                    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                    border: { radius: { current: 6px, target: 6px } }
+                  children:
+                    - id: model.levelIsMobile-9
+                      role: widget
+                      title: 'level is-mobile'
+                      css: { tag: div, class: 'level is-mobile' }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: space-between, target: space-between }
+                        size:
+                          width: { current: 203px, target: 203px, rule: fill }
+                          height: { current: 24px, target: 24px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 0px, y: 0px }
+                        snap: { grid: 1px }
+                      children:
+                        - id: model.show-7
+                          role: container
+                          title: 'Show ?'
+                          css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                            size:
+                              width: { current: 98px, target: 98px, rule: fixed }
+                              height: { current: 19px, target: 19px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 3px }
+                            snap: { grid: 1px }
+                          text:
+                            key: 'Show ?'
+                            en: { current: 'Show ?', target: 'Show ?' }
+                            fr: { current: 'Show ?', target: 'Show ?' }
+                          children:
+                            - id: model.showSwitch-7
+                              role: control
+                              title: 'switch is-small'
+                              css: { tag: input, class: 'switch is-small', type: checkbox }
+                              layout:
+                                display: { current: block, target: block }
+                                size:
+                                  width: { current: 13px, target: 13px, rule: fixed }
+                                  height: { current: 13px, target: 13px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 54px, y: 0px }
+                                snap: { grid: 1px }
+                              style:
+                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                font: { size: { current: 13.3333px, target: 13.3333px } }
+                        - id: model.influx0
+                          role: container
+                          title: 'influx (0)'
+                          css: { tag: div, class: level-item }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                            size:
+                              width: { current: 82px, target: 82px, rule: fixed }
+                              height: { current: 19px, target: 19px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 146px, y: 3px }
+                            snap: { grid: 1px }
+                          text:
+                            key: 'influx (0)'
+                            en: { current: 'influx (0)', target: 'influx (0)' }
+                            fr: { current: 'influx (0)', target: 'influx (0)' }
+                          children:
+                            - id: model.influx0-2
+                              role: control
+                              title: 'influx (0)'
+                              css: { tag: label, class: label }
+                              layout:
+                                display: { current: block, target: block }
+                                size:
+                                  width: { current: 82px, target: 82px, rule: fill }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 0px }
+                                snap: { grid: 1px }
+                              style:
+                                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                                font: { weight: { current: 700, target: 700 } }
+                              text:
+                                key: 'influx (0)'
+                                en: { current: 'influx (0)', target: 'influx (0)' }
+                                fr: { current: 'influx (0)', target: 'influx (0)' }
+                        - id: model.deleteLevelItem-7
+                          role: control
+                          title: 'delete level-item'
+                          css: { tag: button, class: 'delete level-item', type: submit }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            padding: { current: '1px 6px', target: '1px 6px' }
+                            size:
+                              width: { current: 20px, target: 20px, rule: fixed }
+                              height: { current: 20px, target: 20px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 300px, y: 2px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                            color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                            border: { radius: { current: 290486px, target: 290486px } }
+                            font: { size: { current: 0px, target: 0px } }
+                - id: model.levelIsMobile-10
+                  role: widget
+                  title: 'level is-mobile'
+                  css: { tag: div, class: 'level is-mobile' }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    align: { current: center, target: center }
+                    justify: { current: space-between, target: space-between }
+                    margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                    size:
+                      width: { current: 219px, target: 219px, rule: fixed }
+                      height: { current: 30px, target: 30px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 558px }
+                    snap: { grid: 1px }
+                  children:
+                    - id: model.behaviours
+                      role: text
+                      title: Behaviours
+                      css: { tag: h1, class: 'title is-4 level-item' }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: center, target: center }
+                        size:
+                          width: { current: 151px, target: 151px, rule: fixed }
+                          height: { current: 27px, target: 27px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 36px, y: 2px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        font: { size: { current: 24px, target: 24px }, weight: { current: 600, target: 600 } }
+                      text:
+                        key: Behaviours
+                        en: { current: Behaviours, target: Behaviours }
+                        fr: { current: Comportements, target: Comportements }
+                    - id: model.levelRight-3
+                      role: widget
+                      title: level-right
+                      css: { tag: div, class: level-right }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: end, target: end }
+                        size:
+                          width: { current: 84px, target: 84px, rule: fixed }
+                          height: { current: 30px, target: 30px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 187px, y: 0px }
+                        snap: { grid: 1px }
+                      children:
+                        - id: model.buttonIsRoundedIsSmallLevelItem-3
+                          role: control
+                          title: 'button is-rounded is-small level-item'
+                          css: { tag: button, class: 'button is-rounded is-small level-item', type: submit }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            padding: { current: '5px 15px', target: '5px 15px' }
+                            margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                            size:
+                              width: { current: 36px, target: 36px, rule: fixed }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+                            font: { size: { current: 12px, target: 12px } }
+                        - id: model.buttonIsRoundedIsPrimaryIsSmallLev-3
+                          role: control
+                          title: 'button is-rounded is-primary is-small level-item'
+                          css: { tag: button, class: 'button is-rounded is-primary is-small level-item', type: submit }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
+                            padding: { current: '5px 15px', target: '5px 15px' }
+                            size:
+                              width: { current: 36px, target: 36px, rule: fixed }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 48px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                            font: { size: { current: 12px, target: 12px } }
+                - id: model.columnsIsMultiline-3
+                  role: container
+                  title: 'columns is-multiline'
+                  css: { tag: div, class: 'columns is-multiline' }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    wrap: { current: wrap, target: wrap }
+                    margin: { current: '-8px -8px 16px', target: '-8px -8px 16px' }
+                    size:
+                      width: { current: 235px, target: 235px, rule: fill }
+                      height: { current: 880px, target: 880px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: -8px, y: 604px }
+                    snap: { grid: 1px }
+                  children:
+                    - id: model.box-8
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 8px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-11
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.activationAxone0
+                              role: widget
+                              title: 'Activation_axone (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 210px, target: 210px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Activation_axone (0)'
+                                en: { current: 'Activation_axone (0)', target: 'Activation_axone (0)' }
+                                fr: { current: 'Activation_axone (0)', target: 'Activation_axone (0)' }
+                              children:
+                                - id: model.activationAxone0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-4
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 210px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.1000
+                                  role: control
+                                  title: 1.000
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 1.000
+                                    en: { current: 1.000, target: 1.000 }
+                                    fr: { current: 1.000, target: 1.000 }
+                                - id: model.deleteLevelItem-8
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 79px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-9
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 118px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-12
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.inhibitionLaterale0
+                              role: widget
+                              title: 'Inhibition_Latérale (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 226px, target: 226px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Inhibition_Latérale (0)'
+                                en: { current: 'Inhibition_Latérale (0)', target: 'Inhibition_Latérale (0)' }
+                                fr: { current: 'Inhibition_Latérale (0)', target: 'Inhibition_Latérale (0)' }
+                              children:
+                                - id: model.inhibitionLaterale0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-5
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 226px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.1000-2
+                                  role: control
+                                  title: 1.000
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 1.000
+                                    en: { current: 1.000, target: 1.000 }
+                                    fr: { current: 1.000, target: 1.000 }
+                                - id: model.deleteLevelItem-9
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 78px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-10
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 228px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-13
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.regenerationEtatneutre0
+                              role: widget
+                              title: 'Regeneration_EtatNeutre (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 285px, target: 285px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Regeneration_EtatNeutre (0)'
+                                en: { current: 'Regeneration_EtatNeutre (0)', target: 'Regeneration_EtatNeutre (0)' }
+                                fr: { current: 'Regeneration_EtatNeutre (0)', target: 'Regeneration_EtatNeutre (0)' }
+                              children:
+                                - id: model.regenerationEtatneutre0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-6
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 285px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.1000-3
+                                  role: control
+                                  title: 1.000
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 1.000
+                                    en: { current: 1.000, target: 1.000 }
+                                    fr: { current: 1.000, target: 1.000 }
+                                - id: model.deleteLevelItem-10
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 79px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-11
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 338px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-14
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.inactivePulse0
+                              role: widget
+                              title: 'Inactive_Pulse (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 185px, target: 185px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Inactive_Pulse (0)'
+                                en: { current: 'Inactive_Pulse (0)', target: 'Inactive_Pulse (0)' }
+                                fr: { current: 'Inactive_Pulse (0)', target: 'Inactive_Pulse (0)' }
+                              children:
+                                - id: model.inactivePulse0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-7
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 185px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.0900
+                                  role: control
+                                  title: 0.900
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 0.900
+                                    en: { current: 0.900, target: 0.900 }
+                                    fr: { current: 0.900, target: 0.900 }
+                                - id: model.deleteLevelItem-11
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 79px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-12
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 448px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-15
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.reactivePulse0
+                              role: widget
+                              title: 'reactive_pulse (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 186px, target: 186px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'reactive_pulse (0)'
+                                en: { current: 'reactive_pulse (0)', target: 'reactive_pulse (0)' }
+                                fr: { current: 'reactive_pulse (0)', target: 'reactive_pulse (0)' }
+                              children:
+                                - id: model.reactivePulse0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-8
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 186px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.0900-2
+                                  role: control
+                                  title: 0.900
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 0.900
+                                    en: { current: 0.900, target: 0.900 }
+                                    fr: { current: 0.900, target: 0.900 }
+                                - id: model.deleteLevelItem-12
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 79px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-13
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 558px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-16
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.agregationPa0
+                              role: widget
+                              title: 'Agregation_PA (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 187px, target: 187px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Agregation_PA (0)'
+                                en: { current: 'Agregation_PA (0)', target: 'Agregation_PA (0)' }
+                                fr: { current: 'Agregation_PA (0)', target: 'Agregation_PA (0)' }
+                              children:
+                                - id: model.agregationPa0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-9
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 187px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.0500
+                                  role: control
+                                  title: 0.500
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 0.500
+                                    en: { current: 0.500, target: 0.500 }
+                                    fr: { current: 0.500, target: 0.500 }
+                                - id: model.deleteLevelItem-13
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 79px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-14
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 668px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-17
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.agregationAa0
+                              role: widget
+                              title: 'Agregation_AA (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 189px, target: 189px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'Agregation_AA (0)'
+                                en: { current: 'Agregation_AA (0)', target: 'Agregation_AA (0)' }
+                                fr: { current: 'Agregation_AA (0)', target: 'Agregation_AA (0)' }
+                              children:
+                                - id: model.agregationAa0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-10
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 189px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.1000-4
+                                  role: control
+                                  title: 1.000
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 1.000
+                                    en: { current: 1.000, target: 1.000 }
+                                    fr: { current: 1.000, target: 1.000 }
+                                - id: model.deleteLevelItem-14
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 79px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+                    - id: model.box-15
+                      role: container
+                      title: box
+                      css: { tag: div, class: box }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: 8px, target: 8px }
+                        size:
+                          width: { current: 219px, target: 219px, rule: fixed }
+                          height: { current: 94px, target: 94px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 8px, y: 778px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                        border: { radius: { current: 6px, target: 6px } }
+                      children:
+                        - id: model.levelIsMobile-18
+                          role: widget
+                          title: 'level is-mobile'
+                          css: { tag: div, class: 'level is-mobile' }
+                          layout:
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: space-between, target: space-between }
+                            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                            size:
+                              width: { current: 203px, target: 203px, rule: fill }
+                              height: { current: 30px, target: 30px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          children:
+                            - id: model.endpulse0
+                              role: widget
+                              title: 'endPulse (0)'
+                              css: { tag: div, class: level-left, labelTag: label, labelClass: 'label level-item' }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: start, target: start }
+                                size:
+                                  width: { current: 139px, target: 139px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 0px, y: 6px }
+                                snap: { grid: 1px }
+                              text:
+                                key: 'endPulse (0)'
+                                en: { current: 'endPulse (0)', target: 'endPulse (0)' }
+                                fr: { current: 'endPulse (0)', target: 'endPulse (0)' }
+                              children:
+                                - id: model.endpulse0Radio
+                                  role: control
+                                  title: input
+                                  css: { tag: input, type: radio }
+                                  layout:
+                                    display: { current: block, target: block }
+                                    size:
+                                      width: { current: 13px, target: 13px, rule: fixed }
+                                      height: { current: 13px, target: 13px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 3px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    font: { size: { current: 13.3333px, target: 13.3333px } }
+                            - id: model.levelRight-11
+                              role: widget
+                              title: level-right
+                              css: { tag: div, class: level-right }
+                              layout:
+                                display: { current: flex, target: flex }
+                                direction: { current: row, target: row }
+                                align: { current: center, target: center }
+                                justify: { current: end, target: end }
+                                size:
+                                  width: { current: 98px, target: 98px, rule: fixed }
+                                  height: { current: 30px, target: 30px, rule: fixed }
+                              placement:
+                                mode: absolute
+                                anchor: { h: left, v: top }
+                                offset: { x: 139px, y: 0px }
+                                snap: { grid: 1px }
+                              children:
+                                - id: model.1000-5
+                                  role: control
+                                  title: 1.000
+                                  css: { tag: button, class: 'button is-rounded is-success is-small level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '5px 15px', target: '5px 15px' }
+                                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                                    size:
+                                      width: { current: 66px, target: 66px, rule: fixed }
+                                      height: { current: 30px, target: 30px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 0px, y: 0px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
+                                    color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 12px, target: 12px } }
+                                  text:
+                                    key: 1.000
+                                    en: { current: 1.000, target: 1.000 }
+                                    fr: { current: 1.000, target: 1.000 }
+                                - id: model.deleteLevelItem-15
+                                  role: control
+                                  title: 'delete level-item'
+                                  css: { tag: button, class: 'delete level-item', type: submit }
+                                  layout:
+                                    display: { current: flex, target: flex }
+                                    direction: { current: row, target: row }
+                                    align: { current: center, target: center }
+                                    justify: { current: center, target: center }
+                                    padding: { current: '1px 6px', target: '1px 6px' }
+                                    size:
+                                      width: { current: 20px, target: 20px, rule: fixed }
+                                      height: { current: 20px, target: 20px, rule: fixed }
+                                  placement:
+                                    mode: absolute
+                                    anchor: { h: left, v: top }
+                                    offset: { x: 78px, y: 5px }
+                                    snap: { grid: 1px }
+                                  style:
+                                    background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+                                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                                    border: { radius: { current: 290486px, target: 290486px } }
+                                    font: { size: { current: 0px, target: 0px } }
+            - id: model.selectAElementToEditIt
+              role: text
+              title: 'Select a element to edit it'
+              css: { tag: h1, class: 'subtitle has-text-centered' }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 719px, target: 719px, rule: fixed }
+                  height: { current: 25px, target: 25px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 266px, y: 82px }
+                snap: { grid: 1px }
+              style:
+                font: { size: { current: 20px, target: 20px } }
+              text:
+                key: 'Select a element to edit it'
+                en: { current: 'Select a element to edit it', target: 'Select a element to edit it' }
+                fr: { current: 'Sélectionner un élément pour l''éditer', target: 'Sélectionner un élément pour l''éditer' }

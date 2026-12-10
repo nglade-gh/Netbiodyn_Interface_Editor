@@ -494,10 +494,8 @@ function startResize(event, dir, node, element, place) {
 }
 
 function frameStyles(box) {
-  const scroll = Boolean(box && box.w < measuredViewport() - 1);
   const rules = [
-    `html, body { margin: 0; padding: 0; background: #ffffff;` +
-      ` overflow-x: ${scroll ? "auto" : "hidden"}; overflow-y: hidden; }`,
+    `html, body { margin: 0; padding: 0; background: #ffffff; overflow-x: hidden; overflow-y: hidden; }`,
     "[data-node] { cursor: grab; box-sizing: border-box; }",
     ".nbd-id { font: 10px/1 ui-monospace, monospace; color: #7a7a85; }",
     // cadres fantômes : visibles quels que soient les axes cochés
@@ -530,9 +528,30 @@ function frameStyles(box) {
 }
 
 /** Largeur à laquelle le fichier a été relevé : au-delà, les positions mesurées ne valent plus. */
-function measuredViewport() {
-  const declared = Number(state.layout?.source?.viewport?.[0]);
+/** Largeur de référence du document affiché (variante ou fichier de base). */
+let renderReference = 1280;
+
+function measuredViewport(layout = state.layout) {
+  const declared = Number(layout?.source?.viewport?.[0]);
   return Number.isFinite(declared) && declared > 0 ? declared : 1280;
+}
+
+/** Variante mesurée à une largeur donnée (`<nom>@<largeur>.yaml`), si elle existe. */
+const variantCache = new Map();
+async function loadVariant(width) {
+  if (!state.layoutFile) return null;
+  const base = state.layoutFile.replace(/@\d{3,4}\.yaml$/, ".yaml");
+  const name = base.replace(/\.yaml$/, `@${width}.yaml`);
+  if (variantCache.has(name)) return variantCache.get(name);
+  let value = null;
+  try {
+    const response = await fetch(`../layouts/${name}`, { cache: "no-store" });
+    if (response.ok) value = yaml.load(await response.text());
+  } catch {
+    value = null;
+  }
+  variantCache.set(name, value);
+  return value;
 }
 
 /**
@@ -567,15 +586,18 @@ function renderRuler() {
   }
 }
 
-function renderPreview() {
+async function renderPreview() {
   const host = el("preview");
   host.innerHTML = "";
   renderRuler();
   if (!state.layout) return;
-  const reference = measuredViewport();
-  const viewport = Math.max(320, Math.round(Number(state.viewport) || reference));
-  reflow = Math.abs(viewport - reference) > 1;
-  const height = reflow ? 900 : rootBox(state.layout, [viewport, 720]).h;
+  const viewport = Math.max(320, Math.round(Number(state.viewport) || measuredViewport()));
+  // une variante mesurée à cette largeur existe-t-elle ? sinon, mise en page par la CSS
+  const variant = Math.abs(viewport - measuredViewport()) > 1 ? await loadVariant(viewport) : null;
+  const active = variant ?? state.layout;
+  renderReference = measuredViewport(active);
+  reflow = !variant && Math.abs(viewport - renderReference) > 1;
+  const height = reflow ? 900 : rootBox(active, [viewport, 720]).h;
   const box = { x: 0, y: 0, w: viewport, h: height };
   const frame = document.createElement("iframe");
   frame.className = "html-frame";
@@ -583,19 +605,25 @@ function renderPreview() {
   frame.style.width = `${Math.round(box.w)}px`;
   frame.style.height = `${Math.round(box.h)}px`;
   host.appendChild(frame);
-  fillFrame(frame, box);
-  attachResizeHandles(frame, box);
+  fillFrame(frame, box, active);
+  if (!variant && !reflow) attachResizeHandles(frame, box);
   if (state.showGrid && (state.snap > 0 || state.gridStep > 0)) {
     const grown = Math.round(frame.getBoundingClientRect().height);
     host.appendChild(gridOverlay({ x: 0, y: 0, w: viewport, h: grown }));
   }
-  if (reflow) {
+  if (variant) {
     const note = document.createElement("p");
     note.className = "preview-note";
     note.textContent =
-      `Fenêtre simulée ${viewport} px — mise en page recalculée par la feuille de style de ` +
-      `l'application (relevé à ${reference} px). Aperçu en lecture seule : revenir à ${reference} px ` +
-      "pour déplacer et redimensionner.";
+      `Variante mesurée à ${renderReference} px — relevé indépendant du fichier de référence ` +
+      "(lecture seule).";
+    host.appendChild(note);
+  } else if (reflow) {
+    const note = document.createElement("p");
+    note.className = "preview-note";
+    note.textContent =
+      `Fenêtre simulée ${viewport} px — aucune mesure à cette largeur : mise en page recalculée ` +
+      `par la feuille de style (relevé à ${renderReference} px), en lecture seule.`;
     host.appendChild(note);
   }
 }
@@ -612,7 +640,7 @@ function gridOverlay(box) {
   return overlay;
 }
 
-function fillFrame(frame, box) {
+function fillFrame(frame, box, layout = state.layout) {
   const doc = frame.contentDocument;
   if (!doc) return;
   doc.open();
@@ -621,7 +649,7 @@ function fillFrame(frame, box) {
       `<link rel="stylesheet" href="../vendor/centyllion.css"><style>${frameStyles(box)}</style></head><body></body></html>`,
   );
   doc.close();
-  doc.body.appendChild(buildNode(doc, state.layout.root, box, null));
+  doc.body.appendChild(buildNode(doc, layout.root, box, null));
   // la hauteur du cadre suit le contenu : en mise en page mesurée, des blocs peuvent dépasser
   // la hauteur du relevé, et rien ne doit être coupé silencieusement
   const grown = Math.max(360, Math.min(6000, doc.documentElement.scrollHeight));
@@ -659,7 +687,7 @@ function buildNode(doc, node, box, parent) {
   } else if (!parent) {
     // la racine garde la largeur du relevé : à une autre largeur de fenêtre, l'interface
     // est simplement rognée et défile, elle ne se recompose pas (aucun relevé à cette largeur)
-    const reference = measuredViewport();
+    const reference = renderReference || measuredViewport();
     element.style.width = width ?? `${reference}px`;
     element.style.height = `${Math.round(box.h)}px`;
   } else if (applyPosition) {

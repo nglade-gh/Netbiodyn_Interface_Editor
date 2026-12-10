@@ -86,6 +86,14 @@
   la grille au moment du commit.
 - **`style:` généré** : le générateur écrit fond, couleur, bordure, rayon et police mesurés ; les
   valeurs par défaut de Bulma sont omises, donc un nœud sans `style:` a bien un fond transparent.
+- **Variantes de largeur** : `_measure/blocks/<largeur>/*.json` sont produits par
+  `node tools/blocks-to-layout.mjs 1440`, qui lit ce dossier et écrit `layouts/<nom>@1440.yaml`.
+  Pour rejouer une mesure : servir `Centyllion/NetBioDyn_Forever/web/webroot`, fixer la fenêtre avec
+  `Emulation.setDeviceMetricsOverride`, injecter `tools/extract-blocks.js`, charger le modèle
+  `Gallery/Autopulse2.nbd2` via l'`input[type=file]` (DataTransfer), puis appeler `nbdBlocks` sur
+  `div.columns.is-multiline.is-centered` (écrans entiers), la `div.box` la plus large (cartes
+  Paramètres), la `div.column.is-6` visible (éditeurs) ou `.modal-card` visible (dialogues). Sans
+  charger ce modèle, l'arbre est vide (74 nœuds au lieu de 272) : la mesure serait fausse.
 - **Fenêtre simulée** : à la largeur de `source.viewport` (1280), la géométrie mesurée est rendue
   exactement. À une autre largeur, `reflow` désactive toute injection de géométrie et laisse la
   feuille de style remettre en page, avec `max-width:100%` sur chaque bloc — sans cette borne, un
