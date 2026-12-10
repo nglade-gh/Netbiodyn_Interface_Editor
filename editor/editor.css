@@ -139,6 +139,9 @@ body.resizing { cursor: col-resize; user-select: none; }
 
 .canvas-panel { overflow: auto; background: #eef0f6; padding: 16px; min-height: 0; }
 .stage { width: max-content; }
+.app-bar .unit { color: var(--dim); font-size: 11px; }
+.app-bar input[type=number] { width: 58px; }
+.app-bar select.free { border-style: dashed; color: var(--dim); }
 
 /* Règle en pixels simulés, au-dessus de l'aperçu : suit le défilement horizontal. */
 .ruler {

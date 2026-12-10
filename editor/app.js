@@ -66,7 +66,7 @@ function readPrefs() {
     }
     if (typeof raw.gridColor === "string") state.gridColor = raw.gridColor;
     if (Number.isFinite(raw.gridStep)) state.gridStep = raw.gridStep;
-    if (Number.isFinite(raw.zoom) && raw.zoom >= 1) state.zoom = raw.zoom;
+    if (Number.isFinite(raw.zoom) && raw.zoom > 0) state.zoom = raw.zoom;
   } catch {
     /* stockage indisponible : les valeurs par défaut suffisent */
   }
@@ -1971,16 +1971,41 @@ el("gridStep").addEventListener("change", (event) => {
   renderPreview();
 });
 
-/* Zoom : grossissement seul, appliqué à la scène (règle + aperçu). */
+/* Zoom : grossissement ou réduction, appliqué à la scène (règle + aperçu). */
+const ZOOM_MIN = 0.1;
+const ZOOM_MAX = 4;
+
 function applyZoom() {
   const stage = el("stage");
   if (stage) stage.style.zoom = String(state.zoom);
+  const percent = Math.round(state.zoom * 100);
+  el("zoomCustom").value = String(percent);
+  // le menu ne peut afficher une valeur libre : il montre « libre » et le champ donne le chiffre
+  const known = [...el("zoomSelect").options].some((option) => option.value && Number(option.value) === state.zoom);
+  el("zoomSelect").value = known ? String(state.zoom) : "";
+  el("zoomSelect").classList.toggle("free", !known);
+}
+
+function setZoom(value) {
+  const zoom = Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, Math.round(Number(value) * 100) / 100));
+  if (!Number.isFinite(zoom)) return;
+  state.zoom = zoom;
+  savePrefs();
+  applyZoom();
 }
 
 el("zoomSelect").addEventListener("change", (event) => {
-  state.zoom = Math.max(1, Number(event.target.value) || 1);
-  savePrefs();
-  applyZoom();
+  if (event.target.value === "") return; // ligne « libre » : le champ numérique fait foi
+  setZoom(Number(event.target.value));
+});
+
+el("zoomCustom").addEventListener("change", (event) => {
+  const percent = Number(event.target.value);
+  if (!Number.isFinite(percent) || percent <= 0) {
+    applyZoom();
+    return;
+  }
+  setZoom(percent / 100);
 });
 
 el("zoomSelect").value = String(state.zoom);

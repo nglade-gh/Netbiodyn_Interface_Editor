@@ -27,12 +27,18 @@
     <label class="inline">
       <span>Zoom</span>
       <select id="zoomSelect">
+        <option value="" disabled hidden>libre</option>
+        <option value="0.25">25 %</option>
+        <option value="0.5">50 %</option>
+        <option value="0.75">75 %</option>
         <option value="1" selected>100 %</option>
         <option value="1.25">125 %</option>
         <option value="1.5">150 %</option>
         <option value="2">200 %</option>
         <option value="3">300 %</option>
       </select>
+      <input id="zoomCustom" type="number" min="10" max="400" step="5" value="100" title="Zoom fin, en pourcentage">
+      <span class="unit">%</span>
     </label>
     <label class="inline">
       <span>Grille</span>
@@ -257,9 +263,10 @@
       La règle suit le défilement horizontal de l'aperçu.</p>
 
       <h3>Zoom</h3>
-      <p>Le sélecteur <strong>Zoom</strong> grossit la règle et l'aperçu (100 à 300 %) ; il ne
-      dézoome jamais. Le grossissement ne change ni la géométrie mesurée ni les coordonnées
-      écrites : c'est une loupe.</p>
+      <p>Le sélecteur <strong>Zoom</strong> agrandit ou réduit la règle et l'aperçu (25, 50, 75, 100,
+      125, 150, 200, 300 %), et le champ numérique à côté règle finement le pourcentage, de 10 à
+      400 % par pas de 5 : une valeur hors du menu s'affiche comme « libre » dans le sélecteur.
+      Le zoom ne change ni la géométrie mesurée ni les coordonnées écrites.</p>
 
       <h3>Réglages</h3>
       <p>Les cadres fantômes — boutons, champs, fenêtres et zones d'affichage (journal, console,

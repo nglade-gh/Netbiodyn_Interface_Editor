@@ -102,8 +102,9 @@ YAML → maquette.
   les contrôles, pointillés pour les fenêtres, cartes et zones d'affichage (journal, console,
   courbes, tables) — quels que soient les axes cochés ; quand « Style (css) » est décoché, ces zones
   sont en plus remplies de gris très clair. Les trois couleurs se règlent dans l'onglet **Réglages** ;
-- **zoom** : loupe au-dessus de l'aperçu (100 à 300 %), grossissement seul, appliqué à la règle
-  et à l'aperçu ; la préférence est conservée ;
+- **zoom** : loupe sur la règle et l'aperçu, de 25 à 300 % par le menu et de 10 à 400 % par le champ
+  numérique (réglage fin) ; une valeur libre s'affiche comme telle dans le menu ; la préférence est
+  conservée ;
 - **fenêtre simulée** : à la largeur du relevé (1280), la géométrie mesurée est exacte ; aux autres
   largeurs, l'éditeur charge la **variante mesurée** (`layouts/<nom>@1080.yaml`, `@1440`, `@1920`)
   quand elle existe — Simulation, Modèle et Paramètres l'ont. Sans variante, la géométrie mesurée est
