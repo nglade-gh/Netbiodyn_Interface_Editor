@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="917" height="459" viewBox="0 0 917 459" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">editor-modifier — Éditeur de modificateur</text>
+<text x="24" y="445" font-size="10" fill="#8a8a95">viewport 1280×900 · racine 869×383 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="modifier.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="869.0" height="383.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.page — box editor</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">869×383</text>
+<g data-node="modifier.name" data-role="control" data-depth="1">
+<rect x="8.0" y="0.0" width="853.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.name — Name</text>
+<text x="12.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×40</text>
+<g data-node="modifier.nameInput" data-role="control" data-depth="2">
+<rect x="170.0" y="0.0" width="433.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="174.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.nameInput — input is-static</text>
+<text x="174.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">433×40</text>
+</g>
+<g data-node="modifier.id0" data-role="container" data-depth="2">
+<rect x="1048.0" y="0.0" width="246.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1052.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.id0 — ID = 0</text>
+<g data-node="modifier.id0-2" data-role="control" data-depth="3">
+<rect x="1048.0" y="0.0" width="246.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1052.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.id0-2 — ID = 0</text>
+</g>
+</g>
+</g>
+<g data-node="modifier.description" data-role="control" data-depth="1">
+<rect x="861.0" y="52.0" width="853.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="865.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.description — Description</text>
+<text x="865.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×40</text>
+<g data-node="modifier.descriptionInput" data-role="control" data-depth="2">
+<rect x="1023.0" y="52.0" width="691.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1027.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.descriptionInput — input is-static</text>
+<text x="1027.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">691×40</text>
+</g>
+</g>
+<g data-node="modifier.probability" data-role="control" data-depth="1">
+<rect x="1714.0" y="104.0" width="853.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1718.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.probability — Probability</text>
+<text x="1718.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×40</text>
+<g data-node="modifier.probabilityInput" data-role="control" data-depth="2">
+<rect x="1876.0" y="104.0" width="691.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1880.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.probabilityInput — input is-static</text>
+<text x="1880.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">691×40</text>
+</g>
+</g>
+<g data-node="modifier.active" data-role="control" data-depth="1">
+<rect x="2567.0" y="156.0" width="853.0" height="25.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2571.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.active — Active</text>
+<g data-node="modifier.active-2" data-role="control" data-depth="2">
+<rect x="2729.0" y="156.0" width="691.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2733.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.active-2 — Active</text>
+<g data-node="modifier.activeSwitch" data-role="control" data-depth="3">
+<rect x="2729.0" y="156.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="modifier.condition" data-role="control" data-depth="1">
+<rect x="3420.0" y="193.0" width="853.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3424.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.condition — Condition</text>
+<text x="3424.0" y="219.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×60</text>
+<g data-node="modifier.help" data-role="control" data-depth="2">
+<rect x="3572.0" y="193.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3576.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifie</text>
+</g>
+<g data-node="modifier.conditionArea" data-role="control" data-depth="2">
+<rect x="3689.0" y="193.0" width="627.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3693.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.conditionArea — textarea is-static</text>
+<text x="3693.0" y="219.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">627×60</text>
+</g>
+</g>
+<g data-node="modifier.actions" data-role="control" data-depth="1">
+<rect x="4273.0" y="265.0" width="853.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4277.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.actions — Actions</text>
+<text x="4277.0" y="291.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×60</text>
+<g data-node="modifier.help-2" data-role="control" data-depth="2">
+<rect x="4425.0" y="265.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4429.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifie</text>
+</g>
+<g data-node="modifier.actionsArea" data-role="control" data-depth="2">
+<rect x="4542.0" y="265.0" width="627.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4546.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.actionsArea — textarea is-static</text>
+<text x="4546.0" y="291.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">627×60</text>
+</g>
+</g>
+<g data-node="modifier.theConditionAndTheActionsAreEvalua" data-role="text" data-depth="1">
+<rect x="5126.0" y="337.0" width="853.0" height="38.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5130.0" y="350.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.theConditionAndTheActionsAreEvalua — The condition and the actions are evaluated once per step, outside any cell: use agent(x, y),</text>
+<text x="5130.0" y="363.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×38</text>
+</g>
+</g>
+</g></svg>

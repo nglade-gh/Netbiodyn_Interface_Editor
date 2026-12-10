@@ -1,0 +1,315 @@
+{
+ "viewport": [
+  1280,
+  720
+ ],
+ "column": [
+  332,
+  140,
+  901,
+  828
+ ],
+ "box": {
+  "r": [
+   340,
+   256,
+   885,
+   680
+  ],
+  "cls": "box",
+  "pad": "8px"
+ },
+ "kids": [
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    264,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Size|10|25|50|100|200|300|400|500",
+   "ctrls": [
+    {
+     "tag": "select",
+     "type": "select-one",
+     "w": 89,
+     "h": 40,
+     "x": 348,
+     "val": "100"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    347,
+    869,
+    20
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": " Preset Custom",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "radio",
+     "w": 13,
+     "h": 13,
+     "x": 348,
+     "val": "preset"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "w": 13,
+     "h": 13,
+     "x": 424,
+     "val": "custom"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    383,
+    869,
+    83
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Width|-|+",
+   "ctrls": [
+    {
+     "tag": "button",
+     "type": "submit",
+     "w": 40,
+     "h": 40,
+     "x": 348,
+     "val": ""
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "w": 202,
+     "h": 40,
+     "x": 388,
+     "val": "100"
+    },
+    {
+     "tag": "button",
+     "type": "submit",
+     "w": 47,
+     "h": 40,
+     "x": 590,
+     "val": ""
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    482,
+    869,
+    83
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Height|-|+",
+   "ctrls": [
+    {
+     "tag": "button",
+     "type": "submit",
+     "w": 40,
+     "h": 40,
+     "x": 348,
+     "val": ""
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "w": 202,
+     "h": 40,
+     "x": 388,
+     "val": "100"
+    },
+    {
+     "tag": "button",
+     "type": "submit",
+     "w": 47,
+     "h": 40,
+     "x": 590,
+     "val": ""
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    581,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Saturation min",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "range",
+     "w": 160,
+     "h": 8,
+     "x": 348,
+     "val": "0"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    664,
+    869,
+    46
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Grid|Show",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "w": 13,
+     "h": 13,
+     "x": 348,
+     "val": "on"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    726,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Background Color",
+   "ctrls": [
+    {
+     "tag": "button",
+     "type": "submit",
+     "w": 80,
+     "h": 40,
+     "x": 348,
+     "val": ""
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "w": 0,
+     "h": 0,
+     "x": 0,
+     "val": ""
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    809,
+    869,
+    20
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Value info",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "w": 13,
+     "h": 13,
+     "x": 439,
+     "val": "on"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    845,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Image URL",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "text",
+     "w": 869,
+     "h": 40,
+     "x": 348,
+     "val": ""
+    }
+   ]
+  }
+ ]
+}

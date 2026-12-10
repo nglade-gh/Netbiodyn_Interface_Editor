@@ -1,0 +1,86 @@
+apiVersion: netbiodyn.design/v1
+kind: DesignTokens
+id: netbiodyn
+title: Jetons de design de NetBioDyn
+notes: >
+  Valeurs relevées dans web/webroot/css/centyllion.css (Bulma compilé + feuille de l'application)
+  et dans les styles calculés au navigateur. Les jetons sont référencés depuis les fichiers de
+  layout par `token:<catégorie>.<nom>`.
+
+color:
+  primary: "#485fc7"
+  info: "#3e8ed0"
+  success: "#48c78e"
+  warning: "#ffe08a"
+  danger: "#f14668"
+  text: "#4a4a4a"
+  textStrong: "#363636"
+  textWeak: "#7a7a7a"
+  background: "#ffffff"
+  surface: "#f5f5f5"
+  border: "#dbdbdb"
+  tooltipBackground: "rgba(20, 20, 24, 0.92)"
+  gridLine: "#d5d5d5"
+
+typography:
+  family: "Avenir, BlinkMacSystemFont, -apple-system, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+  familyMono: "monospace"
+  size:
+    base: 16px
+    small: 14px
+    tiny: 12px
+    title: 1.5rem
+  weight:
+    normal: 400
+    medium: 500
+    bold: 700
+  lineHeight: 1.5
+
+spacing:
+  none: 0px
+  xs: 2px
+  sm: 4px
+  md: 8px
+  lg: 12px
+  xl: 16px
+  xxl: 24px
+  section: 32px
+
+radius:
+  none: 0px
+  sm: 2px
+  md: 4px
+  pill: 9999px
+
+border:
+  width:
+    thin: 1px
+    thick: 2px
+  style: solid
+
+control:
+  height:
+    small: 30px
+    normal: 40px
+  button:
+    padding: "7px 16px"
+    radius: 4px
+  input:
+    padding: "7px 11px"
+    height: 40px
+
+layout:
+  columnGap: 0.75rem      # --columnGap de Bulma, soit 12px
+  columnPadding: 8px      # padding mesuré des .column
+  contentMaxWidth: 1201px # largeur utile mesurée de .cent-main à 1280px de fenêtre
+  referenceViewport: [1280, 720]
+
+snap:
+  default: 8px            # grille de placement par défaut de l'éditeur
+  choices: [1px, 2px, 4px, 8px, 16px, 24px, 0px]
+
+breakpoints:
+  mobile: 768px
+  tablet: 1024px
+  desktop: 1216px
+  fullhd: 1408px

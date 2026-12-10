@@ -1,0 +1,78 @@
+{
+ "viewport": [
+  1280,
+  720
+ ],
+ "column": [
+  332,
+  140,
+  901,
+  576
+ ],
+ "box": {
+  "r": [
+   340,
+   256,
+   885,
+   182
+  ],
+  "cls": "box",
+  "pad": "8px"
+ },
+ "kids": [
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    264,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Random seed",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "text",
+     "w": 869,
+     "h": 40,
+     "x": 348,
+     "val": "42"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    347,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Update Plan|Parallel|Sequential",
+   "ctrls": [
+    {
+     "tag": "select",
+     "type": "select-one",
+     "w": 144,
+     "h": 40,
+     "x": 348,
+     "val": "Parallel"
+    }
+   ]
+  }
+ ]
+}

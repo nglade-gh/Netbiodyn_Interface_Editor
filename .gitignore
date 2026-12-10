@@ -1,0 +1,23 @@
+# NetBioDyn_Design — fichiers ignorés par git
+
+# Systèmes de fichiers et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Aucune dépendance n'est installée : js-yaml est vendorisé dans vendor/
+node_modules/
+npm-debug.log*
+
+# Python (outils ponctuels)
+__pycache__/
+*.pyc
+.venv/
+
+# Sorties temporaires
+*.log
+*.tmp
+_measure/_*.js

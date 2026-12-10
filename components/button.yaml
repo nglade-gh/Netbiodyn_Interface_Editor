@@ -1,0 +1,73 @@
+apiVersion: netbiodyn.design/v1
+kind: Component
+id: button
+title: Bouton d'action
+notes: >
+  Bouton de la barre d'outils du projet. Les neuf boutons de `simulation.toolbar.actions` suivent
+  ce modèle ; chaque nœud du layout garde son identifiant propre et n'hérite ici que des
+  propriétés communes. Modifier ce fichier ne change rien tant qu'un layout ne le référence pas.
+
+extends: null
+applies_to:
+  - simulation.toolbar.actions.*
+  - model.toolbar.actions.*
+
+layout:
+  display: { current: flex, target: flex, locked: true }
+  padding: { current: "7px 16px", target: "7px 16px", locked: true }
+  gap: { current: 8px, target: 8px }
+  align: { current: center, target: center, locked: true }
+  centering: { current: vertical, target: vertical }
+  size:
+    width: { current: 110px, target: 110px, rule: hug }
+    height: { current: 40px, target: 40px, rule: fixed }
+    min: { width: 32px, height: 30px }
+  responsive:
+    strategy: clamp
+    breakpoints:
+      - max-width: 1024px
+        size:
+          min: { height: 32px }
+        layout:
+          padding: { target: "5px 10px" }
+
+style:
+  background: { current: "@color.background", target: "@color.background" }
+  color: { current: "@color.text", target: "@color.text" }
+  font: { family: "@typography.family", size: 16px, weight: 400 }
+  border:
+    width: { current: 1px, target: 1px }
+    style: solid
+    color: { current: "@color.border", target: "@color.border" }
+    radius: { current: 4px, target: 4px }
+  opacity: { current: 1, target: 1 }
+
+parts:
+  icon:
+    notes: Icône Font Awesome de 24 × 24 px, à gauche du libellé.
+    layout:
+      size:
+        width: { current: 24px, target: 24px, rule: fixed }
+        height: { current: 24px, target: 24px, rule: fixed }
+  label:
+    notes: Libellé traduit ; la clé i18n est portée par le nœud du layout.
+    text:
+      key: dérivée du nœud
+      en: { current: "", target: "" }
+      fr: { current: "", target: "" }
+    layout:
+      size:
+        width: { current: 57px, target: 57px, rule: hug }
+        height: { current: 24px, target: 24px, rule: hug }
+
+states:
+  hover:
+    style:
+      background: { current: "#f0f0f5", target: "#f0f0f5" }
+  active:
+    style:
+      border: { color: { current: "@color.primary", target: "@color.primary" } }
+      color: { current: "@color.primary", target: "@color.primary" }
+  disabled:
+    style:
+      opacity: { current: 0.45, target: 0.45 }

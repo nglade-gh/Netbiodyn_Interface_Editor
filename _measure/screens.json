@@ -1,0 +1,156 @@
+[
+  {
+    "key": "simulation",
+    "file": "01-simulation.yaml",
+    "id": "simulation",
+    "title": "Onglet Simulation",
+    "prefix": "simulation",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulatorViewController.kt",
+    "anchor": "class SimulatorViewController",
+    "note": "Espace de travail complet de l'onglet Simulation : barre principale, barres d'outils, barre de temps, barre d'affichage, journal et canevas.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "model",
+    "file": "02-model.yaml",
+    "id": "model",
+    "title": "Onglet Modèle — structure et éditeur",
+    "prefix": "model",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt",
+    "anchor": "class ModelController",
+    "note": "Espace de travail de l'onglet Modèle en mode normal : barre principale, en-tête d'édition, colonne de structure (agents, champs, comportements) et zone d'édition.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "model-expert",
+    "file": "02b-model-expert.yaml",
+    "id": "model-expert",
+    "title": "Onglet Modèle — mode expert",
+    "prefix": "modelExpert",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt",
+    "anchor": "private fun showModifiers(visible: Boolean)",
+    "note": "Même espace de travail avec « Expert Mode » coché : la section « Simulation modifiers » et ses commandes apparaissent, les blocs de programmation sont dépliés. C'est le sur-ensemble du mode normal.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "editor-agent",
+    "file": "09-editor-agent.yaml",
+    "id": "editor-agent",
+    "title": "Éditeur d'agent (grain)",
+    "prefix": "agent",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/GrainEditController.kt",
+    "anchor": "class GrainEditController",
+    "note": "Éditeur d'un agent : informations, affichage, description, demi-vie, déplacement, conditions aux limites, productions, influences, perméabilité, propriétés.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "editor-behaviour",
+    "file": "10-editor-behaviour.yaml",
+    "id": "editor-behaviour",
+    "title": "Éditeur de comportement",
+    "prefix": "behaviour",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/BehaviourEditController.kt",
+    "anchor": "class BehaviourEditController",
+    "note": "Éditeur d'un comportement : nom, description, conditions (âge, seuils de champs, nombre de voisins), conditions aux limites, réactions (réactif, direction, produit, transfert de propriété), vitesse, influences de champs.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "editor-field",
+    "file": "11-editor-field.yaml",
+    "id": "editor-field",
+    "title": "Éditeur de champ",
+    "prefix": "field",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/FieldEditController.kt",
+    "anchor": "class FieldEditController",
+    "note": "Éditeur d'un champ : nom, identifiant, affichage, description, demi-vie, déplacement, domaine torique, formule d'évolution, opacité.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "editor-modifier",
+    "file": "12-editor-modifier.yaml",
+    "id": "editor-modifier",
+    "title": "Éditeur de modificateur",
+    "prefix": "modifier",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModifierEditController.kt",
+    "anchor": "class ModifierEditController",
+    "note": "Éditeur d'un modificateur de simulation (mode expert) : nom, description, probabilité, activation, condition, actions hors cellule.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "dialog-about",
+    "file": "13-dialog-about.yaml",
+    "id": "dialog-about",
+    "title": "Dialogue À propos",
+    "prefix": "about",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt",
+    "anchor": "About NetBioDyn",
+    "note": "Boîte modale « About NetBioDyn » : en-tête, tableau des informations de version et bouton de fermeture. Le fond assombri (modal-background) n'est pas un bloc de layout.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "settings-environment",
+    "file": "04-settings-environment.yaml",
+    "id": "settings-environment",
+    "title": "Paramètres — sous-onglet Environment",
+    "prefix": "settings.environment",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt",
+    "anchor": "private val environmentPage = TabPage(",
+    "note": "Carte Environment : taille de la grille et préréglages, mode preset/custom, largeur, hauteur, saturation minimale, grille, couleur de fond, info valeurs, image de texture.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "settings-curves",
+    "file": "05-settings-curves.yaml",
+    "id": "settings-curves",
+    "title": "Paramètres — sous-onglet Curves",
+    "prefix": "settings.curves",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt",
+    "anchor": "private val curvesPage = TabPage(",
+    "note": "Carte Curves : fenêtre glissante et taille de la fenêtre.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "settings-model",
+    "file": "06-settings-model.yaml",
+    "id": "settings-model",
+    "title": "Paramètres — sous-onglet Model",
+    "prefix": "settings.model",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt",
+    "anchor": "private val modelPage = TabPage(",
+    "note": "Carte Model : une seule case à cocher, l'affichage des avertissements.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "settings-records",
+    "file": "07-settings-records.yaml",
+    "id": "settings-records",
+    "title": "Paramètres — sous-onglet Records",
+    "prefix": "settings.records",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt",
+    "anchor": "private val recordsPage = TabPage(",
+    "note": "Carte Records : section Captures (format, qualité JPEG, résolution, pixels par cellule), section Curves (séparateur CSV) et aide contextuelle.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "dialog-stencil",
+    "file": "14-dialog-stencil.yaml",
+    "id": "dialog-stencil",
+    "title": "Dialogue Pochoir",
+    "prefix": "stencil",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/StencilDialog.kt",
+    "anchor": "class StencilDialog",
+    "note": "Boîte modale « Load a stencil » : choix du motif, sélection de fichier, explication du rôle du pochoir dans le presse-papiers.",
+    "measured_at": "2026-12-09"
+  },
+  {
+    "key": "settings",
+    "file": "03-settings.yaml",
+    "id": "settings",
+    "title": "Onglet Paramètres — sous-onglet Simulation",
+    "prefix": "settings",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt",
+    "anchor": "TabPages(simulationPage, environmentPage, curvesPage, modelPage, recordsPage",
+    "note": "Écran Paramètres tel qu'il s'ouvre : colonne de structure, barre des cinq sous-onglets et carte Simulation (graine aléatoire, plan de mise à jour). Les quatre autres cartes ont leur propre fichier (`04` à `07`).",
+    "measured_at": "2026-12-09"
+  }
+]

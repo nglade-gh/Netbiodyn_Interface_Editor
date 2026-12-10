@@ -1,0 +1,18 @@
+{
+  "files": [
+    "01-simulation.yaml",
+    "02-model.yaml",
+    "02b-model-expert.yaml",
+    "03-settings.yaml",
+    "04-settings-environment.yaml",
+    "05-settings-curves.yaml",
+    "06-settings-model.yaml",
+    "07-settings-records.yaml",
+    "09-editor-agent.yaml",
+    "10-editor-behaviour.yaml",
+    "11-editor-field.yaml",
+    "12-editor-modifier.yaml",
+    "13-dialog-about.yaml",
+    "14-dialog-stencil.yaml"
+  ]
+}

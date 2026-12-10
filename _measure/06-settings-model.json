@@ -1,0 +1,51 @@
+{
+ "viewport": [
+  1280,
+  720
+ ],
+ "column": [
+  332,
+  140,
+  901,
+  576
+ ],
+ "box": {
+  "r": [
+   340,
+   256,
+   885,
+   52
+  ],
+  "cls": "box",
+  "pad": "8px"
+ },
+ "kids": [
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    264,
+    869,
+    20
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Display warnings",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "w": 13,
+     "h": 13,
+     "x": 503,
+     "val": "on"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: editor-modifier
+title: 'Éditeur de modificateur'
+notes: >
+  Éditeur d'un modificateur de simulation (mode expert) : nom, description, probabilité, activation, condition, actions hors cellule.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModifierEditController.kt
+  measured_at: 2026-12-09
+  viewport: [1280, 900]
+
+root:
+  id: modifier.page
+  role: container
+  title: 'box editor'
+  css: { tag: div, class: 'box editor' }
+  layout:
+    display: { current: block, target: block }
+    padding: { current: '0px 8px 8px', target: '0px 8px 8px' }
+    size:
+      width: { current: 869px, target: 869px, rule: fixed }
+      height: { current: 383px, target: 383px, rule: fixed }
+  style:
+    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+    border: { radius: { current: '0px 6px 6px', target: '0px 6px 6px' } }
+  children:
+    - id: modifier.name
+      role: control
+      title: Name
+      css: { tag: div, class: 'field is-horizontal', labelTag: label, labelClass: label }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 853px, target: 853px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 0px }
+        snap: { grid: 1px }
+      text:
+        key: Name
+        en: { current: Name, target: Name }
+        fr: { current: Nom, target: Nom }
+      children:
+        - id: modifier.nameInput
+          role: control
+          title: 'input is-static'
+          css: { tag: input, class: 'input is-static', type: text }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+            size:
+              width: { current: 433px, target: 433px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 162px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+        - id: modifier.id0
+          role: container
+          title: 'ID = 0'
+          css: { tag: div, class: control }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 246px, target: 246px, rule: fixed }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 607px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: 'ID = 0'
+            en: { current: 'ID = 0', target: 'ID = 0' }
+            fr: { current: 'ID = 0', target: 'ID = 0' }
+          children:
+            - id: modifier.id0-2
+              role: control
+              title: 'ID = 0'
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 246px, target: 246px, rule: fill }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: 'ID = 0'
+                en: { current: 'ID = 0', target: 'ID = 0' }
+                fr: { current: 'ID = 0', target: 'ID = 0' }
+    - id: modifier.description
+      role: control
+      title: Description
+      css: { tag: div, class: 'field is-horizontal', labelTag: label, labelClass: label }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 853px, target: 853px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 52px }
+        snap: { grid: 1px }
+      text:
+        key: Description
+        en: { current: Description, target: Description }
+        fr: { current: Description, target: Description }
+      children:
+        - id: modifier.descriptionInput
+          role: control
+          title: 'input is-static'
+          css: { tag: input, class: 'input is-static', type: text }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+            size:
+              width: { current: 691px, target: 691px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 162px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+    - id: modifier.probability
+      role: control
+      title: Probability
+      css: { tag: div, class: 'field is-horizontal', labelTag: label, labelClass: label }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 853px, target: 853px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 104px }
+        snap: { grid: 1px }
+      text:
+        key: Probability
+        en: { current: Probability, target: Probability }
+        fr: { current: 'Probabilité', target: 'Probabilité' }
+      children:
+        - id: modifier.probabilityInput
+          role: control
+          title: 'input is-static'
+          css: { tag: input, class: 'input is-static', type: text }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+            size:
+              width: { current: 691px, target: 691px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 162px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+    - id: modifier.active
+      role: control
+      title: Active
+      css: { tag: div, class: 'field is-horizontal', labelTag: label, labelClass: label }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 853px, target: 853px, rule: fixed }
+          height: { current: 25px, target: 25px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 156px }
+        snap: { grid: 1px }
+      text:
+        key: Active
+        en: { current: Active, target: Active }
+        fr: { current: Actif, target: Actif }
+      children:
+        - id: modifier.active-2
+          role: control
+          title: Active
+          css: { tag: div, class: field }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 691px, target: 691px, rule: fixed }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 162px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Active
+            en: { current: Active, target: Active }
+            fr: { current: Actif, target: Actif }
+          children:
+            - id: modifier.activeSwitch
+              role: control
+              title: 'switch is-rounded is-outlined'
+              css: { tag: input, class: 'switch is-rounded is-outlined', type: checkbox }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 13px, target: 13px, rule: fixed }
+                  height: { current: 13px, target: 13px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: modifier.condition
+      role: control
+      title: Condition
+      css: { tag: div, class: 'field is-horizontal', labelTag: label, labelClass: label }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 853px, target: 853px, rule: fixed }
+          height: { current: 60px, target: 60px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 193px }
+        snap: { grid: 1px }
+      text:
+        key: Condition
+        en: { current: Condition, target: Condition }
+        fr: { current: Condition, target: Condition }
+      children:
+        - id: modifier.help
+          role: control
+          title: Help
+          css: { tag: button, class: 'button is-info is-small', type: submit }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '5px 12px', target: '5px 12px' }
+            size:
+              width: { current: 53px, target: 53px, rule: fixed }
+              height: { current: 30px, target: 30px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 152px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 2px, target: 2px } }
+            font: { size: { current: 12px, target: 12px } }
+          text:
+            key: Help
+            en: { current: Help, target: Help }
+            fr: { current: Aide, target: Aide }
+        - id: modifier.conditionArea
+          role: control
+          title: 'textarea is-static'
+          css: { tag: textarea, class: 'textarea is-static', type: textarea }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: 11px, target: 11px }
+            size:
+              width: { current: 627px, target: 627px, rule: fixed }
+              height: { current: 60px, target: 60px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 216px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+    - id: modifier.actions
+      role: control
+      title: Actions
+      css: { tag: div, class: 'field is-horizontal', labelTag: label, labelClass: label }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 853px, target: 853px, rule: fixed }
+          height: { current: 60px, target: 60px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 265px }
+        snap: { grid: 1px }
+      text:
+        key: Actions
+        en: { current: Actions, target: Actions }
+        fr: { current: Actions, target: Actions }
+      children:
+        - id: modifier.help-2
+          role: control
+          title: Help
+          css: { tag: button, class: 'button is-info is-small', type: submit }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '5px 12px', target: '5px 12px' }
+            size:
+              width: { current: 53px, target: 53px, rule: fixed }
+              height: { current: 30px, target: 30px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 152px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 2px, target: 2px } }
+            font: { size: { current: 12px, target: 12px } }
+          text:
+            key: Help
+            en: { current: Help, target: Help }
+            fr: { current: Aide, target: Aide }
+        - id: modifier.actionsArea
+          role: control
+          title: 'textarea is-static'
+          css: { tag: textarea, class: 'textarea is-static', type: textarea }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: 11px, target: 11px }
+            size:
+              width: { current: 627px, target: 627px, rule: fixed }
+              height: { current: 60px, target: 60px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 216px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+    - id: modifier.theConditionAndTheActionsAreEvalua
+      role: text
+      title: 'The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).'
+      css: { tag: p }
+      layout:
+        display: { current: block, target: block }
+        size:
+          width: { current: 853px, target: 853px, rule: fixed }
+          height: { current: 38px, target: 38px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 8px, y: 337px }
+        snap: { grid: 1px }
+      text:
+        key: 'The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).'
+        en: { current: 'The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).', target: 'The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).' }
+        fr: { current: 'The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).', target: 'The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).' }

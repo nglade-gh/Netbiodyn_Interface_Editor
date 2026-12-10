@@ -1,0 +1,221 @@
+{
+ "viewport": [
+  1280,
+  720
+ ],
+ "column": [
+  332,
+  140,
+  901,
+  659
+ ],
+ "box": {
+  "r": [
+   340,
+   256,
+   885,
+   535
+  ],
+  "cls": "box",
+  "pad": "8px"
+ },
+ "kids": [
+  {
+   "tag": "h1",
+   "cls": "subtitle",
+   "r": [
+    348,
+    264,
+    869,
+    25
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "24px",
+    "0px"
+   ],
+   "txt": "Captures",
+   "ctrls": []
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    313,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Picture format|JPEG|PNG",
+   "ctrls": [
+    {
+     "tag": "select",
+     "type": "select-one",
+     "w": 95,
+     "h": 40,
+     "x": 348,
+     "val": "JPEG"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    396,
+    869,
+    65
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "JPEG quality|0.95",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "range",
+     "w": 869,
+     "h": 16,
+     "x": 348,
+     "val": "0.95"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    477,
+    869,
+    47
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Resolution| Screen size Grid size",
+   "ctrls": [
+    {
+     "tag": "input",
+     "type": "radio",
+     "w": 13,
+     "h": 13,
+     "x": 348,
+     "val": "screen"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "w": 13,
+     "h": 13,
+     "x": 465,
+     "val": "grid"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    540,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "Pixels per cell|1|2|3|4|5|6|7|8",
+   "ctrls": [
+    {
+     "tag": "select",
+     "type": "select-one",
+     "w": 69,
+     "h": 40,
+     "x": 348,
+     "val": "4"
+    }
+   ]
+  },
+  {
+   "tag": "h1",
+   "cls": "subtitle",
+   "r": [
+    348,
+    623,
+    869,
+    25
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "24px",
+    "0px"
+   ],
+   "txt": "Curves",
+   "ctrls": []
+  },
+  {
+   "tag": "div",
+   "cls": "field",
+   "r": [
+    348,
+    672,
+    869,
+    67
+   ],
+   "margin": [
+    "0px",
+    "0px",
+    "16px",
+    "0px"
+   ],
+   "txt": "CSV column separator|Tabulation|Comma|Semicolon|Space",
+   "ctrls": [
+    {
+     "tag": "select",
+     "type": "select-one",
+     "w": 141,
+     "h": 40,
+     "x": 348,
+     "val": "Tabulation"
+    }
+   ]
+  },
+  {
+   "tag": "p",
+   "cls": "help",
+   "r": [
+    348,
+    755,
+    869,
+    28
+   ],
+   "margin": [
+    "4px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "txt": "These settings are kept by this browser, not in the project file.|Open the help",
+   "ctrls": []
+  }
+ ]
+}

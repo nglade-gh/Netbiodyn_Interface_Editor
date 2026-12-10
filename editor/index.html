@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NetBioDyn — éditeur de layouts</title>
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <header class="app-bar">
+    <strong>NetBioDyn · éditeur de layouts</strong>
+    <label class="inline">
+      <span>Fichier</span>
+      <select id="layoutSelect"></select>
+    </label>
+    <label class="inline">
+      <span>Largeur simulée</span>
+      <select id="viewportSelect">
+        <option>1280</option>
+        <option>1024</option>
+        <option>768</option>
+        <option>1920</option>
+        <option>2560</option>
+        <option>3840</option>
+        <option value="custom">libre…</option>
+      </select>
+      <input id="viewportCustom" type="number" min="480" max="2400" step="1" value="1280" hidden>
+    </label>
+    <label class="inline">
+      <span>Grille</span>
+      <select id="snapSelect">
+        <option>1</option><option>2</option><option>4</option>
+        <option selected>8</option><option>16</option><option>24</option>
+        <option value="0">aucune</option>
+      </select>
+      <label class="check"><input id="showGrid" type="checkbox" checked> afficher</label>
+    </label>
+    <label class="check" title="Position réelle des blocs (placement mesuré) au lieu du flux calculé">
+      <input id="positionToggle" type="checkbox" checked> Position (css)
+    </label>
+    <label class="check" title="Rayon, épaisseur et couleur de bordure mesurés">
+      <input id="shapeToggle" type="checkbox"> Formes (css)
+    </label>
+    <label class="check" title="Fond et couleur de texte mesurés">
+      <input id="styleToggle" type="checkbox"> Style (css)
+    </label>
+    <label class="check" title="Texte réel des boutons et des zones de texte">
+      <input id="textToggle" type="checkbox"> Texte
+    </label>
+    <label class="inline" id="localeWrap" title="Langue des libellés affichés">
+      <select id="localeSelect">
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+      </select>
+    </label>
+    <span class="spacer"></span>
+    <button id="helpButton" title="Aide de l'éditeur (H)">Aide</button>
+    <button id="undoButton" disabled title="Annuler (Ctrl+Z)">↶</button>
+    <button id="redoButton" disabled title="Rétablir (Ctrl+Shift+Z)">↷</button>
+    <span id="status" class="status">aucun fichier chargé</span>
+    <button id="exportButton" class="primary" disabled>Exporter les YAML + diff</button>
+  </header>
+
+  <main class="workspace">
+    <aside class="panel tree-panel">
+      <h2>Composants</h2>
+      <div id="tree" class="tree"></div>
+      <label class="file-load">
+        <span>Charger un YAML local</span>
+        <input id="fileInput" type="file" accept=".yaml,.yml">
+      </label>
+    </aside>
+    <div class="resizer" id="resizeLeft" title="Glisser pour élargir l'explorateur"></div>
+
+    <section class="canvas-panel">
+      <div id="preview" class="preview"></div>
+    </section>
+
+    <div class="resizer" id="resizeRight" title="Glisser pour élargir l'inspecteur"></div>
+    <aside class="panel inspector-panel">
+      <nav class="side-tabs">
+        <button data-tab="props" class="active">Propriétés</button>
+        <button data-tab="yaml">YAML</button>
+        <button data-tab="css">CSS</button>
+        <button data-tab="diff">Diff</button>
+        <button data-tab="notes">Notes</button>
+      </nav>
+      <div id="tab-props" class="tab-body"></div>
+      <div id="tab-yaml" class="tab-body" hidden>
+        <div class="yaml-actions">
+          <button id="copyYaml">Copier</button>
+          <button id="downloadYaml">Télécharger</button>
+          <button id="applyYaml" class="primary">Appliquer</button>
+        </div>
+        <div id="yamlError" class="yaml-error" hidden></div>
+        <p class="yaml-hint">Cette zone est modifiable : le YAML saisi est relu et la maquette se met à jour.</p>
+        <textarea id="yamlView" class="yaml-view yaml-editor" spellcheck="false"></textarea>
+      </div>
+      <div id="tab-css" class="tab-body" hidden>
+        <div class="yaml-actions">
+          <button id="cssEditButton" class="primary">Éditer le CSS…</button>
+        </div>
+        <p class="yaml-hint">
+          CSS et style du bloc sélectionné, tels que mesurés puis modifiés. Ctrl+clic sur un bloc
+          (aperçu ou explorateur) ouvre directement l'édition.
+        </p>
+        <textarea id="cssView" class="yaml-view" spellcheck="false" readonly></textarea>
+      </div>
+      <div id="tab-diff" class="tab-body" hidden><div id="diffView" class="diff-view"></div></div>
+      <div id="tab-notes" class="tab-body" hidden><div id="notesView" class="notes-view"></div></div>
+    </aside>
+  </main>
+
+  <dialog id="cssDialog" class="help-dialog css-dialog">
+    <header class="help-head">
+      <h2>CSS du bloc <code id="cssDialogTitle"></code></h2>
+      <button id="cssDialogClose">Fermer</button>
+    </header>
+    <div class="help-body">
+      <p class="yaml-hint">
+        Ces valeurs viennent du style calculé de l'application. Modifier une valeur écrit un
+        <code>target</code> ; rien n'est appliqué au code de l'application.
+      </p>
+      <div id="cssDialogBody"></div>
+      <div class="yaml-actions">
+        <button id="cssDialogApply" class="primary">Appliquer</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="helpDialog" class="help-dialog">
+    <header class="help-head">
+      <h2>Utiliser l'éditeur de layouts</h2>
+      <form method="dialog"><button class="primary">Fermer</button></form>
+    </header>
+    <div class="help-body">
+      <h3>Quatre axes pour appliquer le CSS</h3>
+      <p>L'aperçu est la vraie page HTML : chaque bloc porte sa balise et ses classes mesurées, dans
+      une iframe qui charge la feuille de style de NetBioDyn. Les cases n'ajoutent rien, elles
+      <em>éteignent</em> une couche quand on les décoche.</p>
+      <ul>
+        <li><strong>Position (css)</strong> (coché par défaut) : chaque bloc est posé à sa position
+          réelle, celle du <code>placement</code> mesuré, relative à son parent. Décoché, la
+          maquette retombe sur la mise en page de Bulma — utile pour lire la structure, pas pour
+          juger le rendu.</li>
+        <li><strong>Formes (css)</strong> : rayon, bordure et ombre rendus par le CSS.</li>
+        <li><strong>Style (css)</strong> : fonds et couleurs rendus par le CSS.</li>
+        <li><strong>Texte</strong> : libellés réels des blocs ; décoché, les identifiants
+          s'affichent à la place.</li>
+        <li>Avec les quatre cases cochées, l'aperçu est le rendu le plus proche de l'application ;
+          les icônes FontAwesome manquent (l'application les charge depuis un CDN).</li>
+      </ul>
+
+      <h3>Déplacer un bloc</h3>
+      <ul>
+        <li><strong>Glisser-déposer</strong> : attraper un bloc dans l'aperçu et le déposer ; le
+          décalage est quantifié par la grille et écrit dans <code>placement.offset</code> au
+          relâchement.</li>
+        <li>Au clavier : bloc sélectionné + <strong>flèches</strong> = un pas de grille,
+          <kbd>Maj</kbd> + flèche = dix pas.</li>
+        <li>Le décalage se règle aussi à la main dans l'inspecteur
+          (<em>placement → offset x / y</em>).</li>
+      </ul>
+
+      <h3>CSS d'un bloc</h3>
+      <ul>
+        <li><kbd>Ctrl</kbd> + clic sur un bloc dans l'aperçu, ou sur sa ligne dans l'explorateur :
+          ouvre l'édition CSS (balise, classes, fond, texte, bordure, rayon, police).</li>
+        <li>L'onglet <strong>CSS</strong> montre, pour le bloc sélectionné, le <code>css</code> et
+          le <code>style</code> mesurés puis modifiés.</li>
+      </ul>
+
+      <h3>Panneaux</h3>
+      <p>Les séparateurs verticaux s'attrapent à la souris pour élargir l'explorateur ou
+      l'inspecteur ; les largeurs sont conservées d'une session à l'autre.</p>
+
+      <h3>Explorateur</h3>
+      <p>Chaque bloc qui contient d'autres blocs porte un triangle : <code>▶</code> plié,
+      <code>▼</code> déplié. Les feuilles n'ont pas de triangle.</p>
+
+      <h3>Sélectionner et modifier</h3>
+      <ul>
+        <li>Cliquer un bloc dans l'aperçu, ou son identifiant dans l'arbre à gauche.</li>
+        <li>L'inspecteur (à droite) montre toutes les propriétés du bloc : disposition, tailles,
+          marges, <code>placement</code>, style, textes EN/FR, notes.</li>
+        <li>Une valeur modifiée s'écrit dans le <code>target</code> : <code>current</code> reste la
+          mesure d'origine, et les écarts apparaissent en pointillés orange ainsi que dans le
+          <code>diff</code>.</li>
+        <li>L'onglet <strong>YAML</strong> est éditable : le texte saisi est relu et la maquette se
+          met à jour, dans un sens comme dans l'autre.</li>
+      </ul>
+
+      <h3>Grille et langue</h3>
+      <p>La grille s'affiche en points gris au-dessus de tout l'aperçu, à chaque intersection,
+      dans les deux rendus. Son pas se choisit dans le bandeau (1 à 24 px, ou « aucune ») ; c'est
+      aussi le pas du déplacement au clavier.</p>
+
+      <h3>Langue</h3>
+      <p>En rendu réaliste ou CSS, le sélecteur <code>EN / FR</code> choisit la langue des libellés,
+      lue dans les blocs <code>text:</code> des nœuds (clé i18n + traductions du catalogue).</p>
+
+      <h3>Historique et export</h3>
+      <ul>
+        <li><kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>Z</kbd> : annuler,
+          rétablir (60 pas).</li>
+        <li><strong>Exporter</strong> télécharge le YAML du fichier courant et un <code>diff.md</code>
+          des propriétés modifiées. Rien n'est envoyé à un serveur.</li>
+      </ul>
+
+      <h3>Ce que l'éditeur ne fait pas</h3>
+      <ul>
+        <li>Il ne modifie jamais <code>current</code> (seul un nouveau relevé le fait), ni un nœud
+          <code>locked</code>, ni l'ordre des enfants.</li>
+        <li>Le rendu CSS reste une projection : le schéma ne décrit pas les options d'une liste ni
+          la valeur d'un curseur, seulement les blocs et leurs textes.</li>
+        <li>Un fichier = un écran ou une carte d'onglet ; l'export porte sur le fichier chargé.</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

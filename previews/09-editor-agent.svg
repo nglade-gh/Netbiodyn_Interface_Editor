@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="917" height="1136" viewBox="0 0 917 1136" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">editor-agent — Éditeur d'agent (grain)</text>
+<text x="24" y="1122" font-size="10" fill="#8a8a95">viewport 1280×900 · racine 869×1060 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="agent.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="869.0" height="1060.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.page — Informations</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">869×1060</text>
+<g data-node="agent.informations-2" data-role="control" data-depth="1">
+<rect x="8.0" y="0.0" width="853.0" height="21.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.informations-2 — Informations</text>
+</g>
+<g data-node="agent.name" data-role="control" data-depth="1">
+<rect x="861.0" y="30.0" width="853.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="865.0" y="43.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.name — Name</text>
+<text x="865.0" y="56.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×40</text>
+<g data-node="agent.nameInput" data-role="control" data-depth="2">
+<rect x="1023.0" y="30.0" width="384.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1027.0" y="43.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.nameInput — input is-static</text>
+<text x="1027.0" y="56.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">384×40</text>
+</g>
+<g data-node="agent.id0" data-role="container" data-depth="2">
+<rect x="1803.0" y="30.0" width="295.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1807.0" y="43.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.id0 — ID = 0</text>
+<g data-node="agent.id0-2" data-role="control" data-depth="3">
+<rect x="1803.0" y="30.0" width="295.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1807.0" y="43.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.id0-2 — ID = 0</text>
+</g>
+</g>
+</g>
+<g data-node="agent.display" data-role="control" data-depth="1">
+<rect x="1714.0" y="82.0" width="853.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1718.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.display — Display</text>
+<text x="1718.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×40</text>
+<g data-node="agent.fieldHasAddons" data-role="control" data-depth="2">
+<rect x="1876.0" y="82.0" width="225.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1880.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.fieldHasAddons — field has-ad</text>
+<text x="1880.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">225×40</text>
+<g data-node="agent.buttonIsRounded" data-role="control" data-depth="3">
+<rect x="1876.0" y="82.0" width="80.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1880.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.butto</text>
+<text x="1880.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">80×40</text>
+</g>
+<g data-node="agent.buttonIsRounded-2" data-role="control" data-depth="3">
+<rect x="2035.0" y="82.0" width="80.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2039.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.butto</text>
+<text x="2039.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">80×40</text>
+</g>
+</g>
+<g data-node="agent.fieldIsGrouped" data-role="control" data-depth="2">
+<rect x="2339.0" y="82.0" width="282.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2343.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.fieldIsGrouped — field is-grouped</text>
+<text x="2343.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">282×40</text>
+<g data-node="agent.size" data-role="container" data-depth="3">
+<rect x="2339.0" y="82.0" width="37.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2343.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.</text>
+<g data-node="agent.size-2" data-role="control" data-depth="4">
+<rect x="2339.0" y="82.0" width="37.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2343.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.</text>
+</g>
+</g>
+<g data-node="agent.sliderIsSmallIsCircle" data-role="control" data-depth="3">
+<rect x="2425.0" y="98.0" width="129.0" height="6.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="agent.02" data-role="container" data-depth="3">
+<rect x="2695.0" y="82.0" width="25.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="agent.invisible" data-role="control" data-depth="2">
+<rect x="2914.0" y="82.0" width="160.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2918.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.invisible — Invisib</text>
+<g data-node="agent.invisibleSwitch" data-role="control" data-depth="3">
+<rect x="2914.0" y="82.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="agent.description" data-role="control" data-depth="1">
+<rect x="2567.0" y="134.0" width="853.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2571.0" y="147.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.description — Description</text>
+<text x="2571.0" y="160.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×40</text>
+<g data-node="agent.descriptionInput" data-role="control" data-depth="2">
+<rect x="2729.0" y="134.0" width="691.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2733.0" y="147.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.descriptionInput — input is-static</text>
+<text x="2733.0" y="160.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">691×40</text>
+</g>
+</g>
+<g data-node="agent.behavioursOfTheAgent" data-role="control" data-depth="1">
+<rect x="3420.0" y="186.0" width="853.0" height="21.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3424.0" y="199.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.behavioursOfTheAgent — Behaviours of the agent</text>
+</g>
+<g data-node="agent.halfLife" data-role="control" data-depth="1">
+<rect x="4273.0" y="216.0" width="853.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4277.0" y="229.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.halfLife — Half-life</text>
+<text x="4277.0" y="242.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×40</text>
+<g data-node="agent.halfLifeInput" data-role="control" data-depth="2">
+<rect x="4435.0" y="216.0" width="691.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4439.0" y="229.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.halfLifeInput — input is-static</text>
+<text x="4439.0" y="242.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">691×40</text>
+</g>
+</g>
+<g data-node="agent.movement" data-role="control" data-depth="1">
+<rect x="5126.0" y="268.0" width="853.0" height="54.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5130.0" y="281.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.movement — Movement</text>
+<text x="5130.0" y="294.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×54</text>
+<g data-node="agent.fieldIsGrouped-2" data-role="control" data-depth="2">
+<rect x="5288.0" y="268.0" width="466.0" height="54.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5292.0" y="281.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.fieldIsGrouped-2 — field is-grouped</text>
+<text x="5292.0" y="294.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">466×54</text>
+<g data-node="agent.speed" data-role="container" data-depth="3">
+<rect x="5288.0" y="268.0" width="50.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5292.0" y="281.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.</text>
+</g>
+<g data-node="agent.inputIsStatic" data-role="control" data-depth="3">
+<rect x="5401.0" y="268.0" width="242.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5405.0" y="281.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.inputIsStatic — input is-static</text>
+<text x="5405.0" y="294.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">242×40</text>
+</g>
+</g>
+</g>
+<g data-node="agent.boundaryConditions" data-role="container" data-depth="1">
+<rect x="5979.0" y="334.0" width="853.0" height="117.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5983.0" y="347.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.boundaryConditions — Boundary conditions</text>
+<text x="5983.0" y="360.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×117</text>
+<g data-node="agent.boundaryConditions-2" data-role="control" data-depth="2">
+<rect x="5987.0" y="342.0" width="279.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5991.0" y="355.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.boundaryConditions-2 — Boundary condit</text>
+</g>
+<g data-node="agent.fieldIsGrouped-3" data-role="control" data-depth="2">
+<rect x="6266.0" y="369.0" width="279.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6270.0" y="382.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.fieldIsGrouped-3 — field is-grouped</text>
+<g data-node="agent.left" data-role="control" data-depth="3">
+<rect x="6266.0" y="369.0" width="67.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6270.0" y="382.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.lef</text>
+<g data-node="agent.leftSwitch" data-role="control" data-depth="4">
+<rect x="6266.0" y="369.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="agent.right" data-role="control" data-depth="3">
+<rect x="6400.0" y="369.0" width="76.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6404.0" y="382.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.right</text>
+<g data-node="agent.rightSwitch" data-role="control" data-depth="4">
+<rect x="6400.0" y="369.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="agent.fieldIsGrouped-4" data-role="control" data-depth="2">
+<rect x="6545.0" y="412.0" width="279.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6549.0" y="425.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.fieldIsGrouped-4 — field is-grouped</text>
+<g data-node="agent.top" data-role="control" data-depth="3">
+<rect x="6545.0" y="412.0" width="64.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6549.0" y="425.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.top</text>
+<g data-node="agent.topSwitch" data-role="control" data-depth="4">
+<rect x="6545.0" y="412.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="agent.bottom" data-role="control" data-depth="3">
+<rect x="6674.0" y="412.0" width="88.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6678.0" y="425.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.bottom </text>
+<g data-node="agent.bottomSwitch" data-role="control" data-depth="4">
+<rect x="6674.0" y="412.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="agent.columnsIsMultiline" data-role="container" data-depth="1">
+<rect x="6824.0" y="493.0" width="0.0" height="335.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="agent.productions" data-role="container" data-depth="2">
+<rect x="6824.0" y="493.0" width="0.0" height="112.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="agent.productions-2" data-role="control" data-depth="3">
+<rect x="6832.0" y="501.0" width="0.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="agent.100" data-role="container" data-depth="3">
+<rect x="6824.0" y="556.0" width="290.0" height="56.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6828.0" y="569.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.100 — 1</text>
+<text x="6828.0" y="582.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">290×56</text>
+<g data-node="agent.100Slider" data-role="control" data-depth="4">
+<rect x="6832.0" y="580.0" width="129.0" height="8.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="agent.influences" data-role="container" data-depth="2">
+<rect x="6824.0" y="605.0" width="0.0" height="112.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="agent.influences-2" data-role="control" data-depth="3">
+<rect x="6832.0" y="613.0" width="0.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="agent.000" data-role="container" data-depth="3">
+<rect x="6824.0" y="667.0" width="290.0" height="56.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6828.0" y="680.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.000</text>
+<text x="6828.0" y="693.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">290×56</text>
+<g data-node="agent.000Slider" data-role="control" data-depth="4">
+<rect x="6832.0" y="691.0" width="129.0" height="8.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="agent.permeability" data-role="container" data-depth="2">
+<rect x="6824.0" y="717.0" width="0.0" height="112.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="agent.permeability-2" data-role="control" data-depth="3">
+<rect x="6832.0" y="725.0" width="0.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="agent.100-2" data-role="container" data-depth="3">
+<rect x="6824.0" y="779.0" width="290.0" height="56.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6828.0" y="792.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.100-2 — 1</text>
+<text x="6828.0" y="805.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">290×56</text>
+<g data-node="agent.100Slider-2" data-role="control" data-depth="4">
+<rect x="6832.0" y="803.0" width="129.0" height="8.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="agent.properties" data-role="control" data-depth="1">
+<rect x="6832.0" y="879.0" width="853.0" height="21.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6836.0" y="892.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.properties — Properties</text>
+</g>
+<g data-node="agent.level" data-role="widget" data-depth="1">
+<rect x="7693.0" y="917.0" width="837.0" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7697.0" y="930.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.level — level</text>
+<text x="7697.0" y="943.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">837×40</text>
+<g data-node="agent.levelLeft" data-role="widget" data-depth="2">
+<rect x="7693.0" y="937.5" width="11.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="agent.labelLevelItem" data-role="control" data-depth="3">
+<rect x="7693.0" y="937.5" width="11.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="agent.age" data-role="control" data-depth="2">
+<rect x="8438.0" y="917.0" width="344.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8442.0" y="930.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.age — Age</text>
+<text x="8442.0" y="943.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">344×40</text>
+<g data-node="agent.ageType" data-role="container" data-depth="3">
+<rect x="8469.0" y="917.0" width="72.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8473.0" y="930.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.ageT</text>
+<text x="8473.0" y="943.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">72×40</text>
+</g>
+<g data-node="agent.ageInput" data-role="control" data-depth="3">
+<rect x="8612.0" y="917.0" width="242.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8616.0" y="930.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.ageInput — input is-static</text>
+<text x="8616.0" y="943.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">242×40</text>
+</g>
+</g>
+</g>
+<g data-node="agent.addAProperty" data-role="control" data-depth="1">
+<rect x="8522.0" y="965.0" width="122.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8526.0" y="978.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.addAProperty</text>
+</g>
+<g data-node="agent.propertiesOfAnAgentAgeIsBuiltInIde" data-role="text" data-depth="1">
+<rect x="8644.0" y="995.0" width="853.0" height="57.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8648.0" y="1008.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">agent.propertiesOfAnAgentAgeIsBuiltInIde — Properties of an agent: age is built in (identifier 0) and gives the birth age of the agents of </text>
+<text x="8648.0" y="1021.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">853×57</text>
+</g>
+</g>
+</g></svg>
