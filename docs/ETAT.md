@@ -86,6 +86,13 @@
   la grille au moment du commit.
 - **`style:` généré** : le générateur écrit fond, couleur, bordure, rayon et police mesurés ; les
   valeurs par défaut de Bulma sont omises, donc un nœud sans `style:` a bien un fond transparent.
+- **Largeur simulée** : le cadre prend la largeur demandée, mais les `placement` n'ont été mesurés
+  qu'à une largeur (celle de `source.viewport`). À une autre largeur, le rendu abandonne les
+  positions et laisse le CSS mettre en page (`flowOnly`), avec une note sous l'aperçu ; sinon on
+  afficherait un décalage de 1280 px dans une fenêtre de 768.
+- **Fantôme** : quand « Style (css) » est décoché, une règle impose fond, bordure et couleur de
+  texte (`ghostFill`, `ghostEdge`, `ghostInk`, réglables dans l'onglet Réglages) — sans elle, tout
+  devient transparent et l'on ne voit plus les zones.
 - **Hauteur** : la colonne des paramètres suit la fenêtre (576 px à 720, davantage avec Records) ;
   toujours épingler la fenêtre avec `Emulation.setDeviceMetricsOverride` et noter la valeur.
 - **Vérification** : `node tools/verify-layout.mjs <fichiers>` jusqu'à 0 px de dérive, puis charger

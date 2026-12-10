@@ -335,6 +335,12 @@ body.resizing { cursor: col-resize; user-select: none; }
   font-size: 12px;
 }
 .css-row > span { color: var(--dim); }
+.css-row input[type=color] { width: 54px; height: 26px; padding: 0; border: 1px solid var(--edge); border-radius: 3px; background: #fff; }
+.preview-note {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: var(--dim);
+}
 .css-row input {
   font-family: var(--mono);
   font-size: 11px;

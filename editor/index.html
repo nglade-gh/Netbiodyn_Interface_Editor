@@ -82,6 +82,7 @@
         <button data-tab="props" class="active">Propriétés</button>
         <button data-tab="yaml">YAML</button>
         <button data-tab="css">CSS</button>
+        <button data-tab="settings">Réglages</button>
         <button data-tab="diff">Diff</button>
         <button data-tab="notes">Notes</button>
       </nav>
@@ -107,6 +108,15 @@
         <textarea id="cssView" class="yaml-view" spellcheck="false" readonly></textarea>
       </div>
       <div id="tab-diff" class="tab-body" hidden><div id="diffView" class="diff-view"></div></div>
+      <div id="tab-settings" class="tab-body" hidden>
+        <p class="yaml-hint">
+          Fantôme affiché quand « Style (css) » est décoché : les zones restent visibles, en gris.
+        </p>
+        <label class="css-row"><span>Remplissage</span><input id="ghostFill" type="color"></label>
+        <label class="css-row"><span>Cadre</span><input id="ghostEdge" type="color"></label>
+        <label class="css-row"><span>Texte</span><input id="ghostInk" type="color"></label>
+        <div class="yaml-actions"><button id="ghostReset">Réinitialiser</button></div>
+      </div>
       <div id="tab-notes" class="tab-body" hidden><div id="notesView" class="notes-view"></div></div>
     </aside>
   </main>
@@ -195,9 +205,19 @@
       dans les deux rendus. Son pas se choisit dans le bandeau (1 à 24 px, ou « aucune ») ; c'est
       aussi le pas du déplacement au clavier.</p>
 
+      <h3>Largeur simulée</h3>
+      <p>Le cadre prend la largeur choisie dans le bandeau. À une largeur différente de celle du
+      relevé, les positions mesurées sont abandonnées au profit de la mise en page CSS — un décalage
+      mesuré à 1280 px n'a pas de sens à 768 — et une note sous l'aperçu le rappelle.</p>
+
+      <h3>Réglages</h3>
+      <p>Quand « Style (css) » est décoché, les zones restent visibles en fantôme : cadre gris sur
+      fond très clair. Les trois couleurs (remplissage, cadre, texte) se règlent dans l'onglet
+      <strong>Réglages</strong> et sont conservées.</p>
+
       <h3>Langue</h3>
-      <p>En rendu réaliste ou CSS, le sélecteur <code>EN / FR</code> choisit la langue des libellés,
-      lue dans les blocs <code>text:</code> des nœuds (clé i18n + traductions du catalogue).</p>
+      <p>Le sélecteur <code>EN / FR</code> choisit la langue des libellés, lue dans les blocs
+      <code>text:</code> des nœuds (clé i18n et traductions du catalogue).</p>
 
       <h3>Historique et export</h3>
       <ul>

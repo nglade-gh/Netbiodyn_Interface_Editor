@@ -26,7 +26,13 @@ const state = {
   collapsed: new Set(),
   leftWidth: 240,
   rightWidth: 340,
+  ghostFill: "#f3f4f7",
+  ghostEdge: "#c3c7d1",
+  ghostInk: "#6d7180",
 };
+
+/** Le rendu bascule en flux quand la largeur simulée n'est pas celle du relevé. */
+let flowOnly = false;
 
 const el = (id) => document.getElementById(id);
 
@@ -45,6 +51,9 @@ function readPrefs() {
     }
     if (typeof raw.leftWidth === "number") state.leftWidth = raw.leftWidth;
     if (typeof raw.rightWidth === "number") state.rightWidth = raw.rightWidth;
+    for (const key of ["ghostFill", "ghostEdge", "ghostInk"]) {
+      if (typeof raw[key] === "string") state[key] = raw[key];
+    }
   } catch {
     /* stockage indisponible : les valeurs par défaut suffisent */
   }
@@ -62,6 +71,9 @@ function savePrefs() {
         cssText: state.cssText,
         leftWidth: state.leftWidth,
         rightWidth: state.rightWidth,
+        ghostFill: state.ghostFill,
+        ghostEdge: state.ghostEdge,
+        ghostInk: state.ghostInk,
       }),
     );
   } catch {
@@ -273,10 +285,15 @@ function frameStyles() {
     ".nbd-id { font: 10px/1 ui-monospace, monospace; color: #7a7a85; }",
   ];
   if (!state.cssShape) {
-    rules.push("[data-node] { border-radius: 0 !important; border-color: transparent !important; box-shadow: none !important; }");
+    rules.push("[data-node] { border-radius: 0 !important; box-shadow: none !important; }");
+    if (state.cssStyle) rules.push("[data-node] { border-color: transparent !important; }");
   }
   if (!state.cssStyle) {
-    rules.push("[data-node] { background: transparent !important; background-image: none !important; color: #31313a !important; }");
+    // fantôme : un cadre gris rempli de gris très clair, pour voir les zones même sans couleur
+    rules.push(
+      `[data-node] { background: ${state.ghostFill} !important; background-image: none !important;` +
+        ` color: ${state.ghostInk} !important; border: 1px solid ${state.ghostEdge} !important; }`,
+    );
   }
   if (!state.cssText) {
     rules.push("[data-node] { font-family: ui-monospace, monospace !important; font-size: 11px !important; font-weight: 400 !important; }");
@@ -284,11 +301,20 @@ function frameStyles() {
   return rules.join("\n");
 }
 
+/** Largeur à laquelle le fichier a été relevé : au-delà, les positions mesurées ne valent plus. */
+function measuredViewport() {
+  const declared = Number(state.layout?.source?.viewport?.[0]);
+  return Number.isFinite(declared) && declared > 0 ? declared : 1280;
+}
+
 function renderPreview() {
   const host = el("preview");
   host.innerHTML = "";
   if (!state.layout) return;
-  const box = rootBox(state.layout, [state.viewport, 720]);
+  const reference = measuredViewport();
+  flowOnly = Math.abs(state.viewport - reference) > 1;
+  const height = rootBox(state.layout, [state.viewport, 720]).h;
+  const box = { x: 0, y: 0, w: state.viewport, h: height };
   const frame = document.createElement("iframe");
   frame.className = "html-frame";
   frame.setAttribute("scrolling", "no");
@@ -297,6 +323,14 @@ function renderPreview() {
   host.appendChild(frame);
   fillFrame(frame, box);
   if (state.showGrid && state.snap > 0) host.appendChild(gridOverlay(box));
+  if (flowOnly) {
+    const note = document.createElement("p");
+    note.className = "preview-note";
+    note.textContent =
+      `Largeur ${state.viewport} px : position mesurée désactivée (relevé à ${reference} px), ` +
+      "mise en page CSS seule.";
+    host.appendChild(note);
+  }
 }
 
 /** Grille de placement : des points gris aux intersections, au-dessus de tout l'aperçu. */
@@ -343,9 +377,14 @@ function buildNode(doc, node, box, parent) {
   const hasPlacement = Boolean(
     node.placement && (readValue(node.placement.mode) === "absolute" || readValue(node.placement.offset)),
   );
+  const applyPosition = state.cssPosition && !flowOnly;
 
-  if (state.cssPosition) {
-    if (parent && hasPlacement) {
+  if (!parent) {
+    // la racine occupe la fenêtre simulée ; sa hauteur reste celle du relevé
+    element.style.width = !applyPosition || rule === "fill" ? "100%" : width ?? `${Math.round(box.w)}px`;
+    element.style.height = `${Math.round(box.h)}px`;
+  } else if (applyPosition) {
+    if (hasPlacement) {
       const pad = paddingOfNode(parent);
       const offsetX = readValue(node.placement?.offset?.x) ?? "0px";
       const offsetY = readValue(node.placement?.offset?.y) ?? "0px";
@@ -353,14 +392,9 @@ function buildNode(doc, node, box, parent) {
       element.style.left = `${(parseFloat(offsetX) || 0) + pad.left}px`;
       element.style.top = `${(parseFloat(offsetY) || 0) + pad.top}px`;
     }
-    if (parent) {
-      if (rule === "fill") element.style.width = "100%";
-      else if (width) element.style.width = width;
-      if (height) element.style.height = height;
-    } else {
-      element.style.width = `${Math.round(box.w)}px`;
-      element.style.height = `${Math.round(box.h)}px`;
-    }
+    if (rule === "fill") element.style.width = "100%";
+    else if (width) element.style.width = width;
+    if (height) element.style.height = height;
   }
 
   // texte : le libellé réel, ou l'identifiant quand l'axe Texte est décoché
@@ -1231,7 +1265,7 @@ el("viewportCustom").addEventListener("change", (event) => {
 for (const button of document.querySelectorAll(".side-tabs button")) {
   button.addEventListener("click", () => {
     for (const other of document.querySelectorAll(".side-tabs button")) other.classList.toggle("active", other === button);
-    for (const name of ["props", "yaml", "css", "diff", "notes"]) {
+    for (const name of ["props", "yaml", "css", "settings", "diff", "notes"]) {
       const panel = el(`tab-${name}`);
       if (panel) panel.hidden = name !== button.dataset.tab;
     }
@@ -1444,6 +1478,23 @@ el("applyYaml").addEventListener("click", () => applyYamlText(el("yamlView").val
 el("cssDialogApply").addEventListener("click", applyCssDialog);
 el("cssDialogClose").addEventListener("click", () => el("cssDialog").close());
 el("cssEditButton").addEventListener("click", () => openCssDialog(state.selected));
+
+/* Couleurs du fantôme (onglet Réglages) */
+for (const key of ["ghostFill", "ghostEdge", "ghostInk"]) {
+  el(key).value = state[key];
+  el(key).addEventListener("input", (event) => {
+    state[key] = event.target.value;
+    savePrefs();
+    renderPreview();
+  });
+}
+
+el("ghostReset").addEventListener("click", () => {
+  Object.assign(state, { ghostFill: "#f3f4f7", ghostEdge: "#c3c7d1", ghostInk: "#6d7180" });
+  for (const key of ["ghostFill", "ghostEdge", "ghostInk"]) el(key).value = state[key];
+  savePrefs();
+  renderPreview();
+});
 
 initResizers();
 init();
