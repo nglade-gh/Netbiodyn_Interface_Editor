@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1413" height="756" viewBox="0 0 1413 756" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">settings-environment — Paramètres — sous-onglet Environment</text>
+<text x="24" y="742" font-size="10" fill="#8a8a95">viewport 1920×900 · racine 1365×680 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="settings.environment.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="1365.0" height="680.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.page — box</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1365×680</text>
+<g data-node="settings.environment.size" data-role="control" data-depth="1">
+<rect x="8.0" y="8.0" width="167.0" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.size </text>
+<text x="12.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">167×67</text>
+<g data-node="settings.environment.size-2" data-role="control" data-depth="2">
+<rect x="8.0" y="8.0" width="78.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.en</text>
+</g>
+<g data-node="settings.environment.sizeSelect" data-role="control" data-depth="2">
+<rect x="86.0" y="35.0" width="89.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="90.0" y="48.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.envi</text>
+<text x="90.0" y="61.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">89×40</text>
+</g>
+</g>
+<g data-node="settings.environment.preset" data-role="control" data-depth="1">
+<rect x="175.0" y="91.0" width="167.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="179.0" y="104.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.prese</text>
+<g data-node="settings.environment.presetRadio" data-role="control" data-depth="2">
+<rect x="175.0" y="93.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="settings.environment.presetRadio-2" data-role="control" data-depth="2">
+<rect x="264.0" y="93.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.environment.width" data-role="control" data-depth="1">
+<rect x="342.0" y="127.0" width="167.0" height="83.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="346.0" y="140.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.width</text>
+<text x="346.0" y="153.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">167×83</text>
+<g data-node="settings.environment.width-2" data-role="control" data-depth="2">
+<rect x="342.0" y="127.0" width="83.5" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="346.0" y="140.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+</g>
+<g data-node="settings.environment.fieldHasAddons" data-role="control" data-depth="2">
+<rect x="425.5" y="154.0" width="83.5" height="56.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="429.5" y="167.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+<text x="429.5" y="180.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">84×56</text>
+<g data-node="settings.environment.button" data-role="control" data-depth="3">
+<rect x="425.5" y="154.0" width="40.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="429.5" y="167.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.environment.inputIsStatic" data-role="control" data-depth="3">
+<rect x="505.5" y="154.0" width="202.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="509.5" y="167.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.inputIsStat</text>
+<text x="509.5" y="180.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">202×40</text>
+</g>
+<g data-node="settings.environment.button-2" data-role="control" data-depth="3">
+<rect x="909.5" y="154.0" width="47.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="913.5" y="167.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+</g>
+<g data-node="settings.environment.height" data-role="control" data-depth="1">
+<rect x="509.0" y="226.0" width="167.0" height="83.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="513.0" y="239.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.heigh</text>
+<text x="513.0" y="252.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">167×83</text>
+<g data-node="settings.environment.height-2" data-role="control" data-depth="2">
+<rect x="509.0" y="226.0" width="83.5" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="513.0" y="239.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+</g>
+<g data-node="settings.environment.fieldHasAddons-2" data-role="control" data-depth="2">
+<rect x="592.5" y="253.0" width="83.5" height="56.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="596.5" y="266.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+<text x="596.5" y="279.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">84×56</text>
+<g data-node="settings.environment.button-3" data-role="control" data-depth="3">
+<rect x="592.5" y="253.0" width="40.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="596.5" y="266.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.environment.inputIsStatic-2" data-role="control" data-depth="3">
+<rect x="672.5" y="253.0" width="202.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="676.5" y="266.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.inputIsStat</text>
+<text x="676.5" y="279.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">202×40</text>
+</g>
+<g data-node="settings.environment.button-4" data-role="control" data-depth="3">
+<rect x="1076.5" y="253.0" width="47.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1080.5" y="266.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+</g>
+<g data-node="settings.environment.saturationMin" data-role="control" data-depth="1">
+<rect x="676.0" y="325.0" width="167.0" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="680.0" y="338.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.satur</text>
+<text x="680.0" y="351.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">167×67</text>
+<g data-node="settings.environment.saturationMin-2" data-role="control" data-depth="2">
+<rect x="676.0" y="325.0" width="7.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="settings.environment.saturationMinSlider" data-role="control" data-depth="2">
+<rect x="683.0" y="368.0" width="160.0" height="8.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.environment.grid" data-role="control" data-depth="1">
+<rect x="843.0" y="408.0" width="167.0" height="46.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="847.0" y="421.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.grid </text>
+<text x="847.0" y="434.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">167×46</text>
+<g data-node="settings.environment.grid-2" data-role="control" data-depth="2">
+<rect x="843.0" y="408.0" width="83.5" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="847.0" y="421.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+</g>
+<g data-node="settings.environment.show" data-role="control" data-depth="2">
+<rect x="926.5" y="435.0" width="83.5" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="930.5" y="448.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+<g data-node="settings.environment.showSwitch" data-role="control" data-depth="3">
+<rect x="926.5" y="435.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.environment.backgroundColor" data-role="control" data-depth="1">
+<rect x="1010.0" y="470.0" width="167.0" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1014.0" y="483.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.backg</text>
+<text x="1014.0" y="496.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">167×67</text>
+<g data-node="settings.environment.backgroundColor-2" data-role="control" data-depth="2">
+<rect x="1010.0" y="470.0" width="87.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1014.0" y="483.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.envi</text>
+</g>
+<g data-node="settings.environment.backgroundColorButton" data-role="control" data-depth="2">
+<rect x="1097.0" y="497.0" width="80.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1101.0" y="510.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.en</text>
+<text x="1101.0" y="523.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">80×40</text>
+</g>
+</g>
+<g data-node="settings.environment.input" data-role="control" data-depth="1">
+<rect x="1268.0" y="555.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="settings.environment.imageUrl" data-role="control" data-depth="1">
+<rect x="1190.0" y="589.0" width="167.0" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1194.0" y="602.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.environment.image</text>
+<text x="1194.0" y="615.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">167×67</text>
+<g data-node="settings.environment.imageUrl-2" data-role="control" data-depth="2">
+<rect x="1190.0" y="589.0" width="83.5" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1194.0" y="602.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+</g>
+<g data-node="settings.environment.imageUrlInput" data-role="control" data-depth="2">
+<rect x="1273.5" y="616.0" width="83.5" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1277.5" y="629.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.env</text>
+<text x="1277.5" y="642.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">84×40</text>
+</g>
+</g>
+</g>
+</g></svg>

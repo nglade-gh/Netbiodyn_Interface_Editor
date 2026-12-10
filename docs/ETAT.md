@@ -94,6 +94,10 @@
   `div.columns.is-multiline.is-centered` (écrans entiers), la `div.box` la plus large (cartes
   Paramètres), la `div.column.is-6` visible (éditeurs) ou `.modal-card` visible (dialogues). Sans
   charger ce modèle, l'arbre est vide (74 nœuds au lieu de 272) : la mesure serait fausse.
+- **Padding CSS à trois valeurs** : `0px 8px 8px` vaut haut, gauche/droite, bas — la gauche est la
+  **deuxième** valeur. Les quatre outils qui lisent cette chaîne (`blocks-to-layout.mjs`,
+  `render-previews.mjs`, `verify-layout.mjs`, `paddingOfNode` de `editor/app.js`) doivent appliquer
+  la même règle, sinon un décalage de 6 ou 8 px apparaît sur les enfants et la vérification échoue.
 - **Fenêtre simulée** : à la largeur de `source.viewport` (1280), la géométrie mesurée est rendue
   exactement. À une autre largeur, `reflow` désactive toute injection de géométrie et laisse la
   feuille de style remettre en page, avec `max-width:100%` sur chaque bloc — sans cette borne, un

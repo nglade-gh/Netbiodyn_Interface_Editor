@@ -1,0 +1,110 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: settings-curves
+title: 'Paramètres — sous-onglet Curves'
+notes: >
+  Carte Curves : fenêtre glissante et taille de la fenêtre.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt
+  measured_at: 2026-12-09
+  viewport: [1920, 900]
+
+root:
+  id: settings.curves.page
+  role: container
+  title: box
+  css: { tag: div, class: box }
+  layout:
+    display: { current: block, target: block }
+    padding: { current: 8px, target: 8px }
+    margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+    size:
+      width: { current: 1365px, target: 1365px, rule: fixed }
+      height: { current: 135px, target: 135px, rule: fixed }
+  style:
+    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+    border: { radius: { current: 6px, target: 6px } }
+  children:
+    - id: settings.curves.input
+      role: control
+      title: input
+      css: { tag: input, type: checkbox }
+      layout:
+        display: { current: block, target: block }
+        size:
+          width: { current: 13px, target: 13px, rule: fixed }
+          height: { current: 13px, target: 13px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 137px, y: 2px }
+        snap: { grid: 1px }
+      style:
+        color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+        font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: settings.curves.windowSize
+      role: control
+      title: 'Window size'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 36px }
+        snap: { grid: 1px }
+      text:
+        key: 'Window size'
+        en: { current: 'Window size', target: 'Window size' }
+        fr: { current: 'Taille fenêtre', target: 'Taille fenêtre' }
+      children:
+        - id: settings.curves.windowSize-2
+          role: control
+          title: 'Window size'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'Window size'
+            en: { current: 'Window size', target: 'Window size' }
+            fr: { current: 'Taille fenêtre', target: 'Taille fenêtre' }
+        - id: settings.curves.windowSizeSelect
+          role: control
+          title: select
+          css: { tag: select, type: select-one }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 16px', target: '7px 40px 7px 16px' }
+            size:
+              width: { current: 89px, target: 89px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }

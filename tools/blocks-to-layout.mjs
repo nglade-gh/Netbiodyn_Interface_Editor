@@ -90,13 +90,14 @@ function textOf(node) {
   return { key, en: entry?.en ?? key, fr: entry?.fr ?? key };
 }
 
-/** Origine intérieure d'un bloc : son coin plus ses marges internes. */
+/** Origine intérieure d'un bloc : son coin plus ses marges internes (ordre CSS haut/droite/bas/gauche). */
 function innerOrigin(node) {
   const raw = node.style?.padding;
   if (!raw) return [node.rect[0], node.rect[1]];
   const parts = raw.split(/\s+/).map((v) => parseFloat(v) || 0);
-  const top = parts.length >= 3 ? parts[0] : parts[0];
-  const left = parts.length === 4 ? parts[3] : parts.length === 2 ? parts[1] : parts[0];
+  // 1 valeur : les quatre côtés ; 2 : haut/bas puis gauche/droite ; 3 : haut, gauche/droite, bas
+  const top = parts[0];
+  const left = parts.length === 4 ? parts[3] : parts.length >= 2 ? parts[1] : parts[0];
   return [node.rect[0] + left, node.rect[1] + top];
 }
 

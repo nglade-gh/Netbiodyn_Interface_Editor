@@ -82,6 +82,7 @@ function paddingOf(node) {
   const px = (value) => (typeof value === "number" ? value : 0);
   if (parts.length === 1) return { top: px(parts[0]), right: px(parts[0]), bottom: px(parts[0]), left: px(parts[0]) };
   if (parts.length === 2) return { top: px(parts[0]), right: px(parts[1]), bottom: px(parts[0]), left: px(parts[1]) };
+  if (parts.length === 3) return { top: px(parts[0]), right: px(parts[1]), bottom: px(parts[2]), left: px(parts[1]) };
   if (parts.length === 4) return { top: px(parts[0]), right: px(parts[1]), bottom: px(parts[2]), left: px(parts[3]) };
   return { top: 0, right: 0, bottom: 0, left: 0 };
 }

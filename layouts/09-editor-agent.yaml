@@ -46,7 +46,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 0px }
+        offset: { x: 0px, y: 0px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -69,7 +69,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 30px }
+        offset: { x: 0px, y: 30px }
         snap: { grid: 1px }
       text:
         key: Name
@@ -148,7 +148,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 82px }
+        offset: { x: 0px, y: 82px }
         snap: { grid: 1px }
       text:
         key: Display
@@ -356,7 +356,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 134px }
+        offset: { x: 0px, y: 134px }
         snap: { grid: 1px }
       text:
         key: Description
@@ -394,7 +394,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 186px }
+        offset: { x: 0px, y: 186px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -417,7 +417,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 216px }
+        offset: { x: 0px, y: 216px }
         snap: { grid: 1px }
       text:
         key: Half-life
@@ -456,7 +456,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 268px }
+        offset: { x: 0px, y: 268px }
         snap: { grid: 1px }
       text:
         key: Movement
@@ -531,7 +531,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 334px }
+        offset: { x: 0px, y: 334px }
         snap: { grid: 1px }
       text:
         key: 'Boundary conditions'
@@ -756,7 +756,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 493px }
+        offset: { x: -8px, y: 493px }
         snap: { grid: 1px }
       children:
         - id: agent.productions
@@ -1012,7 +1012,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 879px }
+        offset: { x: 0px, y: 879px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -1036,7 +1036,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 16px, y: 917px }
+        offset: { x: 8px, y: 917px }
         snap: { grid: 1px }
       children:
         - id: agent.levelLeft
@@ -1156,7 +1156,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 965px }
+        offset: { x: 0px, y: 965px }
         snap: { grid: 1px }
       style:
         background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
@@ -1179,7 +1179,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 995px }
+        offset: { x: 0px, y: 995px }
         snap: { grid: 1px }
       text:
         key: 'Properties of an agent: age is built in (identifier 0) and gives the birth age of the agents of this type; the other properties take identifiers 1 to n in their declaration order. A name starts with a letter or _, then letters, digits or _; a name has one single type in the whole model.'

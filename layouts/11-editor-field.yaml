@@ -43,7 +43,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 0px }
+        offset: { x: 0px, y: 0px }
         snap: { grid: 1px }
       text:
         key: Name
@@ -122,7 +122,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 52px }
+        offset: { x: 0px, y: 52px }
         snap: { grid: 1px }
       text:
         key: Display
@@ -198,7 +198,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 104px }
+        offset: { x: 0px, y: 104px }
         snap: { grid: 1px }
       text:
         key: Description
@@ -237,7 +237,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 156px }
+        offset: { x: 0px, y: 156px }
         snap: { grid: 1px }
       text:
         key: Half-life
@@ -276,7 +276,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 208px }
+        offset: { x: 0px, y: 208px }
         snap: { grid: 1px }
       text:
         key: Movement
@@ -352,7 +352,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 274px }
+        offset: { x: 0px, y: 274px }
         snap: { grid: 1px }
       text:
         key: 'Boundary conditions'
@@ -409,7 +409,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 330px }
+        offset: { x: 0px, y: 330px }
         snap: { grid: 1px }
       text:
         key: Formula
@@ -472,7 +472,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 418px }
+        offset: { x: 0px, y: 418px }
         snap: { grid: 1px }
       text:
         key: 'Opacity (%)'

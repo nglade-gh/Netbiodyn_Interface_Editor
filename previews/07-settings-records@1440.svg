@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1053" height="611" viewBox="0 0 1053 611" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">settings-records — Paramètres — sous-onglet Records</text>
+<text x="24" y="597" font-size="10" fill="#8a8a95">viewport 1440×900 · racine 1005×535 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="settings.records.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="1005.0" height="535.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.page — box</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1005×535</text>
+<g data-node="settings.records.captures" data-role="text" data-depth="1">
+<rect x="8.0" y="8.0" width="123.6" height="25.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.ca</text>
+</g>
+<g data-node="settings.records.pictureFormat" data-role="control" data-depth="1">
+<rect x="131.6" y="57.0" width="123.6" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="135.6" y="70.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.pi</text>
+<text x="135.6" y="83.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">124×67</text>
+<g data-node="settings.records.pictureFormat-2" data-role="control" data-depth="2">
+<rect x="131.6" y="57.0" width="28.6" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="135.6" y="70.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.records.pictureFormatSelect" data-role="control" data-depth="2">
+<rect x="160.3" y="84.0" width="95.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="164.3" y="97.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.recor</text>
+<text x="164.3" y="110.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">95×40</text>
+</g>
+</g>
+<g data-node="settings.records.jpegQuality" data-role="control" data-depth="1">
+<rect x="255.3" y="140.0" width="123.6" height="65.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="259.3" y="153.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.jp</text>
+<text x="259.3" y="166.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">124×65</text>
+<g data-node="settings.records.jpegQuality-2" data-role="control" data-depth="2">
+<rect x="255.3" y="140.0" width="41.2" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="259.3" y="153.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.records.jpegQualitySlider" data-role="control" data-depth="2">
+<rect x="296.5" y="167.0" width="41.2" height="16.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="settings.records.095" data-role="text" data-depth="2">
+<rect x="337.7" y="191.0" width="41.2" height="14.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.records.resolution" data-role="control" data-depth="1">
+<rect x="378.9" y="221.0" width="123.6" height="47.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="382.9" y="234.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.re</text>
+<text x="382.9" y="247.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">124×47</text>
+<g data-node="settings.records.resolution-2" data-role="control" data-depth="2">
+<rect x="378.9" y="221.0" width="97.6" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="382.9" y="234.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.recor</text>
+</g>
+<g data-node="settings.records.resolutionRadio" data-role="control" data-depth="2">
+<rect x="476.5" y="250.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="settings.records.resolutionRadio-2" data-role="control" data-depth="2">
+<rect x="606.5" y="250.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.records.pixelsPerCell" data-role="control" data-depth="1">
+<rect x="502.5" y="284.0" width="123.6" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="506.5" y="297.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.pi</text>
+<text x="506.5" y="310.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">124×67</text>
+<g data-node="settings.records.pixelsPerCell-2" data-role="control" data-depth="2">
+<rect x="502.5" y="284.0" width="54.6" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="506.5" y="297.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">setting</text>
+</g>
+<g data-node="settings.records.pixelsPerCellSelect" data-role="control" data-depth="2">
+<rect x="557.1" y="311.0" width="69.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="561.1" y="324.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.r</text>
+<text x="561.1" y="337.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">69×40</text>
+</g>
+</g>
+<g data-node="settings.records.curves" data-role="text" data-depth="1">
+<rect x="626.1" y="367.0" width="123.6" height="25.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="630.1" y="380.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.cu</text>
+</g>
+<g data-node="settings.records.csvColumnSeparator" data-role="control" data-depth="1">
+<rect x="749.8" y="416.0" width="123.6" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="753.8" y="429.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.cs</text>
+<text x="753.8" y="442.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">124×67</text>
+<g data-node="settings.records.csvColumnSeparator-2" data-role="control" data-depth="2">
+<rect x="749.8" y="416.0" width="0.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="settings.records.csvColumnSeparatorSelect" data-role="control" data-depth="2">
+<rect x="749.8" y="443.0" width="141.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="753.8" y="456.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.csvC</text>
+<text x="753.8" y="469.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">141×40</text>
+</g>
+</g>
+<g data-node="settings.records.theseSettingsAreKeptByThisBrowserN" data-role="text" data-depth="1">
+<rect x="873.4" y="499.0" width="123.6" height="28.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="877.4" y="512.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.records.th</text>
+</g>
+</g>
+</g></svg>

@@ -75,6 +75,7 @@ for (const name of process.argv.slice(2)) {
       const raw = String(node.layout?.padding?.current ?? "0px").trim().split(/\s+/).map((v) => parseFloat(v) || 0);
       if (raw.length === 1) return [raw[0], raw[0]];
       if (raw.length === 2) return [raw[1], raw[0]];
+      if (raw.length === 3) return [raw[1], raw[0]];
       return [raw[3] ?? 0, raw[0]];
     };
     const walkLayout = (node, x, y) => {

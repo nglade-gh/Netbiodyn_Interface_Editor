@@ -43,7 +43,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 0px }
+        offset: { x: 0px, y: 0px }
         snap: { grid: 1px }
       text:
         key: Name
@@ -122,7 +122,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 52px }
+        offset: { x: 0px, y: 52px }
         snap: { grid: 1px }
       text:
         key: Description
@@ -161,7 +161,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 104px }
+        offset: { x: 0px, y: 104px }
         snap: { grid: 1px }
       text:
         key: Probability
@@ -200,7 +200,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 156px }
+        offset: { x: 0px, y: 156px }
         snap: { grid: 1px }
       text:
         key: Active
@@ -257,7 +257,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 193px }
+        offset: { x: 0px, y: 193px }
         snap: { grid: 1px }
       text:
         key: Condition
@@ -321,7 +321,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 265px }
+        offset: { x: 0px, y: 265px }
         snap: { grid: 1px }
       text:
         key: Actions
@@ -383,7 +383,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 337px }
+        offset: { x: 0px, y: 337px }
         snap: { grid: 1px }
       text:
         key: 'The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).'

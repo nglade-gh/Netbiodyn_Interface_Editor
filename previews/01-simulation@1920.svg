@@ -1,0 +1,991 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1905" height="1234" viewBox="0 0 1905 1234" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">simulation — Onglet Simulation</text>
+<text x="24" y="1220" font-size="10" fill="#8a8a95">viewport 1920×900 · racine 1857×1158 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="simulation.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="1857.0" height="1158.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.page — columns is-multiline is-centered</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1857×1158</text>
+<g data-node="simulation.level" data-role="widget" data-depth="1">
+<rect x="8.0" y="8.0" width="1841.0" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.level — level</text>
+<text x="12.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1841×40</text>
+<g data-node="simulation.netbiodyn" data-role="widget" data-depth="2">
+<rect x="8.0" y="20.0" width="144.0" height="28.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="33.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.netbiodyn —</text>
+<g data-node="simulation.netbiodyn-2" data-role="control" data-depth="3">
+<rect x="8.0" y="20.0" width="144.0" height="28.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="33.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.netbiodyn-2</text>
+</g>
+</g>
+<g data-node="simulation.fieldIsGroupedIsGroupedMultiline" data-role="control" data-depth="2">
+<rect x="864.0" y="8.0" width="972.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="868.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldIsGroupedIsGroupedMultiline — field is-grouped is-grouped-multiline</text>
+<text x="868.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">972×40</text>
+<g data-node="simulation.buttonIsPrimary" data-role="control" data-depth="3">
+<rect x="864.0" y="8.0" width="110.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="868.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.butto</text>
+<text x="868.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">110×40</text>
+</g>
+<g data-node="simulation.buttonIsPrimary-2" data-role="control" data-depth="3">
+<rect x="1095.0" y="8.0" width="141.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1099.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.buttonIsPr</text>
+<text x="1099.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">141×40</text>
+</g>
+<g data-node="simulation.fileInput" data-role="control" data-depth="3">
+<rect x="1390.0" y="8.0" width="111.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1394.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fileIn</text>
+<text x="1394.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">111×40</text>
+</g>
+<g data-node="simulation.buttonIsPrimary-3" data-role="control" data-depth="3">
+<rect x="1624.0" y="8.0" width="117.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1628.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.buttonI</text>
+<text x="1628.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">117×40</text>
+</g>
+<g data-node="simulation.buttonIsSuccess" data-role="control" data-depth="3">
+<rect x="1869.0" y="8.0" width="112.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1873.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.button</text>
+<text x="1873.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">112×40</text>
+</g>
+<g data-node="simulation.buttonIsSuccess-2" data-role="control" data-depth="3">
+<rect x="2105.0" y="8.0" width="89.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2109.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.bu</text>
+<text x="2109.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">89×40</text>
+</g>
+<g data-node="simulation.buttonIsSuccess-3" data-role="control" data-depth="3">
+<rect x="2296.0" y="8.0" width="100.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2300.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.butt</text>
+<text x="2300.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">100×40</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsWarning" data-role="control" data-depth="3">
+<rect x="2508.0" y="8.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2512.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsWarning-2" data-role="control" data-depth="3">
+<rect x="2616.0" y="8.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2620.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.expertMode" data-role="control" data-depth="2">
+<rect x="3376.0" y="26.0" width="157.0" height="22.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3380.0" y="39.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.expertMode — </text>
+<g data-node="simulation.expertModeSwitch" data-role="control" data-depth="3">
+<rect x="3520.0" y="35.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.columnIsFull" data-role="container" data-depth="1">
+<rect x="1841.0" y="56.0" width="16.0" height="1102.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="simulation.fieldIsGrouped" data-role="control" data-depth="2">
+<rect x="1849.0" y="64.0" width="0.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="simulation.button" data-role="control" data-depth="3">
+<rect x="1849.0" y="64.0" width="198.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1853.0" y="77.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.button — button</text>
+<text x="1853.0" y="90.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">198×40</text>
+</g>
+<g data-node="simulation.buttonIsDangerCentyTooltip" data-role="control" data-depth="3">
+<rect x="2257.0" y="64.0" width="40.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2261.0" y="77.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.columnsIsMultiline" data-role="container" data-depth="2">
+<rect x="1849.0" y="116.0" width="0.0" height="1034.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="simulation.columnIs3" data-role="container" data-depth="3">
+<rect x="1849.0" y="116.0" width="460.0" height="720.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1853.0" y="129.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.columnIs3 — column is-3</text>
+<text x="1853.0" y="142.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">460×720</text>
+<g data-node="simulation.fieldHasAddons" data-role="control" data-depth="4">
+<rect x="1857.0" y="124.0" width="429.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1861.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldHasAddons — field has-addons</text>
+<g data-node="simulation.inputIsSmallIsRounded" data-role="control" data-depth="5">
+<rect x="1857.0" y="124.0" width="394.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1861.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.inputIsSmallIsRounded — input is-small is-rounded</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsSmall" data-role="control" data-depth="5">
+<rect x="2644.0" y="124.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2648.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile" data-role="widget" data-depth="4">
+<rect x="2286.0" y="166.0" width="429.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2290.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile — level is-mobile</text>
+<g data-node="simulation.agents" data-role="text" data-depth="5">
+<rect x="2322.0" y="169.5" width="95.0" height="27.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2326.0" y="182.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.age</text>
+</g>
+<g data-node="simulation.levelRight" data-role="widget" data-depth="5">
+<rect x="2976.0" y="166.0" width="84.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2980.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.l</text>
+<g data-node="simulation.buttonIsRoundedIsSmallLevelItem" data-role="control" data-depth="6">
+<rect x="2988.0" y="166.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2992.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryIsSmallLev" data-role="control" data-depth="6">
+<rect x="3072.0" y="166.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3076.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+</g>
+<g data-node="simulation.columnsIsMultiline-2" data-role="container" data-depth="4">
+<rect x="2707.0" y="212.0" width="0.0" height="336.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="simulation.box" data-role="container" data-depth="5">
+<rect x="2715.0" y="220.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2719.0" y="233.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box — box</text>
+<text x="2719.0" y="246.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="simulation.levelIsMobile-2" data-role="widget" data-depth="6">
+<rect x="2723.0" y="228.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2727.0" y="241.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-2 — level is-mobile</text>
+<g data-node="simulation.show" data-role="container" data-depth="7">
+<rect x="2723.0" y="233.5" width="127.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2727.0" y="246.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.show — S</text>
+<g data-node="simulation.showSwitch" data-role="control" data-depth="8">
+<rect x="2848.0" y="236.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.axoneA0" data-role="container" data-depth="7">
+<rect x="3118.5" y="233.5" width="137.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3122.5" y="246.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.axoneA0 — </text>
+<g data-node="simulation.axoneA0-2" data-role="control" data-depth="8">
+<rect x="3147.0" y="233.5" width="108.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3151.0" y="246.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.axone</text>
+</g>
+</g>
+<g data-node="simulation.deleteLevelItem" data-role="control" data-depth="7">
+<rect x="3509.0" y="232.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-2" data-role="container" data-depth="5">
+<rect x="3144.0" y="276.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3148.0" y="289.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-2 — box</text>
+<text x="3148.0" y="302.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="simulation.levelIsMobile-3" data-role="widget" data-depth="6">
+<rect x="3152.0" y="284.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="297.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-3 — level is-mobile</text>
+<g data-node="simulation.show-2" data-role="container" data-depth="7">
+<rect x="3152.0" y="289.5" width="129.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="302.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.show-2 —</text>
+<g data-node="simulation.showSwitch-2" data-role="control" data-depth="8">
+<rect x="3279.0" y="292.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.axoneI1" data-role="container" data-depth="7">
+<rect x="3554.0" y="289.5" width="132.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3558.0" y="302.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.axoneI1 —</text>
+<g data-node="simulation.axoneI1-2" data-role="control" data-depth="8">
+<rect x="3584.5" y="289.5" width="101.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3588.5" y="302.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.axon</text>
+</g>
+</g>
+<g data-node="simulation.deleteLevelItem-2" data-role="control" data-depth="7">
+<rect x="3938.0" y="288.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-3" data-role="container" data-depth="5">
+<rect x="3573.0" y="332.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3577.0" y="345.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-3 — box</text>
+<text x="3577.0" y="358.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="simulation.levelIsMobile-4" data-role="widget" data-depth="6">
+<rect x="3581.0" y="340.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3585.0" y="353.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-4 — level is-mobile</text>
+<g data-node="simulation.show-3" data-role="container" data-depth="7">
+<rect x="3581.0" y="345.5" width="127.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3585.0" y="358.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.show-3 —</text>
+<g data-node="simulation.showSwitch-3" data-role="control" data-depth="8">
+<rect x="3707.0" y="348.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.axone02" data-role="container" data-depth="7">
+<rect x="3977.0" y="345.5" width="136.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3981.0" y="358.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.axone02 — </text>
+<g data-node="simulation.axone02-2" data-role="control" data-depth="8">
+<rect x="4007.0" y="345.5" width="106.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4011.0" y="358.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.axone</text>
+</g>
+</g>
+<g data-node="simulation.deleteLevelItem-3" data-role="control" data-depth="7">
+<rect x="4367.0" y="344.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-4" data-role="container" data-depth="5">
+<rect x="4002.0" y="388.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4006.0" y="401.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-4 — box</text>
+<text x="4006.0" y="414.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="simulation.levelIsMobile-5" data-role="widget" data-depth="6">
+<rect x="4010.0" y="396.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="409.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-5 — level is-mobile</text>
+<g data-node="simulation.show-4" data-role="container" data-depth="7">
+<rect x="4010.0" y="401.5" width="129.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="414.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.show-4 —</text>
+<g data-node="simulation.showSwitch-4" data-role="control" data-depth="8">
+<rect x="4137.0" y="404.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.pulseA3" data-role="container" data-depth="7">
+<rect x="4412.5" y="401.5" width="131.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4416.5" y="414.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.pulseA3 —</text>
+<g data-node="simulation.pulseA3-2" data-role="control" data-depth="8">
+<rect x="4444.0" y="401.5" width="100.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4448.0" y="414.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.puls</text>
+</g>
+</g>
+<g data-node="simulation.deleteLevelItem-4" data-role="control" data-depth="7">
+<rect x="4796.0" y="400.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-5" data-role="container" data-depth="5">
+<rect x="4431.0" y="444.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4435.0" y="457.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-5 — box</text>
+<text x="4435.0" y="470.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="simulation.levelIsMobile-6" data-role="widget" data-depth="6">
+<rect x="4439.0" y="452.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="465.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-6 — level is-mobile</text>
+<g data-node="simulation.show-5" data-role="container" data-depth="7">
+<rect x="4439.0" y="457.5" width="130.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="470.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.show-5 — </text>
+<g data-node="simulation.showSwitch-5" data-role="control" data-depth="8">
+<rect x="4567.5" y="460.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.pulseI4" data-role="container" data-depth="7">
+<rect x="4848.0" y="457.5" width="127.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4852.0" y="470.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.pulseI4 </text>
+<g data-node="simulation.pulseI4-2" data-role="control" data-depth="8">
+<rect x="4880.5" y="457.5" width="94.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4884.5" y="470.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.pul</text>
+</g>
+</g>
+<g data-node="simulation.deleteLevelItem-5" data-role="control" data-depth="7">
+<rect x="5225.0" y="456.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-6" data-role="container" data-depth="5">
+<rect x="4860.0" y="500.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4864.0" y="513.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-6 — box</text>
+<text x="4864.0" y="526.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="simulation.levelIsMobile-7" data-role="widget" data-depth="6">
+<rect x="4868.0" y="508.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="521.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-7 — level is-mobile</text>
+<g data-node="simulation.show-6" data-role="container" data-depth="7">
+<rect x="4868.0" y="513.5" width="132.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="526.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.show-6 — </text>
+<g data-node="simulation.showSwitch-6" data-role="control" data-depth="8">
+<rect x="4998.5" y="516.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.cell5" data-role="container" data-depth="7">
+<rect x="5294.5" y="513.5" width="98.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5298.5" y="526.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.cel</text>
+<g data-node="simulation.cell5-2" data-role="control" data-depth="8">
+<rect x="5328.0" y="513.5" width="65.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5332.0" y="526.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+</g>
+<g data-node="simulation.deleteLevelItem-6" data-role="control" data-depth="7">
+<rect x="5654.0" y="512.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-8" data-role="widget" data-depth="4">
+<rect x="2715.0" y="564.0" width="429.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2719.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-8 — level is-mobile</text>
+<g data-node="simulation.fields" data-role="text" data-depth="5">
+<rect x="2751.0" y="567.5" width="81.0" height="27.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2755.0" y="580.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.f</text>
+</g>
+<g data-node="simulation.levelRight-2" data-role="widget" data-depth="5">
+<rect x="3405.0" y="564.0" width="84.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3409.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.l</text>
+<g data-node="simulation.buttonIsRoundedIsSmallLevelItem-2" data-role="control" data-depth="6">
+<rect x="3417.0" y="564.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3421.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryIsSmallLev-2" data-role="control" data-depth="6">
+<rect x="3501.0" y="564.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3505.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-7" data-role="container" data-depth="4">
+<rect x="3144.0" y="618.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3148.0" y="631.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-7 — box</text>
+<text x="3148.0" y="644.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="simulation.levelIsMobile-9" data-role="widget" data-depth="5">
+<rect x="3152.0" y="626.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="639.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-9 — level is-mobile</text>
+<g data-node="simulation.show-7" data-role="container" data-depth="6">
+<rect x="3152.0" y="631.5" width="121.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="644.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.show-7 </text>
+<g data-node="simulation.showSwitch-7" data-role="control" data-depth="7">
+<rect x="3272.0" y="634.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.influx0" data-role="container" data-depth="6">
+<rect x="3549.5" y="631.5" width="105.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3553.5" y="644.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.influ</text>
+<g data-node="simulation.influx0-2" data-role="control" data-depth="7">
+<rect x="3572.0" y="631.5" width="82.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3576.0" y="644.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.i</text>
+</g>
+</g>
+<g data-node="simulation.deleteLevelItem-7" data-role="control" data-depth="6">
+<rect x="3938.0" y="630.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-10" data-role="widget" data-depth="4">
+<rect x="3573.0" y="682.0" width="429.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3577.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-10 — level is-mobile</text>
+<g data-node="simulation.behaviours" data-role="text" data-depth="5">
+<rect x="3609.0" y="685.5" width="151.0" height="27.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3613.0" y="698.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.behaviours —</text>
+</g>
+<g data-node="simulation.levelRight-3" data-role="widget" data-depth="5">
+<rect x="4263.0" y="682.0" width="84.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4267.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.l</text>
+<g data-node="simulation.buttonIsRoundedIsSmallLevelItem-3" data-role="control" data-depth="6">
+<rect x="4275.0" y="682.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4279.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryIsSmallLev-3" data-role="control" data-depth="6">
+<rect x="4359.0" y="682.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4363.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+</g>
+<g data-node="simulation.columnsIsMultiline-3" data-role="container" data-depth="4">
+<rect x="3994.0" y="728.0" width="0.0" height="880.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="simulation.box-8" data-role="container" data-depth="5">
+<rect x="4002.0" y="736.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4006.0" y="749.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-8 — box</text>
+<text x="4006.0" y="762.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-11" data-role="widget" data-depth="6">
+<rect x="4010.0" y="744.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="757.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-11 — level is-mobile</text>
+<g data-node="simulation.activationAxone0" data-role="widget" data-depth="7">
+<rect x="4010.0" y="755.5" width="210.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="768.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.activationAxone0 — Act</text>
+<g data-node="simulation.activationAxone0Radio" data-role="control" data-depth="8">
+<rect x="4010.0" y="761.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-4" data-role="widget" data-depth="7">
+<rect x="4640.0" y="744.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4644.0" y="757.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.1000" data-role="control" data-depth="8">
+<rect x="4652.0" y="744.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4656.0" y="757.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-8" data-role="control" data-depth="8">
+<rect x="4796.0" y="754.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-9" data-role="container" data-depth="5">
+<rect x="4431.0" y="846.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4435.0" y="859.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-9 — box</text>
+<text x="4435.0" y="872.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-12" data-role="widget" data-depth="6">
+<rect x="4439.0" y="854.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="867.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-12 — level is-mobile</text>
+<g data-node="simulation.inhibitionLaterale0" data-role="widget" data-depth="7">
+<rect x="4439.0" y="865.5" width="226.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="878.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.inhibitionLaterale0 — Inh</text>
+<g data-node="simulation.inhibitionLaterale0Radio" data-role="control" data-depth="8">
+<rect x="4439.0" y="871.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-5" data-role="widget" data-depth="7">
+<rect x="5069.0" y="854.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5073.0" y="867.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.1000-2" data-role="control" data-depth="8">
+<rect x="5081.0" y="854.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5085.0" y="867.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-9" data-role="control" data-depth="8">
+<rect x="5225.0" y="864.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-10" data-role="container" data-depth="5">
+<rect x="4860.0" y="956.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4864.0" y="969.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-10 — box</text>
+<text x="4864.0" y="982.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-13" data-role="widget" data-depth="6">
+<rect x="4868.0" y="964.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="977.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-13 — level is-mobile</text>
+<g data-node="simulation.regenerationEtatneutre0" data-role="widget" data-depth="7">
+<rect x="4868.0" y="975.5" width="285.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="988.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.regenerationEtatneutre0 — Regenera</text>
+<g data-node="simulation.regenerationEtatneutre0Radio" data-role="control" data-depth="8">
+<rect x="4868.0" y="981.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-6" data-role="widget" data-depth="7">
+<rect x="5498.0" y="964.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5502.0" y="977.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.1000-3" data-role="control" data-depth="8">
+<rect x="5510.0" y="964.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5514.0" y="977.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-10" data-role="control" data-depth="8">
+<rect x="5654.0" y="974.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-11" data-role="container" data-depth="5">
+<rect x="5289.0" y="1066.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5293.0" y="1079.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-11 — box</text>
+<text x="5293.0" y="1092.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-14" data-role="widget" data-depth="6">
+<rect x="5297.0" y="1074.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5301.0" y="1087.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-14 — level is-mobile</text>
+<g data-node="simulation.inactivePulse0" data-role="widget" data-depth="7">
+<rect x="5297.0" y="1085.5" width="185.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5301.0" y="1098.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.inactivePulse0 — I</text>
+<g data-node="simulation.inactivePulse0Radio" data-role="control" data-depth="8">
+<rect x="5297.0" y="1091.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-7" data-role="widget" data-depth="7">
+<rect x="5927.0" y="1074.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5931.0" y="1087.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.0900" data-role="control" data-depth="8">
+<rect x="5939.0" y="1074.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5943.0" y="1087.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-11" data-role="control" data-depth="8">
+<rect x="6083.0" y="1084.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-12" data-role="container" data-depth="5">
+<rect x="5718.0" y="1176.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5722.0" y="1189.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-12 — box</text>
+<text x="5722.0" y="1202.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-15" data-role="widget" data-depth="6">
+<rect x="5726.0" y="1184.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5730.0" y="1197.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-15 — level is-mobile</text>
+<g data-node="simulation.reactivePulse0" data-role="widget" data-depth="7">
+<rect x="5726.0" y="1195.5" width="186.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5730.0" y="1208.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.reactivePulse0 — r</text>
+<g data-node="simulation.reactivePulse0Radio" data-role="control" data-depth="8">
+<rect x="5726.0" y="1201.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-8" data-role="widget" data-depth="7">
+<rect x="6356.0" y="1184.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6360.0" y="1197.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.0900-2" data-role="control" data-depth="8">
+<rect x="6368.0" y="1184.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6372.0" y="1197.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-12" data-role="control" data-depth="8">
+<rect x="6512.0" y="1194.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-13" data-role="container" data-depth="5">
+<rect x="6147.0" y="1286.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6151.0" y="1299.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-13 — box</text>
+<text x="6151.0" y="1312.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-16" data-role="widget" data-depth="6">
+<rect x="6155.0" y="1294.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6159.0" y="1307.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-16 — level is-mobile</text>
+<g data-node="simulation.agregationPa0" data-role="widget" data-depth="7">
+<rect x="6155.0" y="1305.5" width="187.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6159.0" y="1318.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.agregationPa0 — Ag</text>
+<g data-node="simulation.agregationPa0Radio" data-role="control" data-depth="8">
+<rect x="6155.0" y="1311.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-9" data-role="widget" data-depth="7">
+<rect x="6785.0" y="1294.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6789.0" y="1307.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.0500" data-role="control" data-depth="8">
+<rect x="6797.0" y="1294.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6801.0" y="1307.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-13" data-role="control" data-depth="8">
+<rect x="6941.0" y="1304.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-14" data-role="container" data-depth="5">
+<rect x="6576.0" y="1396.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6580.0" y="1409.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-14 — box</text>
+<text x="6580.0" y="1422.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-17" data-role="widget" data-depth="6">
+<rect x="6584.0" y="1404.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6588.0" y="1417.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-17 — level is-mobile</text>
+<g data-node="simulation.agregationAa0" data-role="widget" data-depth="7">
+<rect x="6584.0" y="1415.5" width="189.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6588.0" y="1428.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.agregationAa0 — Ag</text>
+<g data-node="simulation.agregationAa0Radio" data-role="control" data-depth="8">
+<rect x="6584.0" y="1421.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-10" data-role="widget" data-depth="7">
+<rect x="7214.0" y="1404.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7218.0" y="1417.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.1000-4" data-role="control" data-depth="8">
+<rect x="7226.0" y="1404.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7230.0" y="1417.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-14" data-role="control" data-depth="8">
+<rect x="7370.0" y="1414.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.box-15" data-role="container" data-depth="5">
+<rect x="7005.0" y="1506.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7009.0" y="1519.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.box-15 — box</text>
+<text x="7009.0" y="1532.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="simulation.levelIsMobile-18" data-role="widget" data-depth="6">
+<rect x="7013.0" y="1514.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7017.0" y="1527.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobile-18 — level is-mobile</text>
+<g data-node="simulation.endpulse0" data-role="widget" data-depth="7">
+<rect x="7013.0" y="1525.5" width="139.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7017.0" y="1538.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.endpulse0 </text>
+<g data-node="simulation.endpulse0Radio" data-role="control" data-depth="8">
+<rect x="7013.0" y="1531.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelRight-11" data-role="widget" data-depth="7">
+<rect x="7643.0" y="1514.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7647.0" y="1527.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.lev</text>
+<g data-node="simulation.1000-5" data-role="control" data-depth="8">
+<rect x="7655.0" y="1514.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7659.0" y="1527.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.deleteLevelItem-15" data-role="control" data-depth="8">
+<rect x="7799.0" y="1524.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.columnsIsMultiline-4" data-role="container" data-depth="3">
+<rect x="2769.0" y="182.0" width="921.0" height="926.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2773.0" y="195.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.columnsIsMultiline-4 — columns is-multiline</text>
+<text x="2773.0" y="208.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">921×926</text>
+<g data-node="simulation.columnIsFull-2" data-role="container" data-depth="4">
+<rect x="2769.0" y="182.0" width="460.5" height="120.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2773.0" y="195.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.columnIsFull-2 — column is-full</text>
+<text x="2773.0" y="208.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">461×120</text>
+<g data-node="simulation.level-2" data-role="widget" data-depth="5">
+<rect x="2777.0" y="190.0" width="222.3" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2781.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.level-2 — level</text>
+<text x="2781.0" y="216.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">222×40</text>
+<g data-node="simulation.fieldHasAddons-2" data-role="control" data-depth="6">
+<rect x="2846.0" y="190.0" width="236.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2850.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldHasAddons-2 — field h</text>
+<text x="2850.0" y="216.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">236×40</text>
+<g data-node="simulation.buttonIsRoundedCentyTooltipIsPrima" data-role="control" data-depth="7">
+<rect x="2846.0" y="190.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2850.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryCentyToolt" data-role="control" data-depth="7">
+<rect x="2941.0" y="190.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2945.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryCentyToolt-2" data-role="control" data-depth="7">
+<rect x="3036.0" y="190.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3040.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsWarningCentyToolt" data-role="control" data-depth="7">
+<rect x="3131.0" y="190.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3135.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryCentyToolt-3" data-role="control" data-depth="7">
+<rect x="3226.0" y="190.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3230.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.buttonIsRoundedIsSuccessCentyToolt" data-role="control" data-depth="6">
+<rect x="3456.0" y="190.0" width="52.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3460.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulat</text>
+</g>
+<g data-node="simulation.fieldIsGrouped-2" data-role="control" data-depth="6">
+<rect x="3697.0" y="190.0" width="204.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3701.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldIsGrouped-2 — fi</text>
+<text x="3701.0" y="216.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">204×40</text>
+<g data-node="simulation.sliderIsInfoIsCircle" data-role="control" data-depth="7">
+<rect x="3697.0" y="206.0" width="100.0" height="8.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.50Fps" data-role="control" data-depth="7">
+<rect x="3909.0" y="190.0" width="92.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3913.0" y="203.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.50</text>
+<text x="3913.0" y="216.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">92×40</text>
+</g>
+</g>
+</g>
+<g data-node="simulation.level-3" data-role="widget" data-depth="5">
+<rect x="2999.3" y="254.0" width="222.3" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3003.3" y="267.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.level-3 — level</text>
+<text x="3003.3" y="280.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">222×40</text>
+<g data-node="simulation.fieldIsGrouped-3" data-role="control" data-depth="6">
+<rect x="3144.3" y="254.0" width="217.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3148.3" y="267.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldIsGrouped-3 — fiel</text>
+<text x="3148.3" y="280.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">217×40</text>
+<g data-node="simulation.saturation" data-role="container" data-depth="7">
+<rect x="3144.3" y="254.0" width="83.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3148.3" y="267.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.s</text>
+<text x="3148.3" y="280.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">83×40</text>
+</g>
+<g data-node="simulation.buttonIsRounded" data-role="control" data-depth="7">
+<rect x="3322.3" y="254.0" width="122.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3326.3" y="267.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.buttonI</text>
+<text x="3326.3" y="280.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">122×40</text>
+</g>
+</g>
+<g data-node="simulation.fieldIsGroupedLevelItem" data-role="control" data-depth="6">
+<rect x="4013.3" y="254.0" width="108.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4017.3" y="267.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.field</text>
+<text x="4017.3" y="280.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">108×40</text>
+<g data-node="simulation.buttonIsRoundedCentyTooltip" data-role="control" data-depth="7">
+<rect x="4013.3" y="254.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4017.3" y="267.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedCentyTooltip-2" data-role="control" data-depth="7">
+<rect x="4121.3" y="254.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4125.3" y="267.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+</g>
+</g>
+<g data-node="simulation.journal1" data-role="container" data-depth="4">
+<rect x="3229.5" y="302.0" width="460.5" height="806.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3233.5" y="315.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.journal1 — Journal (1)</text>
+<text x="3233.5" y="328.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">461×806</text>
+<g data-node="simulation.level-4" data-role="widget" data-depth="5">
+<rect x="3237.5" y="910.0" width="174.3" height="52.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3241.5" y="923.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.level-4 — level</text>
+<text x="3241.5" y="936.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">174×52</text>
+<g data-node="simulation.fill" data-role="container" data-depth="6">
+<rect x="3237.5" y="910.0" width="447.0" height="52.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3241.5" y="923.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fill — Fill ?</text>
+<text x="3241.5" y="936.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">447×52</text>
+<g data-node="simulation.fieldHasAddons-3" data-role="control" data-depth="7">
+<rect x="3318.5" y="916.0" width="330.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3322.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldHasAddons-3 — field has-addons</text>
+<text x="3322.5" y="942.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">330×40</text>
+<g data-node="simulation.buttonIsRoundedIsPrimary" data-role="control" data-depth="8">
+<rect x="3318.5" y="916.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3322.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsOutlinedIsPrimary" data-role="control" data-depth="8">
+<rect x="3413.5" y="916.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3417.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimary-2" data-role="control" data-depth="8">
+<rect x="3508.5" y="916.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3512.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimary-3" data-role="control" data-depth="8">
+<rect x="3603.5" y="916.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3607.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimary-4" data-role="control" data-depth="8">
+<rect x="3698.5" y="916.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3702.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimary-5" data-role="control" data-depth="8">
+<rect x="3793.5" y="916.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3797.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimary-6" data-role="control" data-depth="8">
+<rect x="3888.5" y="916.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3892.5" y="929.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.fillSwitch" data-role="control" data-depth="7">
+<rect x="3994.5" y="945.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.fine" data-role="control" data-depth="6">
+<rect x="4160.5" y="922.0" width="93.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4164.5" y="935.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fin</text>
+<text x="4164.5" y="948.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">93×40</text>
+</g>
+<g data-node="simulation.fieldHasAddons-4" data-role="control" data-depth="6">
+<rect x="4403.5" y="922.0" width="145.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4407.5" y="935.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldHasAdd</text>
+<text x="4407.5" y="948.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">145×40</text>
+<g data-node="simulation.inputIsRounded" data-role="control" data-depth="7">
+<rect x="4403.5" y="922.0" width="98.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4407.5" y="935.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.inp</text>
+<text x="4407.5" y="948.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">98×40</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimary-7" data-role="control" data-depth="7">
+<rect x="4598.5" y="922.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4602.5" y="935.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.buttonIsRoundedIsDanger" data-role="control" data-depth="6">
+<rect x="4750.5" y="922.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4754.5" y="935.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.level-5" data-role="widget" data-depth="5">
+<rect x="3411.8" y="962.0" width="174.3" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3415.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.level-5 — level</text>
+<text x="3415.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">174×40</text>
+<g data-node="simulation.fieldHasAddons-5" data-role="control" data-depth="6">
+<rect x="3411.8" y="962.0" width="829.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3415.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fieldHasAddons-5 — field has-addons</text>
+<text x="3415.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">829×40</text>
+<g data-node="simulation.buttonIsRoundedIsPrimaryCentyToolt-4" data-role="control" data-depth="7">
+<rect x="3411.8" y="962.0" width="102.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3415.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.butt</text>
+<text x="3415.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">102×40</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryCentyToolt-5" data-role="control" data-depth="7">
+<rect x="3614.8" y="962.0" width="89.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3618.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.bu</text>
+<text x="3618.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">89×40</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsPrimaryCentyToolt-6" data-role="control" data-depth="7">
+<rect x="3790.8" y="962.0" width="104.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3794.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.butt</text>
+<text x="3794.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">104×40</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsInfoCentyTooltip" data-role="control" data-depth="7">
+<rect x="3998.8" y="962.0" width="115.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4002.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.button</text>
+<text x="4002.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">115×40</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsInfoCentyTooltip-2" data-role="control" data-depth="7">
+<rect x="4227.8" y="962.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4231.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsDangerCentyToolti" data-role="control" data-depth="7">
+<rect x="4322.8" y="962.0" width="106.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4326.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.butto</text>
+<text x="4326.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">106×40</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsInfoCentyTooltip-3" data-role="control" data-depth="7">
+<rect x="4532.8" y="962.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4536.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsInfoCentyTooltip-4" data-role="control" data-depth="7">
+<rect x="4627.8" y="962.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4631.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsInfoCentyTooltip-5" data-role="control" data-depth="7">
+<rect x="4722.8" y="962.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4726.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.buttonIsRoundedIsWarningCentyToolt-2" data-role="control" data-depth="7">
+<rect x="4817.8" y="962.0" width="131.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4821.8" y="975.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.buttonIsR</text>
+<text x="4821.8" y="988.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">131×40</text>
+</g>
+</g>
+<g data-node="simulation.toric" data-role="container" data-depth="6">
+<rect x="5069.8" y="964.5" width="154.0" height="37.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5073.8" y="977.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.toric — Toric</text>
+<text x="5073.8" y="990.5" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">154×37</text>
+<g data-node="simulation.toricSwitch" data-role="control" data-depth="7">
+<rect x="5110.8" y="995.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.overwrite" data-role="control" data-depth="7">
+<rect x="5183.8" y="978.0" width="78.0" height="14.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.toricSwitch-2" data-role="control" data-depth="7">
+<rect x="5278.8" y="995.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.journal1Button" data-role="control" data-depth="5">
+<rect x="4380.0" y="1027.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4384.0" y="1040.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.journal1Button-2" data-role="control" data-depth="5">
+<rect x="4482.0" y="1027.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4486.0" y="1040.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+</g>
+<g data-node="simulation.columnIs3-2" data-role="container" data-depth="3">
+<rect x="4611.0" y="116.0" width="460.0" height="1034.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4615.0" y="129.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.columnIs3-2 — column is-3</text>
+<text x="4615.0" y="142.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">460×1034</text>
+<g data-node="simulation.levelIsMobile-19" data-role="widget" data-depth="4">
+<rect x="4619.0" y="124.0" width="0.0" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="simulation.agents-2" data-role="container" data-depth="5">
+<rect x="4619.0" y="145.5" width="112.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4623.0" y="158.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.agents</text>
+<g data-node="simulation.agents-3" data-role="control" data-depth="6">
+<rect x="4667.5" y="145.5" width="63.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4671.5" y="158.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+</g>
+<g data-node="simulation.buttonIsRoundedIsInfo" data-role="control" data-depth="5">
+<rect x="4879.0" y="124.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4883.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.fields-2" data-role="container" data-depth="5">
+<rect x="5012.0" y="145.5" width="103.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5016.0" y="158.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.fiel</text>
+<g data-node="simulation.fields-3" data-role="control" data-depth="6">
+<rect x="5060.5" y="145.5" width="54.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5064.5" y="158.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulat</text>
+</g>
+</g>
+<g data-node="simulation.buttonIsRoundedIsInfo-2" data-role="control" data-depth="5">
+<rect x="5254.0" y="124.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5258.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+</g>
+<g data-node="simulation.agents-4" data-role="text" data-depth="4">
+<rect x="4619.0" y="188.0" width="0.0" height="25.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.columnsIsMultiline-5" data-role="container" data-depth="4">
+<rect x="4611.0" y="593.0" width="460.0" height="120.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4615.0" y="606.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.columnsIsMultiline-5 — columns is-multiline</text>
+<text x="4615.0" y="619.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">460×120</text>
+<g data-node="simulation.step" data-role="container" data-depth="5">
+<rect x="4611.0" y="593.0" width="70.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4615.0" y="606.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation</text>
+<text x="4615.0" y="619.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">70×40</text>
+<g data-node="simulation.step-2" data-role="control" data-depth="6">
+<rect x="4619.0" y="601.0" width="54.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4623.0" y="614.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulat</text>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-20" data-role="widget" data-depth="5">
+<rect x="4758.0" y="601.0" width="152.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4762.0" y="614.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobil</text>
+<g data-node="simulation.axoneA" data-role="container" data-depth="6">
+<rect x="4802.0" y="606.5" width="69.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4806.0" y="619.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation</text>
+</g>
+<g data-node="simulation.levelItem" data-role="container" data-depth="6">
+<rect x="4986.0" y="606.5" width="5.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.levelItem-2" data-role="container" data-depth="6">
+<rect x="5042.0" y="606.5" width="10.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-21" data-role="widget" data-depth="5">
+<rect x="5079.0" y="601.0" width="146.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5083.0" y="614.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobi</text>
+<g data-node="simulation.axoneI" data-role="container" data-depth="6">
+<rect x="5123.0" y="606.5" width="62.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5127.0" y="619.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulati</text>
+</g>
+<g data-node="simulation.levelItem-3" data-role="container" data-depth="6">
+<rect x="5293.5" y="606.5" width="5.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.levelItem-4" data-role="container" data-depth="6">
+<rect x="5350.0" y="606.5" width="10.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-22" data-role="widget" data-depth="5">
+<rect x="4987.0" y="641.0" width="151.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4991.0" y="654.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobil</text>
+<g data-node="simulation.axone0" data-role="container" data-depth="6">
+<rect x="5031.0" y="646.5" width="68.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5035.0" y="659.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulatio</text>
+</g>
+<g data-node="simulation.levelItem-5" data-role="container" data-depth="6">
+<rect x="5213.0" y="646.5" width="5.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.levelItem-6" data-role="container" data-depth="6">
+<rect x="5269.0" y="646.5" width="10.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-23" data-role="widget" data-depth="5">
+<rect x="5305.0" y="641.0" width="145.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5309.0" y="654.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMobi</text>
+<g data-node="simulation.pulseA" data-role="container" data-depth="6">
+<rect x="5349.0" y="646.5" width="62.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5353.0" y="659.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulati</text>
+</g>
+<g data-node="simulation.levelItem-7" data-role="container" data-depth="6">
+<rect x="5519.0" y="646.5" width="5.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.levelItem-8" data-role="container" data-depth="6">
+<rect x="5575.0" y="646.5" width="10.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-24" data-role="widget" data-depth="5">
+<rect x="5283.0" y="681.0" width="138.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5287.0" y="694.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsMob</text>
+<g data-node="simulation.pulseI" data-role="container" data-depth="6">
+<rect x="5327.0" y="686.5" width="55.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5331.0" y="699.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulat</text>
+</g>
+<g data-node="simulation.levelItem-9" data-role="container" data-depth="6">
+<rect x="5483.0" y="686.5" width="5.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.levelItem-10" data-role="container" data-depth="6">
+<rect x="5539.0" y="686.5" width="10.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-25" data-role="widget" data-depth="5">
+<rect x="5575.0" y="681.0" width="113.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5579.0" y="694.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelI</text>
+<g data-node="simulation.cell" data-role="container" data-depth="6">
+<rect x="5619.0" y="686.5" width="30.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5623.0" y="699.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.levelItem-11" data-role="container" data-depth="6">
+<rect x="5725.0" y="686.5" width="5.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.levelItem-12" data-role="container" data-depth="6">
+<rect x="5781.0" y="686.5" width="10.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="simulation.fields-4" data-role="text" data-depth="4">
+<rect x="5079.0" y="705.0" width="0.0" height="25.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.columnsIsMultiline-6" data-role="container" data-depth="4">
+<rect x="5071.0" y="1110.0" width="460.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5075.0" y="1123.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.columnsIsMultiline-6 — columns is-multiline</text>
+<text x="5075.0" y="1136.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">460×40</text>
+<g data-node="simulation.step-3" data-role="container" data-depth="5">
+<rect x="5071.0" y="1110.0" width="70.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5075.0" y="1123.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation</text>
+<text x="5075.0" y="1136.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">70×40</text>
+<g data-node="simulation.step-4" data-role="control" data-depth="6">
+<rect x="5079.0" y="1118.0" width="54.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5083.0" y="1131.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulat</text>
+</g>
+</g>
+<g data-node="simulation.levelIsMobile-26" data-role="widget" data-depth="5">
+<rect x="5218.0" y="1118.0" width="128.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5222.0" y="1131.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simulation.levelIsM</text>
+<g data-node="simulation.influx" data-role="container" data-depth="6">
+<rect x="5262.0" y="1123.5" width="44.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5266.0" y="1136.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">simula</text>
+</g>
+<g data-node="simulation.levelItem-13" data-role="container" data-depth="6">
+<rect x="5397.5" y="1123.5" width="5.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+<g data-node="simulation.levelItem-14" data-role="container" data-depth="6">
+<rect x="5454.0" y="1123.5" width="10.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g></svg>

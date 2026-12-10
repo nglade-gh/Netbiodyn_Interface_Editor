@@ -1,0 +1,434 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: settings-records
+title: 'Paramètres — sous-onglet Records'
+notes: >
+  Carte Records : section Captures (format, qualité JPEG, résolution, pixels par cellule), section Curves (séparateur CSV) et aide contextuelle.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt
+  measured_at: 2026-12-09
+  viewport: [1920, 900]
+
+root:
+  id: settings.records.page
+  role: container
+  title: box
+  css: { tag: div, class: box }
+  layout:
+    display: { current: block, target: block }
+    padding: { current: 8px, target: 8px }
+    size:
+      width: { current: 1365px, target: 1365px, rule: fixed }
+      height: { current: 535px, target: 535px, rule: fixed }
+  style:
+    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+    border: { radius: { current: 6px, target: 6px } }
+  children:
+    - id: settings.records.captures
+      role: text
+      title: Captures
+      css: { tag: h1, class: subtitle }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 25px, target: 25px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 0px }
+        snap: { grid: 1px }
+      style:
+        font: { size: { current: 20px, target: 20px } }
+      text:
+        key: Captures
+        en: { current: Captures, target: Captures }
+        fr: { current: Captures, target: Captures }
+    - id: settings.records.pictureFormat
+      role: control
+      title: 'Picture format'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 49px }
+        snap: { grid: 1px }
+      text:
+        key: 'Picture format'
+        en: { current: 'Picture format', target: 'Picture format' }
+        fr: { current: 'Format des images', target: 'Format des images' }
+      children:
+        - id: settings.records.pictureFormat-2
+          role: control
+          title: 'Picture format'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'Picture format'
+            en: { current: 'Picture format', target: 'Picture format' }
+            fr: { current: 'Format des images', target: 'Format des images' }
+        - id: settings.records.pictureFormatSelect
+          role: control
+          title: select
+          css: { tag: select, type: select-one }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 16px', target: '7px 40px 7px 16px' }
+            size:
+              width: { current: 95px, target: 95px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+    - id: settings.records.jpegQuality
+      role: control
+      title: 'JPEG quality'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 65px, target: 65px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 132px }
+        snap: { grid: 1px }
+      text:
+        key: 'JPEG quality'
+        en: { current: 'JPEG quality', target: 'JPEG quality' }
+        fr: { current: 'Qualité JPEG', target: 'Qualité JPEG' }
+      children:
+        - id: settings.records.jpegQuality-2
+          role: control
+          title: 'JPEG quality'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'JPEG quality'
+            en: { current: 'JPEG quality', target: 'JPEG quality' }
+            fr: { current: 'Qualité JPEG', target: 'Qualité JPEG' }
+        - id: settings.records.jpegQualitySlider
+          role: control
+          title: input
+          css: { tag: input, type: range }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 16px, target: 16px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            color: { current: 'rgb(157, 150, 142)', target: 'rgb(157, 150, 142)' }
+            font: { size: { current: 13.3333px, target: 13.3333px } }
+        - id: settings.records.095
+          role: text
+          title: 0.95
+          css: { tag: span, class: help }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '4px 0px 0px', target: '4px 0px 0px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 14px, target: 14px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 51px }
+            snap: { grid: 1px }
+          style:
+            font: { size: { current: 12px, target: 12px } }
+          text:
+            key: 0.95
+            en: { current: 0.95, target: 0.95 }
+            fr: { current: 0.95, target: 0.95 }
+    - id: settings.records.resolution
+      role: control
+      title: Resolution
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 47px, target: 47px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 213px }
+        snap: { grid: 1px }
+      text:
+        key: Resolution
+        en: { current: Resolution, target: Resolution }
+        fr: { current: 'Résolution', target: 'Résolution' }
+      children:
+        - id: settings.records.resolution-2
+          role: control
+          title: Resolution
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: Resolution
+            en: { current: Resolution, target: Resolution }
+            fr: { current: 'Résolution', target: 'Résolution' }
+        - id: settings.records.resolutionRadio
+          role: control
+          title: input
+          css: { tag: input, type: radio }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 13px, target: 13px, rule: fixed }
+              height: { current: 13px, target: 13px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 29px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+            font: { size: { current: 13.3333px, target: 13.3333px } }
+        - id: settings.records.resolutionRadio-2
+          role: control
+          title: input
+          css: { tag: input, type: radio }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 13px, target: 13px, rule: fixed }
+              height: { current: 13px, target: 13px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 117px, y: 29px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+            font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: settings.records.pixelsPerCell
+      role: control
+      title: 'Pixels per cell'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 276px }
+        snap: { grid: 1px }
+      text:
+        key: 'Pixels per cell'
+        en: { current: 'Pixels per cell', target: 'Pixels per cell' }
+        fr: { current: 'Pixels par cellule', target: 'Pixels par cellule' }
+      children:
+        - id: settings.records.pixelsPerCell-2
+          role: control
+          title: 'Pixels per cell'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'Pixels per cell'
+            en: { current: 'Pixels per cell', target: 'Pixels per cell' }
+            fr: { current: 'Pixels par cellule', target: 'Pixels par cellule' }
+        - id: settings.records.pixelsPerCellSelect
+          role: control
+          title: select
+          css: { tag: select, type: select-one }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 16px', target: '7px 40px 7px 16px' }
+            size:
+              width: { current: 69px, target: 69px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(245, 245, 245)', target: 'rgb(245, 245, 245)' }
+            color: { current: 'rgb(122, 122, 122)', target: 'rgb(122, 122, 122)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(245, 245, 245)', target: 'rgb(245, 245, 245)' }, radius: { current: 290486px, target: 290486px } }
+    - id: settings.records.curves
+      role: text
+      title: Curves
+      css: { tag: h1, class: subtitle }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 25px, target: 25px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 359px }
+        snap: { grid: 1px }
+      style:
+        font: { size: { current: 20px, target: 20px } }
+      text:
+        key: Curves
+        en: { current: Curves, target: Curves }
+        fr: { current: Courbes, target: Courbes }
+    - id: settings.records.csvColumnSeparator
+      role: control
+      title: 'CSV column separator'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 408px }
+        snap: { grid: 1px }
+      text:
+        key: 'CSV column separator'
+        en: { current: 'CSV column separator', target: 'CSV column separator' }
+        fr: { current: 'Séparateur de colonnes CSV', target: 'Séparateur de colonnes CSV' }
+      children:
+        - id: settings.records.csvColumnSeparator-2
+          role: control
+          title: 'CSV column separator'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'CSV column separator'
+            en: { current: 'CSV column separator', target: 'CSV column separator' }
+            fr: { current: 'Séparateur de colonnes CSV', target: 'Séparateur de colonnes CSV' }
+        - id: settings.records.csvColumnSeparatorSelect
+          role: control
+          title: select
+          css: { tag: select, type: select-one }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 16px', target: '7px 40px 7px 16px' }
+            size:
+              width: { current: 141px, target: 141px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+    - id: settings.records.theseSettingsAreKeptByThisBrowserN
+      role: text
+      title: 'These settings are kept by this browser, not in the project file.'
+      css: { tag: p, class: help }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '4px 0px 0px', target: '4px 0px 0px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 28px, target: 28px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 491px }
+        snap: { grid: 1px }
+      style:
+        font: { size: { current: 12px, target: 12px } }
+      text:
+        key: 'These settings are kept by this browser, not in the project file.'
+        en: { current: 'These settings are kept by this browser, not in the project file.', target: 'These settings are kept by this browser, not in the project file.' }
+        fr: { current: 'Ces réglages sont conservés par ce navigateur, jamais dans le fichier du projet.', target: 'Ces réglages sont conservés par ce navigateur, jamais dans le fichier du projet.' }

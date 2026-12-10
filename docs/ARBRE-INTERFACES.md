@@ -52,6 +52,11 @@ commandes de cette ligne (`SourceReactiveSelectController`, `DirectionController
 `PropertyTransferController`) — elles sont donc décrites dans ce fichier, pas dans un fichier
 séparé.
 
+Le relevé `10` correspond à un comportement simple. Pour les lignes elles-mêmes — trois réactions,
+plusieurs lignes « Propriétés » et leurs boutons d'ajout et de suppression — c'est
+`10b-editor-behaviour-rich.yaml` (96 nœuds) qui sert de référence : il a été relevé sur
+« Agregation_PA » complété à trois réactions et deux transferts, dans l'application réelle.
+
 ### 3.3 Éditeur de champ — `11-editor-field.yaml` (25)
 
 Nom · identifiant · Affichage (couleur, invisible) · Description · Demi-vie · Movement

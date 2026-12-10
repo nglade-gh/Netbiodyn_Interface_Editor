@@ -152,5 +152,16 @@
     "anchor": "TabPages(simulationPage, environmentPage, curvesPage, modelPage, recordsPage",
     "note": "Écran Paramètres tel qu'il s'ouvre : colonne de structure, barre des cinq sous-onglets et carte Simulation (graine aléatoire, plan de mise à jour). Les quatre autres cartes ont leur propre fichier (`04` à `07`).",
     "measured_at": "2026-12-09"
+  },
+  {
+    "key": "editor-behaviour-rich",
+    "file": "10b-editor-behaviour-rich.yaml",
+    "id": "editor-behaviour-rich",
+    "title": "Éditeur de comportement — réactions et propriétés",
+    "prefix": "behaviourRich",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/BehaviourEditController.kt",
+    "anchor": "class BehaviourEditController",
+    "note": "Même éditeur qu'en `10`, relevé avec un comportement complet : trois lignes de réaction, plusieurs lignes « Propriétés » (dont une sur une réaction) et leurs boutons d'ajout et de suppression. C'est la vue où se règlent réactifs, directions, produits, opérations et transferts, ligne par ligne.",
+    "measured_at": "2026-12-13"
   }
 ]

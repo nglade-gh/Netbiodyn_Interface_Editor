@@ -1,0 +1,49 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: settings-model
+title: 'Paramètres — sous-onglet Model'
+notes: >
+  Carte Model : une seule case à cocher, l'affichage des avertissements.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt
+  measured_at: 2026-12-09
+  viewport: [1080, 900]
+
+root:
+  id: settings.model.page
+  role: container
+  title: box
+  css: { tag: div, class: box }
+  layout:
+    display: { current: block, target: block }
+    padding: { current: 8px, target: 8px }
+    margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+    size:
+      width: { current: 735px, target: 735px, rule: fixed }
+      height: { current: 52px, target: 52px, rule: fixed }
+  style:
+    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+    border: { radius: { current: 6px, target: 6px } }
+  children:
+    - id: settings.model.input
+      role: control
+      title: input
+      css: { tag: input, type: checkbox }
+      layout:
+        display: { current: block, target: block }
+        size:
+          width: { current: 13px, target: 13px, rule: fixed }
+          height: { current: 13px, target: 13px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 155px, y: 2px }
+        snap: { grid: 1px }
+      style:
+        color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+        font: { size: { current: 13.3333px, target: 13.3333px } }

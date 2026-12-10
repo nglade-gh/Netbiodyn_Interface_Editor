@@ -46,7 +46,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 0px }
+        offset: { x: 0px, y: 0px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -69,7 +69,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 30px }
+        offset: { x: 0px, y: 30px }
         snap: { grid: 1px }
       text:
         key: Name
@@ -108,7 +108,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 82px }
+        offset: { x: 0px, y: 82px }
         snap: { grid: 1px }
       text:
         key: Description
@@ -146,7 +146,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 172px }
+        offset: { x: 0px, y: 172px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -171,7 +171,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 16px, y: 210px }
+        offset: { x: 8px, y: 210px }
         snap: { grid: 1px }
       children:
         - id: behaviour.simulationAge
@@ -302,7 +302,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 256px }
+        offset: { x: 0px, y: 256px }
         snap: { grid: 1px }
       children:
         - id: behaviour.level-2
@@ -569,7 +569,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 16px, y: 374px }
+        offset: { x: 8px, y: 374px }
         snap: { grid: 1px }
       children:
         - id: behaviour.nbNeighbours
@@ -700,7 +700,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 420px }
+        offset: { x: 0px, y: 420px }
         snap: { grid: 1px }
       text:
         key: 'Boundary conditions'
@@ -923,7 +923,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 587px }
+        offset: { x: 0px, y: 587px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -946,7 +946,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 618px }
+        offset: { x: 0px, y: 618px }
         snap: { grid: 1px }
       text:
         key: Speed
@@ -984,7 +984,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 670px }
+        offset: { x: 0px, y: 670px }
         snap: { grid: 1px }
       text:
         key: 'Field influences'
@@ -1067,7 +1067,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 781px }
+        offset: { x: 0px, y: 781px }
         snap: { grid: 1px }
       children:
         - id: behaviour.reactions-2
@@ -1158,7 +1158,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 827px }
+        offset: { x: -8px, y: 827px }
         snap: { grid: 1px }
       children:
         - id: behaviour.columns
@@ -1433,7 +1433,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 948px }
+        offset: { x: 0px, y: 948px }
         snap: { grid: 1px }
       text:
         key: 'The Properties column chooses a property, an operation (copy, transfer, exchange, add, sub) and the source reactive; the destination is the product of the line. The operation applies only when both agents declare the same property with the same type.'

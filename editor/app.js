@@ -284,8 +284,10 @@ const readValue = (entry) => (entry && typeof entry === "object" ? (entry.target
 
 function paddingOfNode(node) {
   const raw = String(readValue(node.layout?.padding) ?? "0px").trim().split(/\s+/).map((v) => parseFloat(v) || 0);
+  // ordre CSS : 1 valeur = quatre côtés ; 2 = haut/bas, gauche/droite ; 3 = haut, g/d, bas ; 4 = h, d, b, g
   if (raw.length === 1) return { top: raw[0], left: raw[0] };
   if (raw.length === 2) return { top: raw[0], left: raw[1] };
+  if (raw.length === 3) return { top: raw[0], left: raw[1] };
   return { top: raw[0], left: raw[3] ?? 0 };
 }
 

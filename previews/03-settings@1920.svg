@@ -1,0 +1,618 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1905" height="920" viewBox="0 0 1905 920" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">settings — Onglet Paramètres — sous-onglet Simulation</text>
+<text x="24" y="906" font-size="10" fill="#8a8a95">viewport 1920×900 · racine 1857×844 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="settings.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="1857.0" height="844.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.page — columns is-multiline is-centered</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1857×844</text>
+<g data-node="settings.level" data-role="widget" data-depth="1">
+<rect x="8.0" y="8.0" width="1841.0" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level — level</text>
+<text x="12.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1841×40</text>
+<g data-node="settings.netbiodyn" data-role="widget" data-depth="2">
+<rect x="8.0" y="20.0" width="144.0" height="28.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="33.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.netbiodyn — N</text>
+<g data-node="settings.netbiodyn-2" data-role="control" data-depth="3">
+<rect x="8.0" y="20.0" width="144.0" height="28.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="33.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.netbiodyn-2 —</text>
+</g>
+</g>
+<g data-node="settings.fieldIsGroupedIsGroupedMultiline" data-role="control" data-depth="2">
+<rect x="864.0" y="8.0" width="972.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="868.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.fieldIsGroupedIsGroupedMultiline — field is-grouped is-grouped-multiline</text>
+<text x="868.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">972×40</text>
+<g data-node="settings.buttonIsPrimary" data-role="control" data-depth="3">
+<rect x="864.0" y="8.0" width="110.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="868.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.buttonI</text>
+<text x="868.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">110×40</text>
+</g>
+<g data-node="settings.buttonIsPrimary-2" data-role="control" data-depth="3">
+<rect x="1095.0" y="8.0" width="141.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1099.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.buttonIsPrim</text>
+<text x="1099.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">141×40</text>
+</g>
+<g data-node="settings.fileInput" data-role="control" data-depth="3">
+<rect x="1390.0" y="8.0" width="111.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1394.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.fileInpu</text>
+<text x="1394.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">111×40</text>
+</g>
+<g data-node="settings.buttonIsPrimary-3" data-role="control" data-depth="3">
+<rect x="1624.0" y="8.0" width="117.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1628.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.buttonIsP</text>
+<text x="1628.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">117×40</text>
+</g>
+<g data-node="settings.buttonIsSuccess" data-role="control" data-depth="3">
+<rect x="1869.0" y="8.0" width="112.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1873.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.buttonIs</text>
+<text x="1873.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">112×40</text>
+</g>
+<g data-node="settings.buttonIsSuccess-2" data-role="control" data-depth="3">
+<rect x="2105.0" y="8.0" width="89.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2109.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.butt</text>
+<text x="2109.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">89×40</text>
+</g>
+<g data-node="settings.buttonIsSuccess-3" data-role="control" data-depth="3">
+<rect x="2296.0" y="8.0" width="100.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2300.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.button</text>
+<text x="2300.0" y="34.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">100×40</text>
+</g>
+<g data-node="settings.buttonIsRoundedIsWarning" data-role="control" data-depth="3">
+<rect x="2508.0" y="8.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2512.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.buttonIsRoundedIsWarning-2" data-role="control" data-depth="3">
+<rect x="2616.0" y="8.0" width="48.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2620.0" y="21.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+<g data-node="settings.expertMode" data-role="control" data-depth="2">
+<rect x="3376.0" y="26.0" width="157.0" height="22.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3380.0" y="39.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.expertMode — Ex</text>
+<g data-node="settings.expertModeSwitch" data-role="control" data-depth="3">
+<rect x="3520.0" y="35.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.columnIsFull" data-role="container" data-depth="1">
+<rect x="1841.0" y="56.0" width="16.0" height="788.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="settings.fieldIsGrouped" data-role="control" data-depth="2">
+<rect x="1849.0" y="64.0" width="0.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="settings.button" data-role="control" data-depth="3">
+<rect x="1849.0" y="64.0" width="198.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1853.0" y="77.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.button — button</text>
+<text x="1853.0" y="90.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">198×40</text>
+</g>
+<g data-node="settings.buttonIsDangerCentyTooltip" data-role="control" data-depth="3">
+<rect x="2257.0" y="64.0" width="40.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2261.0" y="77.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+<g data-node="settings.columnsIsMultiline" data-role="container" data-depth="2">
+<rect x="1849.0" y="116.0" width="0.0" height="720.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="settings.columnIs3" data-role="container" data-depth="3">
+<rect x="1849.0" y="116.0" width="460.0" height="720.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1853.0" y="129.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.columnIs3 — column is-3</text>
+<text x="1853.0" y="142.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">460×720</text>
+<g data-node="settings.fieldHasAddons" data-role="control" data-depth="4">
+<rect x="1857.0" y="124.0" width="429.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1861.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.fieldHasAddons — field has-addons</text>
+<g data-node="settings.inputIsSmallIsRounded" data-role="control" data-depth="5">
+<rect x="1857.0" y="124.0" width="394.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1861.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.inputIsSmallIsRounded — input is-small is-rounded</text>
+</g>
+<g data-node="settings.buttonIsRoundedIsSmall" data-role="control" data-depth="5">
+<rect x="2644.0" y="124.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2648.0" y="137.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+<g data-node="settings.levelIsMobile" data-role="widget" data-depth="4">
+<rect x="2286.0" y="166.0" width="429.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2290.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile — level is-mobile</text>
+<g data-node="settings.agents" data-role="text" data-depth="5">
+<rect x="2322.0" y="169.5" width="95.0" height="27.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2326.0" y="182.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.agent</text>
+</g>
+<g data-node="settings.levelRight" data-role="widget" data-depth="5">
+<rect x="2976.0" y="166.0" width="84.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2980.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.lev</text>
+<g data-node="settings.buttonIsRoundedIsSmallLevelItem" data-role="control" data-depth="6">
+<rect x="2988.0" y="166.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2992.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.buttonIsRoundedIsPrimaryIsSmallLev" data-role="control" data-depth="6">
+<rect x="3072.0" y="166.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3076.0" y="179.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+</g>
+<g data-node="settings.columnsIsMultiline-2" data-role="container" data-depth="4">
+<rect x="2707.0" y="212.0" width="0.0" height="336.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="settings.box" data-role="container" data-depth="5">
+<rect x="2715.0" y="220.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2719.0" y="233.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box — box</text>
+<text x="2719.0" y="246.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="settings.levelIsMobile-2" data-role="widget" data-depth="6">
+<rect x="2723.0" y="228.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2727.0" y="241.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-2 — level is-mobile</text>
+<g data-node="settings.show" data-role="container" data-depth="7">
+<rect x="2723.0" y="233.5" width="127.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2727.0" y="246.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.show — Sho</text>
+<g data-node="settings.showSwitch" data-role="control" data-depth="8">
+<rect x="2848.0" y="236.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.axoneA0" data-role="container" data-depth="7">
+<rect x="3118.5" y="233.5" width="137.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3122.5" y="246.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.axoneA0 — Ax</text>
+<g data-node="settings.axoneA0-2" data-role="control" data-depth="8">
+<rect x="3147.0" y="233.5" width="108.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3151.0" y="246.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.axoneA0</text>
+</g>
+</g>
+<g data-node="settings.deleteLevelItem" data-role="control" data-depth="7">
+<rect x="3509.0" y="232.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.box-2" data-role="container" data-depth="5">
+<rect x="3144.0" y="276.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3148.0" y="289.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-2 — box</text>
+<text x="3148.0" y="302.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="settings.levelIsMobile-3" data-role="widget" data-depth="6">
+<rect x="3152.0" y="284.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="297.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-3 — level is-mobile</text>
+<g data-node="settings.show-2" data-role="container" data-depth="7">
+<rect x="3152.0" y="289.5" width="129.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="302.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.show-2 — S</text>
+<g data-node="settings.showSwitch-2" data-role="control" data-depth="8">
+<rect x="3279.0" y="292.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.axoneI1" data-role="container" data-depth="7">
+<rect x="3554.0" y="289.5" width="132.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3558.0" y="302.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.axoneI1 — A</text>
+<g data-node="settings.axoneI1-2" data-role="control" data-depth="8">
+<rect x="3584.5" y="289.5" width="101.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3588.5" y="302.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.axoneI</text>
+</g>
+</g>
+<g data-node="settings.deleteLevelItem-2" data-role="control" data-depth="7">
+<rect x="3938.0" y="288.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.box-3" data-role="container" data-depth="5">
+<rect x="3573.0" y="332.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3577.0" y="345.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-3 — box</text>
+<text x="3577.0" y="358.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="settings.levelIsMobile-4" data-role="widget" data-depth="6">
+<rect x="3581.0" y="340.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3585.0" y="353.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-4 — level is-mobile</text>
+<g data-node="settings.show-3" data-role="container" data-depth="7">
+<rect x="3581.0" y="345.5" width="127.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3585.0" y="358.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.show-3 — S</text>
+<g data-node="settings.showSwitch-3" data-role="control" data-depth="8">
+<rect x="3707.0" y="348.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.axone02" data-role="container" data-depth="7">
+<rect x="3977.0" y="345.5" width="136.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3981.0" y="358.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.axone02 — Ax</text>
+<g data-node="settings.axone02-2" data-role="control" data-depth="8">
+<rect x="4007.0" y="345.5" width="106.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4011.0" y="358.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.axone02</text>
+</g>
+</g>
+<g data-node="settings.deleteLevelItem-3" data-role="control" data-depth="7">
+<rect x="4367.0" y="344.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.box-4" data-role="container" data-depth="5">
+<rect x="4002.0" y="388.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4006.0" y="401.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-4 — box</text>
+<text x="4006.0" y="414.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="settings.levelIsMobile-5" data-role="widget" data-depth="6">
+<rect x="4010.0" y="396.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="409.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-5 — level is-mobile</text>
+<g data-node="settings.show-4" data-role="container" data-depth="7">
+<rect x="4010.0" y="401.5" width="129.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="414.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.show-4 — S</text>
+<g data-node="settings.showSwitch-4" data-role="control" data-depth="8">
+<rect x="4137.0" y="404.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.pulseA3" data-role="container" data-depth="7">
+<rect x="4412.5" y="401.5" width="131.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4416.5" y="414.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.pulseA3 — p</text>
+<g data-node="settings.pulseA3-2" data-role="control" data-depth="8">
+<rect x="4444.0" y="401.5" width="100.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4448.0" y="414.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.pulseA</text>
+</g>
+</g>
+<g data-node="settings.deleteLevelItem-4" data-role="control" data-depth="7">
+<rect x="4796.0" y="400.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.box-5" data-role="container" data-depth="5">
+<rect x="4431.0" y="444.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4435.0" y="457.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-5 — box</text>
+<text x="4435.0" y="470.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="settings.levelIsMobile-6" data-role="widget" data-depth="6">
+<rect x="4439.0" y="452.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="465.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-6 — level is-mobile</text>
+<g data-node="settings.show-5" data-role="container" data-depth="7">
+<rect x="4439.0" y="457.5" width="130.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="470.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.show-5 — Sh</text>
+<g data-node="settings.showSwitch-5" data-role="control" data-depth="8">
+<rect x="4567.5" y="460.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.pulseI4" data-role="container" data-depth="7">
+<rect x="4848.0" y="457.5" width="127.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4852.0" y="470.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.pulseI4 — </text>
+<g data-node="settings.pulseI4-2" data-role="control" data-depth="8">
+<rect x="4880.5" y="457.5" width="94.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4884.5" y="470.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.pulse</text>
+</g>
+</g>
+<g data-node="settings.deleteLevelItem-5" data-role="control" data-depth="7">
+<rect x="5225.0" y="456.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.box-6" data-role="container" data-depth="5">
+<rect x="4860.0" y="500.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4864.0" y="513.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-6 — box</text>
+<text x="4864.0" y="526.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="settings.levelIsMobile-7" data-role="widget" data-depth="6">
+<rect x="4868.0" y="508.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="521.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-7 — level is-mobile</text>
+<g data-node="settings.show-6" data-role="container" data-depth="7">
+<rect x="4868.0" y="513.5" width="132.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="526.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.show-6 — Sh</text>
+<g data-node="settings.showSwitch-6" data-role="control" data-depth="8">
+<rect x="4998.5" y="516.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.cell5" data-role="container" data-depth="7">
+<rect x="5294.5" y="513.5" width="98.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5298.5" y="526.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.cell5</text>
+<g data-node="settings.cell5-2" data-role="control" data-depth="8">
+<rect x="5328.0" y="513.5" width="65.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5332.0" y="526.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+</g>
+<g data-node="settings.deleteLevelItem-6" data-role="control" data-depth="7">
+<rect x="5654.0" y="512.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.levelIsMobile-8" data-role="widget" data-depth="4">
+<rect x="2715.0" y="564.0" width="429.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2719.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-8 — level is-mobile</text>
+<g data-node="settings.fields" data-role="text" data-depth="5">
+<rect x="2751.0" y="567.5" width="81.0" height="27.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2755.0" y="580.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.fie</text>
+</g>
+<g data-node="settings.levelRight-2" data-role="widget" data-depth="5">
+<rect x="3405.0" y="564.0" width="84.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3409.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.lev</text>
+<g data-node="settings.buttonIsRoundedIsSmallLevelItem-2" data-role="control" data-depth="6">
+<rect x="3417.0" y="564.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3421.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.buttonIsRoundedIsPrimaryIsSmallLev-2" data-role="control" data-depth="6">
+<rect x="3501.0" y="564.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3505.0" y="577.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+</g>
+<g data-node="settings.box-7" data-role="container" data-depth="4">
+<rect x="3144.0" y="618.0" width="429.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3148.0" y="631.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-7 — box</text>
+<text x="3148.0" y="644.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×40</text>
+<g data-node="settings.levelIsMobile-9" data-role="widget" data-depth="5">
+<rect x="3152.0" y="626.0" width="413.0" height="24.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="639.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-9 — level is-mobile</text>
+<g data-node="settings.show-7" data-role="container" data-depth="6">
+<rect x="3152.0" y="631.5" width="121.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3156.0" y="644.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.show-7 — </text>
+<g data-node="settings.showSwitch-7" data-role="control" data-depth="7">
+<rect x="3272.0" y="634.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.influx0" data-role="container" data-depth="6">
+<rect x="3549.5" y="631.5" width="105.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3553.5" y="644.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.influx0</text>
+<g data-node="settings.influx0-2" data-role="control" data-depth="7">
+<rect x="3572.0" y="631.5" width="82.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3576.0" y="644.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.inf</text>
+</g>
+</g>
+<g data-node="settings.deleteLevelItem-7" data-role="control" data-depth="6">
+<rect x="3938.0" y="630.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="settings.levelIsMobile-10" data-role="widget" data-depth="4">
+<rect x="3573.0" y="682.0" width="429.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3577.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-10 — level is-mobile</text>
+<g data-node="settings.behaviours" data-role="text" data-depth="5">
+<rect x="3609.0" y="685.5" width="151.0" height="27.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3613.0" y="698.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.behaviours — B</text>
+</g>
+<g data-node="settings.levelRight-3" data-role="widget" data-depth="5">
+<rect x="4263.0" y="682.0" width="84.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4267.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.lev</text>
+<g data-node="settings.buttonIsRoundedIsSmallLevelItem-3" data-role="control" data-depth="6">
+<rect x="4275.0" y="682.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4279.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+<g data-node="settings.buttonIsRoundedIsPrimaryIsSmallLev-3" data-role="control" data-depth="6">
+<rect x="4359.0" y="682.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4363.0" y="695.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settin</text>
+</g>
+</g>
+</g>
+<g data-node="settings.columnsIsMultiline-3" data-role="container" data-depth="4">
+<rect x="3994.0" y="728.0" width="0.0" height="880.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="settings.box-8" data-role="container" data-depth="5">
+<rect x="4002.0" y="736.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4006.0" y="749.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-8 — box</text>
+<text x="4006.0" y="762.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-11" data-role="widget" data-depth="6">
+<rect x="4010.0" y="744.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="757.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-11 — level is-mobile</text>
+<g data-node="settings.activationAxone0" data-role="widget" data-depth="7">
+<rect x="4010.0" y="755.5" width="210.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4014.0" y="768.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.activationAxone0 — Activ</text>
+<g data-node="settings.activationAxone0Radio" data-role="control" data-depth="8">
+<rect x="4010.0" y="761.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-4" data-role="widget" data-depth="7">
+<rect x="4640.0" y="744.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4644.0" y="757.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.1000" data-role="control" data-depth="8">
+<rect x="4652.0" y="744.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4656.0" y="757.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-8" data-role="control" data-depth="8">
+<rect x="4796.0" y="754.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-9" data-role="container" data-depth="5">
+<rect x="4431.0" y="846.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4435.0" y="859.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-9 — box</text>
+<text x="4435.0" y="872.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-12" data-role="widget" data-depth="6">
+<rect x="4439.0" y="854.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="867.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-12 — level is-mobile</text>
+<g data-node="settings.inhibitionLaterale0" data-role="widget" data-depth="7">
+<rect x="4439.0" y="865.5" width="226.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4443.0" y="878.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.inhibitionLaterale0 — Inhib</text>
+<g data-node="settings.inhibitionLaterale0Radio" data-role="control" data-depth="8">
+<rect x="4439.0" y="871.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-5" data-role="widget" data-depth="7">
+<rect x="5069.0" y="854.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5073.0" y="867.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.1000-2" data-role="control" data-depth="8">
+<rect x="5081.0" y="854.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5085.0" y="867.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-9" data-role="control" data-depth="8">
+<rect x="5225.0" y="864.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-10" data-role="container" data-depth="5">
+<rect x="4860.0" y="956.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4864.0" y="969.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-10 — box</text>
+<text x="4864.0" y="982.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-13" data-role="widget" data-depth="6">
+<rect x="4868.0" y="964.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="977.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-13 — level is-mobile</text>
+<g data-node="settings.regenerationEtatneutre0" data-role="widget" data-depth="7">
+<rect x="4868.0" y="975.5" width="285.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4872.0" y="988.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.regenerationEtatneutre0 — Regenerati</text>
+<g data-node="settings.regenerationEtatneutre0Radio" data-role="control" data-depth="8">
+<rect x="4868.0" y="981.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-6" data-role="widget" data-depth="7">
+<rect x="5498.0" y="964.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5502.0" y="977.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.1000-3" data-role="control" data-depth="8">
+<rect x="5510.0" y="964.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5514.0" y="977.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-10" data-role="control" data-depth="8">
+<rect x="5654.0" y="974.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-11" data-role="container" data-depth="5">
+<rect x="5289.0" y="1066.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5293.0" y="1079.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-11 — box</text>
+<text x="5293.0" y="1092.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-14" data-role="widget" data-depth="6">
+<rect x="5297.0" y="1074.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5301.0" y="1087.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-14 — level is-mobile</text>
+<g data-node="settings.inactivePulse0" data-role="widget" data-depth="7">
+<rect x="5297.0" y="1085.5" width="185.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5301.0" y="1098.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.inactivePulse0 — Ina</text>
+<g data-node="settings.inactivePulse0Radio" data-role="control" data-depth="8">
+<rect x="5297.0" y="1091.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-7" data-role="widget" data-depth="7">
+<rect x="5927.0" y="1074.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5931.0" y="1087.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.0900" data-role="control" data-depth="8">
+<rect x="5939.0" y="1074.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5943.0" y="1087.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-11" data-role="control" data-depth="8">
+<rect x="6083.0" y="1084.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-12" data-role="container" data-depth="5">
+<rect x="5718.0" y="1176.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5722.0" y="1189.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-12 — box</text>
+<text x="5722.0" y="1202.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-15" data-role="widget" data-depth="6">
+<rect x="5726.0" y="1184.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5730.0" y="1197.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-15 — level is-mobile</text>
+<g data-node="settings.reactivePulse0" data-role="widget" data-depth="7">
+<rect x="5726.0" y="1195.5" width="186.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5730.0" y="1208.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.reactivePulse0 — rea</text>
+<g data-node="settings.reactivePulse0Radio" data-role="control" data-depth="8">
+<rect x="5726.0" y="1201.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-8" data-role="widget" data-depth="7">
+<rect x="6356.0" y="1184.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6360.0" y="1197.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.0900-2" data-role="control" data-depth="8">
+<rect x="6368.0" y="1184.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6372.0" y="1197.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-12" data-role="control" data-depth="8">
+<rect x="6512.0" y="1194.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-13" data-role="container" data-depth="5">
+<rect x="6147.0" y="1286.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6151.0" y="1299.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-13 — box</text>
+<text x="6151.0" y="1312.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-16" data-role="widget" data-depth="6">
+<rect x="6155.0" y="1294.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6159.0" y="1307.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-16 — level is-mobile</text>
+<g data-node="settings.agregationPa0" data-role="widget" data-depth="7">
+<rect x="6155.0" y="1305.5" width="187.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6159.0" y="1318.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.agregationPa0 — Agre</text>
+<g data-node="settings.agregationPa0Radio" data-role="control" data-depth="8">
+<rect x="6155.0" y="1311.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-9" data-role="widget" data-depth="7">
+<rect x="6785.0" y="1294.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6789.0" y="1307.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.0500" data-role="control" data-depth="8">
+<rect x="6797.0" y="1294.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6801.0" y="1307.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-13" data-role="control" data-depth="8">
+<rect x="6941.0" y="1304.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-14" data-role="container" data-depth="5">
+<rect x="6576.0" y="1396.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6580.0" y="1409.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-14 — box</text>
+<text x="6580.0" y="1422.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-17" data-role="widget" data-depth="6">
+<rect x="6584.0" y="1404.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6588.0" y="1417.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-17 — level is-mobile</text>
+<g data-node="settings.agregationAa0" data-role="widget" data-depth="7">
+<rect x="6584.0" y="1415.5" width="189.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6588.0" y="1428.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.agregationAa0 — Agre</text>
+<g data-node="settings.agregationAa0Radio" data-role="control" data-depth="8">
+<rect x="6584.0" y="1421.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-10" data-role="widget" data-depth="7">
+<rect x="7214.0" y="1404.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7218.0" y="1417.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.1000-4" data-role="control" data-depth="8">
+<rect x="7226.0" y="1404.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7230.0" y="1417.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-14" data-role="control" data-depth="8">
+<rect x="7370.0" y="1414.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-15" data-role="container" data-depth="5">
+<rect x="7005.0" y="1506.0" width="429.0" height="94.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7009.0" y="1519.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-15 — box</text>
+<text x="7009.0" y="1532.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">429×94</text>
+<g data-node="settings.levelIsMobile-18" data-role="widget" data-depth="6">
+<rect x="7013.0" y="1514.0" width="413.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7017.0" y="1527.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.levelIsMobile-18 — level is-mobile</text>
+<g data-node="settings.endpulse0" data-role="widget" data-depth="7">
+<rect x="7013.0" y="1525.5" width="139.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7017.0" y="1538.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.endpulse0 — </text>
+<g data-node="settings.endpulse0Radio" data-role="control" data-depth="8">
+<rect x="7013.0" y="1531.5" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="settings.levelRight-11" data-role="widget" data-depth="7">
+<rect x="7643.0" y="1514.0" width="98.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7647.0" y="1527.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.level</text>
+<g data-node="settings.1000-5" data-role="control" data-depth="8">
+<rect x="7655.0" y="1514.0" width="66.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7659.0" y="1527.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.</text>
+</g>
+<g data-node="settings.deleteLevelItem-15" data-role="control" data-depth="8">
+<rect x="7799.0" y="1524.0" width="20.0" height="20.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g data-node="settings.box-16" data-role="container" data-depth="3">
+<rect x="2777.0" y="232.0" width="1365.0" height="182.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2781.0" y="245.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.box-16 — box</text>
+<text x="2781.0" y="258.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1365×182</text>
+<g data-node="settings.randomSeed" data-role="control" data-depth="4">
+<rect x="2785.0" y="240.0" width="674.5" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2789.0" y="253.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.randomSeed — Random seed</text>
+<text x="2789.0" y="266.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">675×67</text>
+<g data-node="settings.randomSeed-2" data-role="control" data-depth="5">
+<rect x="2785.0" y="240.0" width="337.3" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2789.0" y="253.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.randomSeed-2 — Random seed</text>
+</g>
+<g data-node="settings.randomSeedInput" data-role="control" data-depth="5">
+<rect x="3122.3" y="267.0" width="337.3" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3126.3" y="280.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.randomSeedInput — input is-rounded</text>
+<text x="3126.3" y="293.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">337×40</text>
+</g>
+</g>
+<g data-node="settings.updatePlan" data-role="control" data-depth="4">
+<rect x="3459.5" y="323.0" width="674.5" height="67.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3463.5" y="336.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.updatePlan — Update Plan</text>
+<text x="3463.5" y="349.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">675×67</text>
+<g data-node="settings.updatePlan-2" data-role="control" data-depth="5">
+<rect x="3459.5" y="323.0" width="530.5" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3463.5" y="336.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.updatePlan-2 — Update Plan</text>
+</g>
+<g data-node="settings.updatePlanSelect" data-role="control" data-depth="5">
+<rect x="3990.0" y="350.0" width="144.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3994.0" y="363.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">settings.updatePlanSel</text>
+<text x="3994.0" y="376.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">144×40</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g></svg>

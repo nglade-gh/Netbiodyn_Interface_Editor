@@ -1,0 +1,684 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: settings-environment
+title: 'Paramètres — sous-onglet Environment'
+notes: >
+  Carte Environment : taille de la grille et préréglages, mode preset/custom, largeur, hauteur, saturation minimale, grille, couleur de fond, info valeurs, image de texture.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulationSettingsController.kt
+  measured_at: 2026-12-09
+  viewport: [1920, 900]
+
+root:
+  id: settings.environment.page
+  role: container
+  title: box
+  css: { tag: div, class: box }
+  layout:
+    display: { current: block, target: block }
+    padding: { current: 8px, target: 8px }
+    margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+    size:
+      width: { current: 1365px, target: 1365px, rule: fixed }
+      height: { current: 680px, target: 680px, rule: fixed }
+  style:
+    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+    border: { radius: { current: 6px, target: 6px } }
+  children:
+    - id: settings.environment.size
+      role: control
+      title: Size
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 0px }
+        snap: { grid: 1px }
+      text:
+        key: Size
+        en: { current: Size, target: Size }
+        fr: { current: Taille, target: Taille }
+      children:
+        - id: settings.environment.size-2
+          role: control
+          title: Size
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: Size
+            en: { current: Size, target: Size }
+            fr: { current: Taille, target: Taille }
+        - id: settings.environment.sizeSelect
+          role: control
+          title: select
+          css: { tag: select, type: select-one }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 16px', target: '7px 40px 7px 16px' }
+            size:
+              width: { current: 89px, target: 89px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+    - id: settings.environment.preset
+      role: control
+      title: Preset
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 20px, target: 20px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 83px }
+        snap: { grid: 1px }
+      text:
+        key: Preset
+        en: { current: Preset, target: Preset }
+        fr: { current: 'Préréglée', target: 'Préréglée' }
+      children:
+        - id: settings.environment.presetRadio
+          role: control
+          title: input
+          css: { tag: input, type: radio }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 13px, target: 13px, rule: fixed }
+              height: { current: 13px, target: 13px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 2px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+            font: { size: { current: 13.3333px, target: 13.3333px } }
+        - id: settings.environment.presetRadio-2
+          role: control
+          title: input
+          css: { tag: input, type: radio }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 13px, target: 13px, rule: fixed }
+              height: { current: 13px, target: 13px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 76px, y: 2px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+            font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: settings.environment.width
+      role: control
+      title: Width
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 83px, target: 83px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 119px }
+        snap: { grid: 1px }
+      text:
+        key: Width
+        en: { current: Width, target: Width }
+        fr: { current: Largeur, target: Largeur }
+      children:
+        - id: settings.environment.width-2
+          role: control
+          title: Width
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: Width
+            en: { current: Width, target: Width }
+            fr: { current: Largeur, target: Largeur }
+        - id: settings.environment.fieldHasAddons
+          role: control
+          title: 'field has-addons'
+          css: { tag: div, class: 'field has-addons' }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            justify: { current: start, target: start }
+            margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 56px, target: 56px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          children:
+            - id: settings.environment.button
+              role: control
+              title: '-'
+              css: { tag: button, class: button, type: submit }
+              layout:
+                display: { current: flex, target: flex }
+                direction: { current: row, target: row }
+                align: { current: center, target: center }
+                justify: { current: center, target: center }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 40px, target: 40px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+              text:
+                key: '-'
+                en: { current: '-', target: '-' }
+                fr: { current: '-', target: '-' }
+            - id: settings.environment.inputIsStatic
+              role: control
+              title: 'input is-static'
+              css: { tag: input, class: 'input is-static', type: text }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 0px', target: '7px 0px' }
+                size:
+                  width: { current: 202px, target: 202px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 40px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: settings.environment.button-2
+              role: control
+              title: '+'
+              css: { tag: button, class: button, type: submit }
+              layout:
+                display: { current: flex, target: flex }
+                direction: { current: row, target: row }
+                align: { current: center, target: center }
+                justify: { current: center, target: center }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 47px, target: 47px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 242px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+              text:
+                key: '+'
+                en: { current: '+', target: '+' }
+                fr: { current: '+', target: '+' }
+    - id: settings.environment.height
+      role: control
+      title: Height
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 83px, target: 83px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 218px }
+        snap: { grid: 1px }
+      text:
+        key: Height
+        en: { current: Height, target: Height }
+        fr: { current: Hauteur, target: Hauteur }
+      children:
+        - id: settings.environment.height-2
+          role: control
+          title: Height
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: Height
+            en: { current: Height, target: Height }
+            fr: { current: Hauteur, target: Hauteur }
+        - id: settings.environment.fieldHasAddons-2
+          role: control
+          title: 'field has-addons'
+          css: { tag: div, class: 'field has-addons' }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            justify: { current: start, target: start }
+            margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 56px, target: 56px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          children:
+            - id: settings.environment.button-3
+              role: control
+              title: '-'
+              css: { tag: button, class: button, type: submit }
+              layout:
+                display: { current: flex, target: flex }
+                direction: { current: row, target: row }
+                align: { current: center, target: center }
+                justify: { current: center, target: center }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 40px, target: 40px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+              text:
+                key: '-'
+                en: { current: '-', target: '-' }
+                fr: { current: '-', target: '-' }
+            - id: settings.environment.inputIsStatic-2
+              role: control
+              title: 'input is-static'
+              css: { tag: input, class: 'input is-static', type: text }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 0px', target: '7px 0px' }
+                size:
+                  width: { current: 202px, target: 202px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 40px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: settings.environment.button-4
+              role: control
+              title: '+'
+              css: { tag: button, class: button, type: submit }
+              layout:
+                display: { current: flex, target: flex }
+                direction: { current: row, target: row }
+                align: { current: center, target: center }
+                justify: { current: center, target: center }
+                padding: { current: '7px 16px', target: '7px 16px' }
+                size:
+                  width: { current: 47px, target: 47px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 242px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+              text:
+                key: '+'
+                en: { current: '+', target: '+' }
+                fr: { current: '+', target: '+' }
+    - id: settings.environment.saturationMin
+      role: control
+      title: 'Saturation min'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 317px }
+        snap: { grid: 1px }
+      text:
+        key: 'Saturation min'
+        en: { current: 'Saturation min', target: 'Saturation min' }
+        fr: { current: 'Saturation min', target: 'Saturation min' }
+      children:
+        - id: settings.environment.saturationMin-2
+          role: control
+          title: 'Saturation min'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'Saturation min'
+            en: { current: 'Saturation min', target: 'Saturation min' }
+            fr: { current: 'Saturation min', target: 'Saturation min' }
+        - id: settings.environment.saturationMinSlider
+          role: control
+          title: 'slider is-info is-circle'
+          css: { tag: input, class: 'slider is-info is-circle', type: range }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '16px 0px', target: '16px 0px' }
+            size:
+              width: { current: 160px, target: 160px, rule: fixed }
+              height: { current: 8px, target: 8px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 43px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(157, 150, 142)', target: 'rgb(157, 150, 142)' }
+            font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: settings.environment.grid
+      role: control
+      title: Grid
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 46px, target: 46px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 400px }
+        snap: { grid: 1px }
+      text:
+        key: Grid
+        en: { current: Grid, target: Grid }
+        fr: { current: Grille, target: Grille }
+      children:
+        - id: settings.environment.grid-2
+          role: control
+          title: Grid
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: Grid
+            en: { current: Grid, target: Grid }
+            fr: { current: Grille, target: Grille }
+        - id: settings.environment.show
+          role: control
+          title: Show
+          css: { tag: div, class: field }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          text:
+            key: Show
+            en: { current: Show, target: Show }
+            fr: { current: 'Présenter', target: 'Présenter' }
+          children:
+            - id: settings.environment.showSwitch
+              role: control
+              title: 'switch is-rounded is-outlined'
+              css: { tag: input, class: 'switch is-rounded is-outlined', type: checkbox }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 13px, target: 13px, rule: fixed }
+                  height: { current: 13px, target: 13px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: settings.environment.backgroundColor
+      role: control
+      title: 'Background Color'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 462px }
+        snap: { grid: 1px }
+      text:
+        key: 'Background Color'
+        en: { current: 'Background Color', target: 'Background Color' }
+        fr: { current: 'Couleur du fond', target: 'Couleur du fond' }
+      children:
+        - id: settings.environment.backgroundColor-2
+          role: control
+          title: 'Background Color'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'Background Color'
+            en: { current: 'Background Color', target: 'Background Color' }
+            fr: { current: 'Couleur du fond', target: 'Couleur du fond' }
+        - id: settings.environment.backgroundColorButton
+          role: control
+          title: 'button is-rounded'
+          css: { tag: button, class: 'button is-rounded', type: submit }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 20px', target: '7px 20px' }
+            size:
+              width: { current: 80px, target: 80px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+    - id: settings.environment.input
+      role: control
+      title: input
+      css: { tag: input, type: checkbox }
+      layout:
+        display: { current: block, target: block }
+        size:
+          width: { current: 13px, target: 13px, rule: fixed }
+          height: { current: 13px, target: 13px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 91px, y: 547px }
+        snap: { grid: 1px }
+      style:
+        color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+        font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: settings.environment.imageUrl
+      role: control
+      title: 'Image URL'
+      css: { tag: div, class: field }
+      layout:
+        display: { current: block, target: block }
+        margin: { current: '0px 0px 16px', target: '0px 0px 16px' }
+        size:
+          width: { current: 1349px, target: 1349px, rule: fill }
+          height: { current: 67px, target: 67px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 581px }
+        snap: { grid: 1px }
+      text:
+        key: 'Image URL'
+        en: { current: 'Image URL', target: 'Image URL' }
+        fr: { current: 'URL de l''image', target: 'URL de l''image' }
+      children:
+        - id: settings.environment.imageUrl-2
+          role: control
+          title: 'Image URL'
+          css: { tag: label, class: label }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
+          text:
+            key: 'Image URL'
+            en: { current: 'Image URL', target: 'Image URL' }
+            fr: { current: 'URL de l''image', target: 'URL de l''image' }
+        - id: settings.environment.imageUrlInput
+          role: control
+          title: 'input is-static'
+          css: { tag: input, class: 'input is-static', type: text }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+            size:
+              width: { current: 1349px, target: 1349px, rule: fill }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 27px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
