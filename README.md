@@ -222,7 +222,7 @@ annotations:
 | Simulation | `01-simulation.yaml`, 247 nœuds, dérive 0 px |
 | Modèle (normal / expert) | `02-model.yaml` 148 nœuds, `02b-model-expert.yaml` 153 nœuds |
 | Paramètres | `03-settings.yaml` (écran complet, 154 nœuds) + `04`…`07` (cartes Environment, Curves, Model, Records) |
-| Éditeurs agent / comportement / champ / modificateur | `09`, `10`, `11`, `12` — 60, 71, 25, 19 nœuds |
+| Éditeurs agent / comportement / champ / modificateur | `09` 74, `10` 79, `11` 44, `12` 34 nœuds ; variantes riches `09b` 98, `10b` 110 |
 | Dialogues À propos / Pochoir | `13-dialog-about.yaml`, `14-dialog-stencil.yaml` |
 | Galerie, sélecteur de couleur, aide, tutoriels, captures | identifiés dans `docs/ARBRE-INTERFACES.md`, **non relevés** |
 | Composants partagés | `components/button.yaml` (les lignes de réaction et de propriété sont décrites dans leur éditeur) |
