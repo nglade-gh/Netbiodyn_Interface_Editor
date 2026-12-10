@@ -1,0 +1,176 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: dialog-about
+title: 'Dialogue À propos'
+notes: >
+  Boîte modale « About NetBioDyn » : en-tête, tableau des informations de version et bouton de fermeture. Le fond assombri (modal-background) n'est pas un bloc de layout.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt
+  measured_at: 2026-12-09
+  viewport: [1440, 900]
+
+root:
+  id: about.page
+  role: container
+  title: modal-card
+  css: { tag: div, class: modal-card }
+  layout:
+    display: { current: flex, target: flex }
+    direction: { current: column, target: column }
+    margin: { current: '0px 392.5px', target: '0px 392.5px' }
+    size:
+      width: { current: 640px, target: 640px, rule: fixed }
+      height: { current: 474px, target: 474px, rule: fixed }
+  children:
+    - id: about.modalCardHead
+      role: container
+      title: modal-card-head
+      css: { tag: header, class: modal-card-head }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        align: { current: center, target: center }
+        justify: { current: start, target: start }
+        padding: { current: 20px, target: 20px }
+        size:
+          width: { current: 640px, target: 640px, rule: fill }
+          height: { current: 65px, target: 65px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 0px }
+        snap: { grid: 1px }
+      style:
+        background: { current: 'rgb(245, 245, 245)', target: 'rgb(245, 245, 245)' }
+        border: { radius: { current: '6px 6px 0px 0px', target: '6px 6px 0px 0px' } }
+      children:
+        - id: about.aboutNetbiodyn
+          role: text
+          title: 'About NetBioDyn'
+          css: { tag: p, class: modal-card-title }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 580px, target: 580px, rule: fixed }
+              height: { current: 24px, target: 24px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { size: { current: 24px, target: 24px } }
+          text:
+            key: 'About NetBioDyn'
+            en: { current: 'About NetBioDyn', target: 'About NetBioDyn' }
+            fr: { current: 'À propos de NetBioDyn', target: 'À propos de NetBioDyn' }
+        - id: about.delete
+          role: control
+          title: delete
+          css: { tag: button, class: delete, type: submit }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '1px 6px', target: '1px 6px' }
+            size:
+              width: { current: 20px, target: 20px, rule: fixed }
+              height: { current: 20px, target: 20px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 580px, y: 2px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+            color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+            border: { radius: { current: 290486px, target: 290486px } }
+            font: { size: { current: 0px, target: 0px } }
+    - id: about.section
+      role: container
+      title: section
+      css: { tag: div, class: section }
+      layout:
+        display: { current: block, target: block }
+        padding: { current: '48px 24px', target: '48px 24px' }
+        size:
+          width: { current: 600px, target: 600px, rule: fixed }
+          height: { current: 288px, target: 288px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 20px, y: 85px }
+        snap: { grid: 1px }
+      children:
+        - id: about.multiAgentModellingAndSimulationEn
+          role: text
+          title: 'Multi-agent modelling and simulation environment.'
+          css: { tag: p }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 552px, target: 552px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: 'Multi-agent modelling and simulation environment.'
+            en: { current: 'Multi-agent modelling and simulation environment.', target: 'Multi-agent modelling and simulation environment.' }
+            fr: { current: 'Environnement de modélisation et de simulation multi-agents.', target: 'Environnement de modélisation et de simulation multi-agents.' }
+        - id: about.open
+          role: control
+          title: Open
+          css: { tag: button, class: 'button is-info is-small', type: submit }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '5px 12px', target: '5px 12px' }
+            size:
+              width: { current: 58px, target: 58px, rule: fixed }
+              height: { current: 30px, target: 30px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 153px, y: 154px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 2px, target: 2px } }
+            font: { size: { current: 12px, target: 12px } }
+          text:
+            key: Open
+            en: { current: Open, target: Open }
+            fr: { current: Ouvrir, target: Ouvrir }
+    - id: about.close
+      role: control
+      title: Close
+      css: { tag: button, class: 'button is-primary', type: submit }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        align: { current: center, target: center }
+        justify: { current: center, target: center }
+        padding: { current: '7px 16px', target: '7px 16px' }
+        size:
+          width: { current: 78px, target: 78px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 20px, y: 414px }
+        snap: { grid: 1px }
+      style:
+        background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+        color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+      text:
+        key: Close
+        en: { current: Close, target: Close }
+        fr: { current: Fermer, target: Fermer }

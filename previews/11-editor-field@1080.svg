@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="767" height="542" viewBox="0 0 767 542" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">editor-field — Éditeur de champ</text>
+<text x="24" y="528" font-size="10" fill="#8a8a95">viewport 1080×900 · racine 719×466 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="field.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="719.0" height="466.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.page — box editor</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">719×466</text>
+<g data-node="field.fieldIsHorizontal" data-role="control" data-depth="1">
+<rect x="8.0" y="0.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal — field is-horizontal</text>
+<text x="12.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="field.name" data-role="container" data-depth="2">
+<rect x="8.0" y="0.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.name — Name</text>
+<text x="12.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="field.name-2" data-role="control" data-depth="3">
+<rect x="8.0" y="6.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="19.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.name-2 — Na</text>
+</g>
+</g>
+<g data-node="field.fieldBody" data-role="container" data-depth="2">
+<rect x="258.0" y="0.0" width="566.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="262.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldBody — field-body</text>
+<text x="262.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+<g data-node="field.inputIsStatic" data-role="control" data-depth="3">
+<rect x="258.0" y="0.0" width="321.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="262.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.inputIsStatic — input is-static</text>
+<text x="262.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">321×40</text>
+</g>
+<g data-node="field.id0" data-role="container" data-depth="3">
+<rect x="913.0" y="0.0" width="232.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="917.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.id0 — ID = 0</text>
+<g data-node="field.id0-2" data-role="control" data-depth="4">
+<rect x="913.0" y="0.0" width="232.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="917.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.id0-2 — ID = 0</text>
+</g>
+</g>
+</g>
+</g>
+<g data-node="field.fieldIsHorizontal-2" data-role="control" data-depth="1">
+<rect x="711.0" y="52.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="715.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-2 — field is-horizontal</text>
+<text x="715.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="field.display" data-role="container" data-depth="2">
+<rect x="711.0" y="52.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="715.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.display — D</text>
+<text x="715.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="field.display-2" data-role="control" data-depth="3">
+<rect x="711.0" y="58.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="715.0" y="71.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.display-2 —</text>
+</g>
+</g>
+<g data-node="field.fieldBody-2" data-role="container" data-depth="2">
+<rect x="961.0" y="52.0" width="566.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="965.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldBody-2 — field-body</text>
+<text x="965.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+<g data-node="field.buttonIsRounded" data-role="control" data-depth="3">
+<rect x="961.0" y="52.0" width="80.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="965.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.butto</text>
+<text x="965.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">80×40</text>
+</g>
+<g data-node="field.invisible" data-role="control" data-depth="3">
+<rect x="1323.0" y="52.0" width="284.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1327.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.invisible — Invisible</text>
+<g data-node="field.invisibleSwitch" data-role="control" data-depth="4">
+<rect x="1323.0" y="52.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="field.fieldIsHorizontal-3" data-role="control" data-depth="1">
+<rect x="1414.0" y="104.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1418.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-3 — field is-horizontal</text>
+<text x="1418.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="field.description" data-role="container" data-depth="2">
+<rect x="1414.0" y="104.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1418.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.description</text>
+<text x="1418.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="field.description-2" data-role="control" data-depth="3">
+<rect x="1414.0" y="110.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1418.0" y="123.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.description</text>
+</g>
+</g>
+<g data-node="field.inputIsStatic-2" data-role="control" data-depth="2">
+<rect x="1664.0" y="104.0" width="566.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1668.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.inputIsStatic-2 — input is-static</text>
+<text x="1668.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+</g>
+</g>
+<g data-node="field.fieldIsHorizontal-4" data-role="control" data-depth="1">
+<rect x="2117.0" y="156.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2121.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-4 — field is-horizontal</text>
+<text x="2121.0" y="182.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="field.halfLife" data-role="container" data-depth="2">
+<rect x="2117.0" y="156.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2121.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.halfLife — </text>
+<text x="2121.0" y="182.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="field.halfLife-2" data-role="control" data-depth="3">
+<rect x="2117.0" y="162.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2121.0" y="175.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.halfLife-2 </text>
+</g>
+</g>
+<g data-node="field.inputIsStatic-3" data-role="control" data-depth="2">
+<rect x="2367.0" y="156.0" width="566.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2371.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.inputIsStatic-3 — input is-static</text>
+<text x="2371.0" y="182.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+</g>
+</g>
+<g data-node="field.fieldIsHorizontal-5" data-role="control" data-depth="1">
+<rect x="2820.0" y="208.0" width="703.0" height="54.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2824.0" y="221.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-5 — field is-horizontal</text>
+<text x="2824.0" y="234.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×54</text>
+<g data-node="field.movement" data-role="container" data-depth="2">
+<rect x="2820.0" y="208.0" width="113.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2824.0" y="221.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.movement — </text>
+<text x="2824.0" y="234.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×54</text>
+<g data-node="field.movement-2" data-role="control" data-depth="3">
+<rect x="2820.0" y="214.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2824.0" y="227.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.movement-2 </text>
+</g>
+</g>
+<g data-node="field.fieldIsGrouped" data-role="control" data-depth="2">
+<rect x="3070.0" y="208.0" width="404.0" height="54.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3074.0" y="221.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsGrouped — field is-grouped</text>
+<text x="3074.0" y="234.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">404×54</text>
+<g data-node="field.speed" data-role="container" data-depth="3">
+<rect x="3070.0" y="208.0" width="50.0" height="54.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3074.0" y="221.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.</text>
+</g>
+<g data-node="field.inputIsStatic-4" data-role="control" data-depth="3">
+<rect x="3183.0" y="208.0" width="242.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3187.0" y="221.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.inputIsStatic-4 — input is-stati</text>
+<text x="3187.0" y="234.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">242×40</text>
+</g>
+</g>
+</g>
+<g data-node="field.fieldIsHorizontal-6" data-role="control" data-depth="1">
+<rect x="3523.0" y="274.0" width="703.0" height="44.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3527.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-6 — field is-horizontal</text>
+<text x="3527.0" y="300.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×44</text>
+<g data-node="field.boundaryConditions" data-role="container" data-depth="2">
+<rect x="3523.0" y="274.0" width="113.0" height="44.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3527.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.boundaryCon</text>
+<text x="3527.0" y="300.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×44</text>
+<g data-node="field.boundaryConditions-2" data-role="control" data-depth="3">
+<rect x="3523.0" y="280.0" width="113.0" height="38.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3527.0" y="293.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.boundaryCon</text>
+<text x="3527.0" y="306.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×38</text>
+</g>
+</g>
+<g data-node="field.toric" data-role="control" data-depth="2">
+<rect x="3773.0" y="274.0" width="566.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3777.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.toric — Toric</text>
+<g data-node="field.toricSwitch" data-role="control" data-depth="3">
+<rect x="3773.0" y="274.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="field.fieldIsHorizontal-7" data-role="control" data-depth="1">
+<rect x="4226.0" y="330.0" width="703.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4230.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-7 — field is-horizontal</text>
+<text x="4230.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×60</text>
+<g data-node="field.formula" data-role="container" data-depth="2">
+<rect x="4226.0" y="330.0" width="117.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4230.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.formula — Fo</text>
+<text x="4230.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">117×60</text>
+<g data-node="field.formula-2" data-role="control" data-depth="3">
+<rect x="4226.0" y="336.0" width="117.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4230.0" y="349.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.formula-2 — </text>
+</g>
+</g>
+<g data-node="field.fieldBody-3" data-role="container" data-depth="2">
+<rect x="4460.0" y="330.0" width="586.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4464.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldBody-3 — field-body</text>
+<text x="4464.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">586×60</text>
+<g data-node="field.help" data-role="control" data-depth="3">
+<rect x="4470.0" y="330.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4474.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.h</text>
+</g>
+<g data-node="field.textareaIsStaticIsDangerHasTextDan" data-role="control" data-depth="3">
+<rect x="4587.0" y="330.0" width="502.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4591.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.textareaIsStaticIsDangerHasTextDan — textarea is-static is-danger has-text-</text>
+<text x="4591.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">502×60</text>
+</g>
+</g>
+</g>
+<g data-node="field.fieldIsHorizontal-8" data-role="control" data-depth="1">
+<rect x="4929.0" y="418.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4933.0" y="431.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-8 — field is-horizontal</text>
+<text x="4933.0" y="444.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="field.opacity" data-role="container" data-depth="2">
+<rect x="4929.0" y="418.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4933.0" y="431.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.opacity — O</text>
+<text x="4933.0" y="444.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="field.opacity-2" data-role="control" data-depth="3">
+<rect x="4929.0" y="424.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4933.0" y="437.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.opacity-2 —</text>
+</g>
+</g>
+<g data-node="field.inputIsStatic-5" data-role="control" data-depth="2">
+<rect x="5179.0" y="418.0" width="566.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5183.0" y="431.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.inputIsStatic-5 — input is-static</text>
+<text x="5183.0" y="444.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+</g>
+</g>
+</g>
+</g></svg>

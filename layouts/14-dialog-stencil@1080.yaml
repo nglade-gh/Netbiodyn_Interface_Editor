@@ -1,0 +1,303 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: dialog-stencil
+title: 'Dialogue Pochoir'
+notes: >
+  Boîte modale « Load a stencil » : choix du motif, sélection de fichier, explication du rôle du pochoir dans le presse-papiers.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/StencilDialog.kt
+  measured_at: 2026-12-09
+  viewport: [1080, 900]
+
+root:
+  id: stencil.page
+  role: container
+  title: modal-card
+  css: { tag: div, class: modal-card }
+  layout:
+    display: { current: flex, target: flex }
+    direction: { current: column, target: column }
+    margin: { current: '0px 212.5px', target: '0px 212.5px' }
+    size:
+      width: { current: 640px, target: 640px, rule: fixed }
+      height: { current: 467px, target: 467px, rule: fixed }
+  children:
+    - id: stencil.modalCardHead
+      role: container
+      title: modal-card-head
+      css: { tag: header, class: modal-card-head }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        align: { current: center, target: center }
+        justify: { current: start, target: start }
+        padding: { current: 20px, target: 20px }
+        size:
+          width: { current: 640px, target: 640px, rule: fill }
+          height: { current: 65px, target: 65px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 0px }
+        snap: { grid: 1px }
+      style:
+        background: { current: 'rgb(245, 245, 245)', target: 'rgb(245, 245, 245)' }
+        border: { radius: { current: '6px 6px 0px 0px', target: '6px 6px 0px 0px' } }
+      children:
+        - id: stencil.loadAStencil
+          role: text
+          title: 'Load a stencil'
+          css: { tag: p, class: modal-card-title }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 580px, target: 580px, rule: fixed }
+              height: { current: 24px, target: 24px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { size: { current: 24px, target: 24px } }
+          text:
+            key: 'Load a stencil'
+            en: { current: 'Load a stencil', target: 'Load a stencil' }
+            fr: { current: 'Charger un stencil', target: 'Charger un stencil' }
+        - id: stencil.delete
+          role: control
+          title: delete
+          css: { tag: button, class: delete, type: submit }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '1px 6px', target: '1px 6px' }
+            size:
+              width: { current: 20px, target: 20px, rule: fixed }
+              height: { current: 20px, target: 20px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 580px, y: 2px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgba(10, 10, 10, 0.2)', target: 'rgba(10, 10, 10, 0.2)' }
+            color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+            border: { radius: { current: 290486px, target: 290486px } }
+            font: { size: { current: 0px, target: 0px } }
+    - id: stencil.modalCardBody
+      role: container
+      title: modal-card-body
+      css: { tag: section, class: modal-card-body }
+      layout:
+        display: { current: block, target: block }
+        padding: { current: 20px, target: 20px }
+        size:
+          width: { current: 640px, target: 640px, rule: fill }
+          height: { current: 321px, target: 321px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 65px }
+        snap: { grid: 1px }
+      style:
+        background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+      children:
+        - id: stencil.pattern
+          role: control
+          title: Pattern
+          css: { tag: div, class: field }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+            size:
+              width: { current: 600px, target: 600px, rule: fill }
+              height: { current: 189px, target: 189px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Pattern
+            en: { current: Pattern, target: Pattern }
+            fr: { current: Motif, target: Motif }
+          children:
+            - id: stencil.pattern-2
+              role: control
+              title: Pattern
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+                size:
+                  width: { current: 600px, target: 600px, rule: fill }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: Pattern
+                en: { current: Pattern, target: Pattern }
+                fr: { current: Motif, target: Motif }
+            - id: stencil.patternArea
+              role: control
+              title: textarea
+              css: { tag: textarea, class: textarea, type: textarea }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: 8px, target: 8px }
+                size:
+                  width: { current: 600px, target: 600px, rule: fill }
+                  height: { current: 162px, target: 162px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 27px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+                font: { family: { current: monospace, target: monospace }, size: { current: 12px, target: 12px } }
+        - id: stencil.fileInput
+          role: control
+          title: file-input
+          css: { tag: input, class: file-input, type: file }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 161px, target: 161px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 201px }
+            snap: { grid: 1px }
+          style:
+            font: { size: { current: 13.3333px, target: 13.3333px } }
+        - id: stencil.thePatternFillsTheClipboardAndFloa
+          role: text
+          title: 'The pattern fills the clipboard and floats under the mouse: click the grid to anchor it, then paste. The Overwrite ? and Toric ? switches of the edit bar keep their usual meaning.'
+          css: { tag: p, class: help }
+          layout:
+            display: { current: block, target: block }
+            margin: { current: '4px 0px 0px', target: '4px 0px 0px' }
+            size:
+              width: { current: 600px, target: 600px, rule: fill }
+              height: { current: 28px, target: 28px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 253px }
+            snap: { grid: 1px }
+          style:
+            font: { size: { current: 12px, target: 12px } }
+          text:
+            key: 'The pattern fills the clipboard and floats under the mouse: click the grid to anchor it, then paste. The Overwrite ? and Toric ? switches of the edit bar keep their usual meaning.'
+            en: { current: 'The pattern fills the clipboard and floats under the mouse: click the grid to anchor it, then paste. The Overwrite ? and Toric ? switches of the edit bar keep their usual meaning.', target: 'The pattern fills the clipboard and floats under the mouse: click the grid to anchor it, then paste. The Overwrite ? and Toric ? switches of the edit bar keep their usual meaning.' }
+            fr: { current: 'Le motif remplit le presse-papiers et flotte sous la souris : cliquez sur la grille pour l''ancrer, puis collez. Les interrupteurs Écraser ? et Torique ? de la barre d''édition gardent leur sens habituel.', target: 'Le motif remplit le presse-papiers et flotte sous la souris : cliquez sur la grille pour l''ancrer, puis collez. Les interrupteurs Écraser ? et Torique ? de la barre d''édition gardent leur sens habituel.' }
+    - id: stencil.modalCardFoot
+      role: container
+      title: modal-card-foot
+      css: { tag: footer, class: modal-card-foot }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        align: { current: center, target: center }
+        justify: { current: start, target: start }
+        padding: { current: 20px, target: 20px }
+        size:
+          width: { current: 640px, target: 640px, rule: fill }
+          height: { current: 81px, target: 81px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 386px }
+        snap: { grid: 1px }
+      style:
+        background: { current: 'rgb(245, 245, 245)', target: 'rgb(245, 245, 245)' }
+        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '0px 0px 6px 6px', target: '0px 0px 6px 6px' } }
+      children:
+        - id: stencil.buttonIsInfo
+          role: control
+          title: 'button is-info'
+          css: { tag: button, class: 'button is-info', type: submit }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            align: { current: center, target: center }
+            justify: { current: center, target: center }
+            padding: { current: '7px 16px', target: '7px 16px' }
+            margin: { current: '0px 8px 0px 0px', target: '0px 8px 0px 0px' }
+            size:
+              width: { current: 89px, target: 89px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 1px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+        - id: stencil.close
+          role: control
+          title: Close
+          css: { tag: button, class: button, type: submit }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            align: { current: center, target: center }
+            justify: { current: center, target: center }
+            padding: { current: '7px 16px', target: '7px 16px' }
+            margin: { current: '0px 8px 0px 0px', target: '0px 8px 0px 0px' }
+            size:
+              width: { current: 78px, target: 78px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 97px, y: 1px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 4px, target: 4px } }
+          text:
+            key: Close
+            en: { current: Close, target: Close }
+            fr: { current: Fermer, target: Fermer }
+        - id: stencil.buttonIsPrimary
+          role: control
+          title: 'button is-primary'
+          css: { tag: button, class: 'button is-primary', type: submit }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            align: { current: center, target: center }
+            justify: { current: center, target: center }
+            padding: { current: '7px 16px', target: '7px 16px' }
+            size:
+              width: { current: 117px, target: 117px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 183px, y: 1px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }

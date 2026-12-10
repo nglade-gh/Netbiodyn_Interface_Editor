@@ -1,0 +1,850 @@
+apiVersion: netbiodyn.design/v1
+kind: Layout
+id: editor-field
+title: 'Éditeur de champ'
+notes: >
+  Éditeur d'un champ : nom, identifiant, affichage, description, demi-vie, déplacement, domaine torique, formule d'évolution, opacité.
+  Relevé et conversion automatiques (`tools/extract-blocks.js` puis
+  `tools/blocks-to-layout.mjs`) : chaque nœud correspond à un bloc mesuré, rien n'est déduit
+  à la main. Les hauteurs sont `fixed` à la valeur mesurée, le moteur de maquette ne calculant
+  pas les hauteurs automatiques ; les libellés reprennent le catalogue i18n du code.
+source:
+  files:
+    - web/src/jsMain/kotlin/com/centyllion/client/controller/model/FieldEditController.kt
+  measured_at: 2026-12-09
+  viewport: [1440, 900]
+
+root:
+  id: field.page
+  role: container
+  title: 'box editor'
+  css: { tag: div, class: 'box editor' }
+  layout:
+    display: { current: block, target: block }
+    padding: { current: '0px 8px 8px', target: '0px 8px 8px' }
+    size:
+      width: { current: 989px, target: 989px, rule: fixed }
+      height: { current: 466px, target: 466px, rule: fixed }
+  style:
+    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+    border: { radius: { current: '0px 6px 6px', target: '0px 6px 6px' } }
+  children:
+    - id: field.fieldIsHorizontal
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 0px }
+        snap: { grid: 1px }
+      children:
+        - id: field.name
+          role: container
+          title: Name
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            size:
+              width: { current: 158px, target: 158px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Name
+            en: { current: Name, target: Name }
+            fr: { current: Nom, target: Nom }
+          children:
+            - id: field.name-2
+              role: control
+              title: Name
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 158px, target: 158px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: Name
+                en: { current: Name, target: Name }
+                fr: { current: Nom, target: Nom }
+        - id: field.fieldBody
+          role: container
+          title: field-body
+          css: { tag: div, class: field-body }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            size:
+              width: { current: 791px, target: 791px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 182px, y: 0px }
+            snap: { grid: 1px }
+          children:
+            - id: field.inputIsStatic
+              role: control
+              title: 'input is-static'
+              css: { tag: input, class: 'input is-static', type: text }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+                size:
+                  width: { current: 434px, target: 434px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: field.id0
+              role: container
+              title: 'ID = 0'
+              css: { tag: div, class: control }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 345px, target: 345px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 446px, y: 0px }
+                snap: { grid: 1px }
+              text:
+                key: 'ID = 0'
+                en: { current: 'ID = 0', target: 'ID = 0' }
+                fr: { current: 'ID = 0', target: 'ID = 0' }
+              children:
+                - id: field.id0-2
+                  role: control
+                  title: 'ID = 0'
+                  css: { tag: label, class: label }
+                  layout:
+                    display: { current: block, target: block }
+                    size:
+                      width: { current: 345px, target: 345px, rule: fill }
+                      height: { current: 19px, target: 19px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 0px }
+                    snap: { grid: 1px }
+                  style:
+                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                    font: { weight: { current: 700, target: 700 } }
+                  text:
+                    key: 'ID = 0'
+                    en: { current: 'ID = 0', target: 'ID = 0' }
+                    fr: { current: 'ID = 0', target: 'ID = 0' }
+    - id: field.fieldIsHorizontal-2
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 52px }
+        snap: { grid: 1px }
+      children:
+        - id: field.display
+          role: container
+          title: Display
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            size:
+              width: { current: 158px, target: 158px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Display
+            en: { current: Display, target: Display }
+            fr: { current: Affichage, target: Affichage }
+          children:
+            - id: field.display-2
+              role: control
+              title: Display
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 158px, target: 158px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: Display
+                en: { current: Display, target: Display }
+                fr: { current: Affichage, target: Affichage }
+        - id: field.fieldBody-2
+          role: container
+          title: field-body
+          css: { tag: div, class: field-body }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            size:
+              width: { current: 791px, target: 791px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 182px, y: 0px }
+            snap: { grid: 1px }
+          children:
+            - id: field.buttonIsRounded
+              role: control
+              title: 'button is-rounded'
+              css: { tag: button, class: 'button is-rounded', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 20px', target: '7px 20px' }
+                size:
+                  width: { current: 80px, target: 80px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+            - id: field.invisible
+              role: control
+              title: Invisible
+              css: { tag: div, class: field }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 396px, target: 396px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 395px, y: 0px }
+                snap: { grid: 1px }
+              text:
+                key: Invisible
+                en: { current: Invisible, target: Invisible }
+                fr: { current: Invisible, target: Invisible }
+              children:
+                - id: field.invisibleSwitch
+                  role: control
+                  title: 'switch is-info is-small is-rounded is-outlined'
+                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
+                  layout:
+                    display: { current: block, target: block }
+                    size:
+                      width: { current: 13px, target: 13px, rule: fixed }
+                      height: { current: 13px, target: 13px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 0px }
+                    snap: { grid: 1px }
+                  style:
+                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                    font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: field.fieldIsHorizontal-3
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 104px }
+        snap: { grid: 1px }
+      children:
+        - id: field.description
+          role: container
+          title: Description
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            size:
+              width: { current: 158px, target: 158px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Description
+            en: { current: Description, target: Description }
+            fr: { current: Description, target: Description }
+          children:
+            - id: field.description-2
+              role: control
+              title: Description
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 158px, target: 158px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: Description
+                en: { current: Description, target: Description }
+                fr: { current: Description, target: Description }
+        - id: field.inputIsStatic-2
+          role: control
+          title: 'input is-static'
+          css: { tag: input, class: 'input is-static', type: text }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+            size:
+              width: { current: 791px, target: 791px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 182px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+    - id: field.fieldIsHorizontal-4
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 156px }
+        snap: { grid: 1px }
+      children:
+        - id: field.halfLife
+          role: container
+          title: Half-life
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            size:
+              width: { current: 158px, target: 158px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Half-life
+            en: { current: Half-life, target: Half-life }
+            fr: { current: Demi-vie, target: Demi-vie }
+          children:
+            - id: field.halfLife-2
+              role: control
+              title: Half-life
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 158px, target: 158px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: Half-life
+                en: { current: Half-life, target: Half-life }
+                fr: { current: Demi-vie, target: Demi-vie }
+        - id: field.inputIsStatic-3
+          role: control
+          title: 'input is-static'
+          css: { tag: input, class: 'input is-static', type: text }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+            size:
+              width: { current: 791px, target: 791px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 182px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+    - id: field.fieldIsHorizontal-5
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 54px, target: 54px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 208px }
+        snap: { grid: 1px }
+      children:
+        - id: field.movement
+          role: container
+          title: Movement
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            size:
+              width: { current: 158px, target: 158px, rule: fixed }
+              height: { current: 54px, target: 54px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Movement
+            en: { current: Movement, target: Movement }
+            fr: { current: 'Déplacement', target: 'Déplacement' }
+          children:
+            - id: field.movement-2
+              role: control
+              title: Movement
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 158px, target: 158px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: Movement
+                en: { current: Movement, target: Movement }
+                fr: { current: 'Déplacement', target: 'Déplacement' }
+        - id: field.fieldIsGrouped
+          role: control
+          title: 'field is-grouped'
+          css: { tag: div, class: 'field is-grouped' }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            justify: { current: start, target: start }
+            margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+            size:
+              width: { current: 516px, target: 516px, rule: fixed }
+              height: { current: 54px, target: 54px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 182px, y: 0px }
+            snap: { grid: 1px }
+          children:
+            - id: field.speed
+              role: container
+              title: Speed
+              css: { tag: div, class: control }
+              layout:
+                display: { current: block, target: block }
+                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                size:
+                  width: { current: 50px, target: 50px, rule: fixed }
+                  height: { current: 54px, target: 54px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              text:
+                key: Speed
+                en: { current: Speed, target: Speed }
+                fr: { current: Vitesse, target: Vitesse }
+            - id: field.inputIsStatic-4
+              role: control
+              title: 'input is-static'
+              css: { tag: input, class: 'input is-static', type: text }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+                size:
+                  width: { current: 242px, target: 242px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 63px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+    - id: field.fieldIsHorizontal-6
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 44px, target: 44px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 274px }
+        snap: { grid: 1px }
+      children:
+        - id: field.boundaryConditions
+          role: container
+          title: 'Boundary conditions'
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            size:
+              width: { current: 158px, target: 158px, rule: fixed }
+              height: { current: 44px, target: 44px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: 'Boundary conditions'
+            en: { current: 'Boundary conditions', target: 'Boundary conditions' }
+            fr: { current: 'Conditions aux limites', target: 'Conditions aux limites' }
+          children:
+            - id: field.boundaryConditions-2
+              role: control
+              title: 'Boundary conditions'
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 158px, target: 158px, rule: fixed }
+                  height: { current: 38px, target: 38px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: 'Boundary conditions'
+                en: { current: 'Boundary conditions', target: 'Boundary conditions' }
+                fr: { current: 'Conditions aux limites', target: 'Conditions aux limites' }
+        - id: field.toric
+          role: control
+          title: Toric
+          css: { tag: div, class: field }
+          layout:
+            display: { current: block, target: block }
+            size:
+              width: { current: 791px, target: 791px, rule: fixed }
+              height: { current: 19px, target: 19px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 182px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Toric
+            en: { current: Toric, target: Toric }
+            fr: { current: Torique, target: Torique }
+          children:
+            - id: field.toricSwitch
+              role: control
+              title: 'switch is-info is-small is-rounded is-outlined'
+              css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 13px, target: 13px, rule: fixed }
+                  height: { current: 13px, target: 13px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                font: { size: { current: 13.3333px, target: 13.3333px } }
+    - id: field.fieldIsHorizontal-7
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 60px, target: 60px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 330px }
+        snap: { grid: 1px }
+      children:
+        - id: field.formula
+          role: container
+          title: Formula
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            size:
+              width: { current: 162px, target: 162px, rule: fixed }
+              height: { current: 60px, target: 60px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: Formula
+            en: { current: Formula, target: Formula }
+            fr: { current: Formule, target: Formule }
+          children:
+            - id: field.formula-2
+              role: control
+              title: Formula
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 162px, target: 162px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: Formula
+                en: { current: Formula, target: Formula }
+                fr: { current: Formule, target: Formule }
+        - id: field.fieldBody-3
+          role: container
+          title: field-body
+          css: { tag: div, class: field-body }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            size:
+              width: { current: 811px, target: 811px, rule: fixed }
+              height: { current: 60px, target: 60px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 162px, y: 0px }
+            snap: { grid: 1px }
+          children:
+            - id: field.help
+              role: control
+              title: Help
+              css: { tag: button, class: 'button is-info is-small', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '5px 12px', target: '5px 12px' }
+                size:
+                  width: { current: 53px, target: 53px, rule: fixed }
+                  height: { current: 30px, target: 30px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 10px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 2px, target: 2px } }
+                font: { size: { current: 12px, target: 12px } }
+              text:
+                key: Help
+                en: { current: Help, target: Help }
+                fr: { current: Aide, target: Aide }
+            - id: field.textareaIsStaticIsDangerHasTextDan
+              role: control
+              title: 'textarea is-static is-danger has-text-danger'
+              css: { tag: textarea, class: 'textarea is-static is-danger has-text-danger', type: textarea }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: 11px, target: 11px }
+                size:
+                  width: { current: 727px, target: 727px, rule: fixed }
+                  height: { current: 60px, target: 60px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 74px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                color: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }, radius: { current: 4px, target: 4px } }
+    - id: field.fieldIsHorizontal-8
+      role: control
+      title: 'field is-horizontal'
+      css: { tag: div, class: 'field is-horizontal' }
+      layout:
+        display: { current: flex, target: flex }
+        direction: { current: row, target: row }
+        size:
+          width: { current: 973px, target: 973px, rule: fixed }
+          height: { current: 40px, target: 40px, rule: fixed }
+      placement:
+        mode: absolute
+        anchor: { h: left, v: top }
+        offset: { x: 0px, y: 418px }
+        snap: { grid: 1px }
+      children:
+        - id: field.opacity
+          role: container
+          title: 'Opacity (%)'
+          css: { tag: div, class: 'field-label is-normal' }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
+            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            size:
+              width: { current: 158px, target: 158px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 0px }
+            snap: { grid: 1px }
+          text:
+            key: 'Opacity (%)'
+            en: { current: 'Opacity (%)', target: 'Opacity (%)' }
+            fr: { current: 'Opacity (%)', target: 'Opacity (%)' }
+          children:
+            - id: field.opacity-2
+              role: control
+              title: 'Opacity (%)'
+              css: { tag: label, class: label }
+              layout:
+                display: { current: block, target: block }
+                size:
+                  width: { current: 158px, target: 158px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                font: { weight: { current: 700, target: 700 } }
+              text:
+                key: 'Opacity (%)'
+                en: { current: 'Opacity (%)', target: 'Opacity (%)' }
+                fr: { current: 'Opacity (%)', target: 'Opacity (%)' }
+        - id: field.inputIsStatic-5
+          role: control
+          title: 'input is-static'
+          css: { tag: input, class: 'input is-static', type: text }
+          layout:
+            display: { current: block, target: block }
+            padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+            size:
+              width: { current: 791px, target: 791px, rule: fixed }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 182px, y: 0px }
+            snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }

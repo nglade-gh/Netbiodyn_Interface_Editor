@@ -432,13 +432,13 @@
 <text x="17336.0" y="1128.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">118×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRounded-7" data-role="control" data-depth="5">
-<rect x="17567.0" y="1102.0" width="230.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="17571.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIsRounded-7 — bu</text>
-<text x="17571.0" y="1128.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">230×40</text>
+<rect x="17567.0" y="1102.0" width="159.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17571.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIsRo</text>
+<text x="17571.0" y="1128.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">159×40</text>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall" data-role="control" data-depth="5">
-<rect x="18026.0" y="1102.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="18030.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="17885.0" y="1102.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="17889.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 </g>
 <g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall" data-role="control" data-depth="4">

@@ -1998,7 +1998,7 @@ root:
                         display: { current: block, target: block }
                         padding: { current: '7px 20px', target: '7px 20px' }
                         size:
-                          width: { current: 230px, target: 230px, rule: fixed }
+                          width: { current: 159px, target: 159px, rule: fixed }
                           height: { current: 40px, target: 40px, rule: fixed }
                       placement:
                         mode: absolute
@@ -2022,7 +2022,7 @@ root:
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 470px, y: 0px }
+                        offset: { x: 400px, y: 0px }
                         snap: { grid: 1px }
                       style:
                         background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }

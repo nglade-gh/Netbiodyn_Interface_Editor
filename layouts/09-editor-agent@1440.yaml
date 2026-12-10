@@ -24,7 +24,7 @@ root:
     padding: { current: '0px 8px 8px', target: '0px 8px 8px' }
     size:
       width: { current: 989px, target: 989px, rule: fixed }
-      height: { current: 1060px, target: 1060px, rule: fixed }
+      height: { current: 1072px, target: 1072px, rule: fixed }
   style:
     background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
     border: { radius: { current: '0px 6px 6px', target: '0px 6px 6px' } }
@@ -1254,7 +1254,7 @@ root:
         justify: { current: space-between, target: space-between }
         size:
           width: { current: 957px, target: 957px, rule: fixed }
-          height: { current: 40px, target: 40px, rule: fixed }
+          height: { current: 52px, target: 52px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
@@ -1276,7 +1276,7 @@ root:
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 0px, y: 10px }
+            offset: { x: 0px, y: 16px }
             snap: { grid: 1px }
           text:
             key: 0
@@ -1307,47 +1307,61 @@ root:
                 key: 0
                 en: { current: 0, target: 0 }
                 fr: { current: 0, target: 0 }
-        - id: agent.age
+        - id: agent.fieldHasAddons-2
           role: control
-          title: Age
+          title: 'field has-addons'
           css: { tag: div, class: 'field has-addons' }
           layout:
             display: { current: flex, target: flex }
             direction: { current: row, target: row }
             justify: { current: start, target: start }
             size:
-              width: { current: 344px, target: 344px, rule: fixed }
-              height: { current: 40px, target: 40px, rule: fixed }
+              width: { current: 910px, target: 910px, rule: fixed }
+              height: { current: 52px, target: 52px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 312px, y: 0px }
+            offset: { x: 11px, y: 0px }
             snap: { grid: 1px }
-          text:
-            key: Age
-            en: { current: Age, target: Age }
-            fr: { current: 'Âge', target: 'Âge' }
           children:
-            - id: agent.ageType
-              role: container
-              title: 'Age type'
-              css: { tag: div, class: control }
+            - id: agent.inputIsStatic-5
+              role: control
+              title: 'input is-static'
+              css: { tag: input, class: 'input is-static', type: text }
               layout:
                 display: { current: block, target: block }
-                margin: { current: '0px -1px 0px 0px', target: '0px -1px 0px 0px' }
+                padding: { current: '7px 0px', target: '7px 0px' }
                 size:
-                  width: { current: 72px, target: 72px, rule: fixed }
+                  width: { current: 176px, target: 176px, rule: fixed }
                   height: { current: 40px, target: 40px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 31px, y: 0px }
+                offset: { x: 0px, y: 0px }
                 snap: { grid: 1px }
-              text:
-                key: 'Age type'
-                en: { current: 'Age type', target: 'Age type' }
-                fr: { current: 'entier non signé [intégrée]', target: 'entier non signé [intégrée]' }
-            - id: agent.ageInput
+              style:
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: agent.select
+              role: control
+              title: select
+              css: { tag: select, type: select-one }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 40px 7px 16px', target: '7px 40px 7px 16px' }
+                size:
+                  width: { current: 144px, target: 144px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 176px, y: 0px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(245, 245, 245)', target: 'rgb(245, 245, 245)' }
+                color: { current: 'rgb(122, 122, 122)', target: 'rgb(122, 122, 122)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(245, 245, 245)', target: 'rgb(245, 245, 245)' } }
+            - id: agent.inputIsStatic-6
               role: control
               title: 'input is-static'
               css: { tag: input, class: 'input is-static', type: text }
@@ -1355,16 +1369,39 @@ root:
                 display: { current: block, target: block }
                 padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
                 size:
-                  width: { current: 242px, target: 242px, rule: fixed }
+                  width: { current: 591px, target: 591px, rule: fixed }
                   height: { current: 40px, target: 40px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 102px, y: 0px }
+                offset: { x: 319px, y: 0px }
                 snap: { grid: 1px }
               style:
                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+        - id: agent.buttonIsRoundedIsDangerIsSmallLeve
+          role: control
+          title: 'button is-rounded is-danger is-small level-item'
+          css: { tag: button, class: 'button is-rounded is-danger is-small level-item', type: submit }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            align: { current: center, target: center }
+            justify: { current: center, target: center }
+            padding: { current: '5px 15px', target: '5px 15px' }
+            size:
+              width: { current: 36px, target: 36px, rule: fixed }
+              height: { current: 30px, target: 30px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 921px, y: 11px }
+            snap: { grid: 1px }
+          style:
+            background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
+            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+            font: { size: { current: 12px, target: 12px } }
     - id: agent.addAProperty
       role: control
       title: 'Add a property'
@@ -1378,7 +1415,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 965px }
+        offset: { x: 0px, y: 977px }
         snap: { grid: 1px }
       style:
         background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
@@ -1401,7 +1438,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 995px }
+        offset: { x: 0px, y: 1007px }
         snap: { grid: 1px }
       text:
         key: 'Properties of an agent: age is built in (identifier 0) and gives the birth age of the agents of this type; the other properties take identifiers 1 to n in their declaration order. A name starts with a letter or _, then letters, digits or _; a name has one single type in the whole model.'

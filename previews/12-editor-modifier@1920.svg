@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1397" height="440" viewBox="0 0 1397 440" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">editor-modifier — Éditeur de modificateur</text>
+<text x="24" y="426" font-size="10" fill="#8a8a95">viewport 1920×900 · racine 1349×364 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="modifier.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="1349.0" height="364.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.page — box editor</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1349×364</text>
+<g data-node="modifier.fieldIsHorizontal" data-role="control" data-depth="1">
+<rect x="8.0" y="0.0" width="1333.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldIsHorizontal — field is-horizontal</text>
+<text x="12.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1333×40</text>
+<g data-node="modifier.name" data-role="container" data-depth="2">
+<rect x="8.0" y="0.0" width="218.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.name — Name</text>
+<text x="12.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">218×40</text>
+<g data-node="modifier.name-2" data-role="control" data-depth="3">
+<rect x="8.0" y="6.0" width="218.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="19.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.name-2 — Name</text>
+</g>
+</g>
+<g data-node="modifier.fieldBody" data-role="container" data-depth="2">
+<rect x="468.0" y="0.0" width="1091.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="472.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldBody — field-body</text>
+<text x="472.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1091×40</text>
+<g data-node="modifier.inputIsStatic" data-role="control" data-depth="3">
+<rect x="468.0" y="0.0" width="633.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="472.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.inputIsStatic — input is-static</text>
+<text x="472.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">633×40</text>
+</g>
+<g data-node="modifier.id0" data-role="container" data-depth="3">
+<rect x="1746.0" y="0.0" width="446.0" height="19.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1750.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.id0 — ID = 0</text>
+<g data-node="modifier.id0-2" data-role="control" data-depth="4">
+<rect x="1746.0" y="0.0" width="446.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1750.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.id0-2 — ID = 0</text>
+</g>
+</g>
+</g>
+</g>
+<g data-node="modifier.fieldIsHorizontal-2" data-role="control" data-depth="1">
+<rect x="1341.0" y="52.0" width="1333.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1345.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldIsHorizontal-2 — field is-horizontal</text>
+<text x="1345.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1333×40</text>
+<g data-node="modifier.description" data-role="container" data-depth="2">
+<rect x="1341.0" y="52.0" width="218.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1345.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.description — Description</text>
+<text x="1345.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">218×40</text>
+<g data-node="modifier.description-2" data-role="control" data-depth="3">
+<rect x="1341.0" y="58.0" width="218.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1345.0" y="71.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.description-2 — Descripti</text>
+</g>
+</g>
+<g data-node="modifier.inputIsStatic-2" data-role="control" data-depth="2">
+<rect x="1801.0" y="52.0" width="1091.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1805.0" y="65.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.inputIsStatic-2 — input is-static</text>
+<text x="1805.0" y="78.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1091×40</text>
+</g>
+</g>
+<g data-node="modifier.fieldIsHorizontal-3" data-role="control" data-depth="1">
+<rect x="2674.0" y="104.0" width="1333.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2678.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldIsHorizontal-3 — field is-horizontal</text>
+<text x="2678.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1333×40</text>
+<g data-node="modifier.probability" data-role="container" data-depth="2">
+<rect x="2674.0" y="104.0" width="218.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2678.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.probability — Probability</text>
+<text x="2678.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">218×40</text>
+<g data-node="modifier.probability-2" data-role="control" data-depth="3">
+<rect x="2674.0" y="110.0" width="218.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2678.0" y="123.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.probability-2 — Probabili</text>
+</g>
+</g>
+<g data-node="modifier.inputIsStatic-3" data-role="control" data-depth="2">
+<rect x="3134.0" y="104.0" width="1091.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3138.0" y="117.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.inputIsStatic-3 — input is-static</text>
+<text x="3138.0" y="130.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1091×40</text>
+</g>
+</g>
+<g data-node="modifier.fieldIsHorizontal-4" data-role="control" data-depth="1">
+<rect x="4007.0" y="156.0" width="1333.0" height="25.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4011.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldIsHorizontal-4 — field is-horizontal</text>
+<g data-node="modifier.active" data-role="container" data-depth="2">
+<rect x="4007.0" y="156.0" width="218.0" height="25.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4011.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.active — Active</text>
+<g data-node="modifier.active-2" data-role="control" data-depth="3">
+<rect x="4007.0" y="162.0" width="218.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4011.0" y="175.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.active-2 — Active</text>
+</g>
+</g>
+<g data-node="modifier.active-3" data-role="control" data-depth="2">
+<rect x="4467.0" y="156.0" width="1091.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4471.0" y="169.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.active-3 — Active</text>
+<g data-node="modifier.activeSwitch" data-role="control" data-depth="3">
+<rect x="4467.0" y="156.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="modifier.fieldIsHorizontal-5" data-role="control" data-depth="1">
+<rect x="5340.0" y="193.0" width="1333.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5344.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldIsHorizontal-5 — field is-horizontal</text>
+<text x="5344.0" y="219.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1333×60</text>
+<g data-node="modifier.condition" data-role="container" data-depth="2">
+<rect x="5340.0" y="193.0" width="222.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5344.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.condition — Condition</text>
+<text x="5344.0" y="219.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">222×60</text>
+<g data-node="modifier.condition-2" data-role="control" data-depth="3">
+<rect x="5340.0" y="199.0" width="222.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5344.0" y="212.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.condition-2 — Condition</text>
+</g>
+</g>
+<g data-node="modifier.fieldBody-2" data-role="container" data-depth="2">
+<rect x="5784.0" y="193.0" width="1111.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5788.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldBody-2 — field-body</text>
+<text x="5788.0" y="219.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1111×60</text>
+<g data-node="modifier.help" data-role="control" data-depth="3">
+<rect x="5794.0" y="193.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5798.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifie</text>
+</g>
+<g data-node="modifier.textareaIsStatic" data-role="control" data-depth="3">
+<rect x="5911.0" y="193.0" width="1027.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5915.0" y="206.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.textareaIsStatic — textarea is-static</text>
+<text x="5915.0" y="219.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1027×60</text>
+</g>
+</g>
+</g>
+<g data-node="modifier.fieldIsHorizontal-6" data-role="control" data-depth="1">
+<rect x="6673.0" y="265.0" width="1333.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6677.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldIsHorizontal-6 — field is-horizontal</text>
+<text x="6677.0" y="291.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1333×60</text>
+<g data-node="modifier.actions" data-role="container" data-depth="2">
+<rect x="6673.0" y="265.0" width="222.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6677.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.actions — Actions</text>
+<text x="6677.0" y="291.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">222×60</text>
+<g data-node="modifier.actions-2" data-role="control" data-depth="3">
+<rect x="6673.0" y="271.0" width="222.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6677.0" y="284.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.actions-2 — Actions</text>
+</g>
+</g>
+<g data-node="modifier.fieldBody-3" data-role="container" data-depth="2">
+<rect x="7117.0" y="265.0" width="1111.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7121.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.fieldBody-3 — field-body</text>
+<text x="7121.0" y="291.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1111×60</text>
+<g data-node="modifier.help-2" data-role="control" data-depth="3">
+<rect x="7127.0" y="265.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7131.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifie</text>
+</g>
+<g data-node="modifier.textareaIsStatic-2" data-role="control" data-depth="3">
+<rect x="7244.0" y="265.0" width="1027.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7248.0" y="278.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.textareaIsStatic-2 — textarea is-static</text>
+<text x="7248.0" y="291.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">1027×60</text>
+</g>
+</g>
+</g>
+<g data-node="modifier.theConditionAndTheActionsAreEvalua" data-role="text" data-depth="1">
+<rect x="8006.0" y="337.0" width="1333.0" height="19.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8010.0" y="350.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">modifier.theConditionAndTheActionsAreEvalua — The condition and the actions are evaluated once per step, outside any cell: use agent(x, y), ageAt(x, y), count(id, x, y) and field(id, x, y).</text>
+</g>
+</g>
+</g></svg>
