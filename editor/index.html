@@ -103,7 +103,9 @@
         </div>
         <p class="yaml-hint">
           CSS et style du bloc sélectionné, tels que mesurés puis modifiés. Ctrl+clic sur un bloc
-          (aperçu ou explorateur) ouvre directement l'édition.
+          (aperçu ou explorateur) ouvre directement l'édition. Chaque déplacement (glisser-déposer
+          ou flèche) écrit la position ici, sous <code>css.inline</code>, en plus de
+          <code>placement</code>.
         </p>
         <textarea id="cssView" class="yaml-view" spellcheck="false" readonly></textarea>
       </div>
@@ -187,6 +189,9 @@
       <h3>Explorateur</h3>
       <p>Chaque bloc qui contient d'autres blocs porte un triangle : <code>▶</code> plié,
       <code>▼</code> déplié. Les feuilles n'ont pas de triangle.</p>
+      <p>L'arbre s'ouvre <strong>replié</strong> : seules la racine et ses sections sont visibles.
+      Cliquer un bloc — dans l'aperçu ou dans l'arbre — déplie juste le chemin qui y mène.
+      Une branche dépliée à la main reste ouverte : rien ne se replie tout seul.</p>
 
       <h3>Sélectionner et modifier</h3>
       <ul>

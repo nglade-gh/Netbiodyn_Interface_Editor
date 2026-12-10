@@ -147,6 +147,7 @@ function redo() {
 
 function afterHistoryStep() {
   if (!findNode(state.layout.root, state.selected)) state.selected = state.layout.root.id;
+  expandAncestors(state.selected);
   markDirty();
   renderAll();
   updateHistoryButtons();
@@ -201,6 +202,7 @@ async function loadLayout(file) {
   state.layout = yaml.load(text);
   state.layoutFile = file;
   state.selected = state.layout.root.id;
+  state.collapsed = defaultCollapsed(state.layout.root);
   state.dirty = false;
   history.past.length = 0;
   history.future.length = 0;
@@ -237,6 +239,7 @@ el("fileInput").addEventListener("change", async (event) => {
   state.layout = yaml.load(await file.text());
   state.layoutFile = file.name;
   state.selected = state.layout.root.id;
+  state.collapsed = defaultCollapsed(state.layout.root);
   markDirty();
   renderAll();
 });
@@ -440,9 +443,12 @@ function buildNode(doc, node, box, parent) {
   element.addEventListener("click", (event) => {
     event.stopPropagation();
     if (state.dragMoved) return;
-    state.selected = node.id;
-    if (event.ctrlKey || event.metaKey) openCssDialog(node.id);
-    renderAll();
+    if (event.ctrlKey || event.metaKey) {
+      state.selected = node.id;
+      expandAncestors(node.id);
+      openCssDialog(node.id);
+    }
+    selectNode(node.id);
   });
   element.addEventListener("mousedown", (event) => startDrag(event, node, element));
   return element;
@@ -485,16 +491,7 @@ function startDrag(event, node, element) {
       const x = Math.round((baseX + (up.clientX - origin.x)) / snap) * snap;
       const y = Math.round((baseY + (up.clientY - origin.y)) / snap) * snap;
       pushHistory();
-      target.placement = {
-        ...(target.placement ?? {}),
-        mode: "absolute",
-        anchor: target.placement?.anchor ?? { h: "left", v: "top" },
-        snap: target.placement?.snap ?? { grid: `${snap}px` },
-        offset: {
-          x: { current: `${Math.round(baseX)}px`, target: `${Math.round(x)}px` },
-          y: { current: `${Math.round(baseY)}px`, target: `${Math.round(y)}px` },
-        },
-      };
+      commitPosition(target, x, y, baseX, baseY);
       markDirty();
       renderAll();
     }
@@ -505,6 +502,45 @@ function startDrag(event, node, element) {
   view.addEventListener("mousemove", onMove);
   view.addEventListener("mouseup", onUp);
 }
+/**
+ * Explorateur replié par défaut : la racine reste ouverte, toutes les sections sont fermées.
+ * Sélectionner un bloc déplie juste le chemin qui mène à lui ; rien ne se replie tout seul.
+ */
+function defaultCollapsed(root) {
+  const collapsed = new Set();
+  const walk = (node, depth) => {
+    const children = node.children ?? [];
+    if (children.length && depth > 0) collapsed.add(node.id);
+    for (const child of children) walk(child, depth + 1);
+  };
+  if (root) walk(root, 0);
+  return collapsed;
+}
+
+/** Déplie les ancêtres d'un nœud pour qu'il soit visible dans l'arbre. */
+function expandAncestors(id) {
+  if (!state.layout) return;
+  const trail = [];
+  const walk = (node, path) => {
+    if (node.id === id) {
+      trail.push(...path);
+      return true;
+    }
+    for (const child of node.children ?? []) {
+      if (walk(child, [...path, node.id])) return true;
+    }
+    return false;
+  };
+  if (walk(state.layout.root, [])) for (const ancestor of trail) state.collapsed.delete(ancestor);
+}
+
+/** Sélection unique : met à jour la sélection, déplie le chemin, redessine. */
+function selectNode(id) {
+  state.selected = id;
+  expandAncestors(id);
+  renderAll();
+}
+
 /* ------------------------------------------------------------------ arbre */
 
 function walkTree(node, depth, visit) {
@@ -550,9 +586,8 @@ function renderTree() {
     row.appendChild(label);
 
     row.addEventListener("click", (event) => {
-      state.selected = node.id;
       if (event.ctrlKey || event.metaKey) openCssDialog(node.id);
-      renderAll();
+      selectNode(node.id);
     });
     host.appendChild(row);
 
@@ -1070,6 +1105,7 @@ function collectDiff() {
     walk(node.style, "style");
     walk(node.placement, "placement");
     walk(node.text, "text");
+    walk(node.css, "css");
   });
   return rows;
 }
@@ -1205,27 +1241,48 @@ function openHelp() {
 
 el("helpButton").addEventListener("click", openHelp);
 
-/** Décale le bloc sélectionné, par pas de grille, en écrivant `placement.offset`. */
-function nudge(stepsX, stepsY) {
-  if (!state.layout) return;
-  const node = findNode(state.layout.root, state.selected);
-  if (!node || node.id === state.layout.root.id) return;
+/**
+ * Écrit une position : `placement.offset` (la contrainte de layout) **et** `css.inline`
+ * (sa projection CSS, `left`/`top`), pour que l'onglet CSS et le `diff` montrent la modification
+ * sous la forme que le développeur appliquera. Appelé à chaque dépôt de souris et à chaque appui
+ * de flèche.
+ */
+function commitPosition(node, x, y, baseX, baseY) {
   const snap = state.snap > 0 ? state.snap : 1;
   const placement = node.placement ?? {};
-  const read = (value) => (value && typeof value === "object" ? (value.target ?? value.current) : value);
-  const currentX = parseFloat(read(placement.offset?.x) ?? 0) || 0;
-  const currentY = parseFloat(read(placement.offset?.y) ?? 0) || 0;
-  pushHistory();
+  const originOf = (leaf, fallback) => (leaf && typeof leaf === "object" && leaf.current ? leaf.current : fallback);
+  // `current` reste la position mesurée d'origine : seul `target` bouge, sinon le diff perd sa référence
+  const originX = originOf(placement.offset?.x, `${Math.round(baseX)}px`);
+  const originY = originOf(placement.offset?.y, `${Math.round(baseY)}px`);
   node.placement = {
     ...placement,
     mode: placement.mode ?? "absolute",
     anchor: placement.anchor ?? { h: "left", v: "top" },
     snap: placement.snap ?? { grid: `${snap}px` },
     offset: {
-      x: { current: `${Math.round(currentX)}px`, target: `${Math.round(currentX + stepsX * snap)}px` },
-      y: { current: `${Math.round(currentY)}px`, target: `${Math.round(currentY + stepsY * snap)}px` },
+      x: { current: originX, target: `${Math.round(x)}px` },
+      y: { current: originY, target: `${Math.round(y)}px` },
     },
   };
+  if (!node.css || typeof node.css !== "object") node.css = {};
+  const inline = node.css.inline && typeof node.css.inline === "object" ? node.css.inline : {};
+  node.css.inline = {
+    ...inline,
+    left: { current: originOf(inline.left, originX), target: `${Math.round(x)}px` },
+    top: { current: originOf(inline.top, originY), target: `${Math.round(y)}px` },
+  };
+}
+
+function nudge(stepsX, stepsY) {
+  if (!state.layout) return;
+  const node = findNode(state.layout.root, state.selected);
+  if (!node || node.id === state.layout.root.id) return;
+  const snap = state.snap > 0 ? state.snap : 1;
+  const read = (value) => (value && typeof value === "object" ? (value.target ?? value.current) : value);
+  const currentX = parseFloat(read(node.placement?.offset?.x) ?? 0) || 0;
+  const currentY = parseFloat(read(node.placement?.offset?.y) ?? 0) || 0;
+  pushHistory();
+  commitPosition(node, currentX + stepsX * snap, currentY + stepsY * snap, currentX, currentY);
   markDirty();
   renderAll();
 }
@@ -1446,6 +1503,7 @@ function applyYamlText(text) {
     }
     state.layout = parsed;
     if (!findNode(parsed.root, state.selected)) state.selected = parsed.root.id;
+    expandAncestors(state.selected);
     error.hidden = true;
     error.textContent = "";
     markDirty();

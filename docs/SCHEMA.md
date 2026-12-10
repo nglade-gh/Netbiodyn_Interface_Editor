@@ -177,7 +177,11 @@ réelle, utile pour vérifier le rendu final, pas une deuxième source de vérit
   `animated`, `fadeIn`) ;
 - `type` : type du contrôle (`text`, `range`, `checkbox`, `radio`, `submit`…) ;
 - `labelTag` / `labelClass` : balise et classe du libellé d'origine, quand le texte du bloc vient
-  d'un enfant `label.label` fondu dans le nœud (le rendu doit pouvoir le redessiner).
+  d'un enfant `label.label` fondu dans le nœud (le rendu doit pouvoir le redessiner) ;
+- `inline` : projection CSS de la position, écrite par l'éditeur à chaque déplacement
+  (`left` / `top`, en `{current, target}`). C'est la valeur que le développeur reportera dans le
+  code ; elle double `placement.offset` pour que l'onglet CSS et le `diff` parlent la même langue
+  que la feuille de style.
 
 Sans `css`, le rendu CSS retombe sur un `div` et sur les valeurs de `style`.
 

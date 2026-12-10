@@ -110,7 +110,9 @@ YAML → maquette.
 - **onglet CSS** : `css` (balise, classes, type) et `style` (fond, texte, bordure, rayon, police)
   du bloc sélectionné ; **Ctrl+clic** sur un bloc, dans l'aperçu comme dans l'explorateur, ouvre la
   popup d'édition qui écrit des `target` ;
-- **explorateur** : triangle `▶`/`▼` pour plier chaque bloc non feuille ;
+- **explorateur** : triangle `▶`/`▼` pour plier chaque bloc non feuille ; l'arbre s'ouvre replié
+  (racine + sections) et déplie seulement le chemin du bloc sélectionné — une branche ouverte à la
+  main ne se referme jamais toute seule ;
 - **panneaux redimensionnables** : les deux séparateurs verticaux s'attrapent à la souris, les
   largeurs sont conservées ;
 - les interactions sont identiques quel que soit l'axe : clic pour sélectionner, arbre, inspecteur,

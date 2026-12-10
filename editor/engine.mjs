@@ -64,6 +64,7 @@ export function changed(node) {
   walk(node.style);
   walk(node.placement);
   walk(node.text);
+  walk(node.css);
   return found;
 }
 

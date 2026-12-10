@@ -93,6 +93,12 @@
 - **Fantôme** : quand « Style (css) » est décoché, une règle impose fond, bordure et couleur de
   texte (`ghostFill`, `ghostEdge`, `ghostInk`, réglables dans l'onglet Réglages) — sans elle, tout
   devient transparent et l'on ne voit plus les zones.
+- **Position écrite deux fois** : chaque déplacement (dépôt de souris, flèche) passe par
+  `commitPosition()`, qui écrit `placement.offset` **et** `css.inline` (`left`/`top`) ; `current`
+  garde la valeur mesurée d'origine, seul `target` bouge, sinon le diff perd sa référence.
+- **Explorateur replié** : `defaultCollapsed()` ferme toutes les sections à l'ouverture du fichier ;
+  `selectNode()` déplie les ancêtres du bloc choisi. Ne jamais recalculer l'ensemble replié à chaque
+  rendu : les branches ouvertes à la main se refermeraient.
 - **Hauteur** : la colonne des paramètres suit la fenêtre (576 px à 720, davantage avec Records) ;
   toujours épingler la fenêtre avec `Emulation.setDeviceMetricsOverride` et noter la valeur.
 - **Vérification** : `node tools/verify-layout.mjs <fichiers>` jusqu'à 0 px de dérive, puis charger
