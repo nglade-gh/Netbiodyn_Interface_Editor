@@ -108,6 +108,9 @@ YAML → maquette.
 - **glisser-déposer** dans l'aperçu : le bloc suit la souris, le décalage est quantifié par la
   grille et écrit dans `placement.offset` au relâchement ; le clavier (flèches, `Maj` = 10 pas)
   fait la même chose ;
+- **redimensionnement** : huit poignées sur le bloc sélectionné, taille quantifiée par la grille ;
+  les poignées gauche et haute déplacent le bloc pour garder le bord opposé, et n'apparaissent que
+  sur les blocs positionnés en absolu. La taille s'écrit dans `layout.size` et `css.inline` ;
 - **onglet CSS** : `css` (balise, classes, type) et `style` (fond, texte, bordure, rayon, police)
   du bloc sélectionné ; **Ctrl+clic** sur un bloc, dans l'aperçu comme dans l'explorateur, ouvre la
   popup d'édition qui écrit des `target` ;

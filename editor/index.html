@@ -206,6 +206,16 @@
           met à jour, dans un sens comme dans l'autre.</li>
       </ul>
 
+      <h3>Déplacer et redimensionner</h3>
+      <p>Glisser un bloc dans l'aperçu le déplace ; les flèches le déplacent au pas de grille
+      (<code>Maj</code> = dix pas). Le bloc sélectionné porte huit poignées bleues sur les bords et
+      les coins : les tirer change sa taille au pas de grille. Les poignées gauche et haute
+      déplacent aussi le bloc pour que le bord opposé reste en place ; elles n'apparaissent que
+      sur les blocs positionnés en absolu, les autres n'ayant pas de position propre.</p>
+      <p>Chaque dépôt écrit la taille dans <code>layout.size</code> et sa projection
+      <code>css.inline</code> (<code>width</code>/<code>height</code>), comme le déplacement écrit
+      <code>left</code>/<code>top</code>. <code>current</code> garde la mesure d'origine.</p>
+
       <h3>Grille et langue</h3>
       <p>La grille s'affiche en points gris au-dessus de tout l'aperçu, à chaque intersection,
       dans les deux rendus. Son pas se choisit dans le bandeau (1 à 24 px, ou « aucune ») ; c'est

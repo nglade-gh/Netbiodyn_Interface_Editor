@@ -294,6 +294,183 @@ function ghostKind(node) {
   return null;
 }
 
+/**
+ * Écrit une taille : `layout.size` (contrainte) **et** `css.inline` (`width`/`height`),
+ * comme `commitPosition()` le fait pour la position.
+ */
+function commitSize(node, width, height, write = { width: true, height: true }) {
+  const set = (path, value) => {
+    const target = leaf(node, path);
+    if (target.current === null) target.current = "auto";
+    if (!target.rule) target.rule = "fixed";
+    target.target = value;
+  };
+  const before = (path) => {
+    const value = leaf(node, path, false);
+    return value?.current ?? value?.target ?? "auto";
+  };
+  const beforeW = before("layout.size.width");
+  const beforeH = before("layout.size.height");
+  if (write.width) set("layout.size.width", `${Math.round(width)}px`);
+  if (write.height) set("layout.size.height", `${Math.round(height)}px`);
+  if (!node.css || typeof node.css !== "object") node.css = {};
+  const inline = node.css.inline && typeof node.css.inline === "object" ? node.css.inline : {};
+  const next = { ...inline };
+  if (write.width) next.width = { current: beforeW, target: `${Math.round(width)}px` };
+  if (write.height) next.height = { current: beforeH, target: `${Math.round(height)}px` };
+  node.css.inline = next;
+}
+
+const HANDLE_CURSOR = {
+  n: "ns-resize",
+  s: "ns-resize",
+  e: "ew-resize",
+  w: "ew-resize",
+  ne: "nesw-resize",
+  sw: "nesw-resize",
+  nw: "nwse-resize",
+  se: "nwse-resize",
+};
+
+/**
+ * Poignées de redimensionnement du bloc sélectionné, dessinées dans l'aperçu.
+ * Le glissement modifie la taille au pas de grille ; les côtés gauche et haut déplacent
+ * aussi le bloc, pour que le bord opposé reste en place.
+ */
+function attachResizeHandles(frame, box) {
+  const doc = frame.contentDocument;
+  if (!doc || !state.layout) return;
+  const node = findNode(state.layout.root, state.selected);
+  if (!node) return;
+  const element = doc.querySelector(`[data-node="${state.selected}"]`);
+  if (!element) return;
+
+  const view = doc.defaultView;
+  const absolute = view.getComputedStyle(element).position === "absolute";
+  const layer = doc.createElement("div");
+  layer.style.cssText = "position:absolute;left:0;top:0;width:0;height:0;z-index:2147483000;";
+  const handles = {};
+
+  const place = () => {
+    const rect = element.getBoundingClientRect();
+    const x = rect.left + view.scrollX;
+    const y = rect.top + view.scrollY;
+    const w = rect.width;
+    const h = rect.height;
+    const spots = {
+      n: [x + w / 2, y],
+      s: [x + w / 2, y + h],
+      e: [x + w, y + h / 2],
+      w: [x, y + h / 2],
+      ne: [x + w, y],
+      nw: [x, y],
+      se: [x + w, y + h],
+      sw: [x, y + h],
+    };
+    for (const [dir, handle] of Object.entries(handles)) {
+      handle.style.left = `${spots[dir][0]}px`;
+      handle.style.top = `${spots[dir][1]}px`;
+    }
+  };
+
+  for (const dir of Object.keys(HANDLE_CURSOR)) {
+    // sans position absolue, on ne peut pas étirer vers la gauche ou le haut sans
+    // déplacer le bloc : seules les poignées droite, basse et sud-est sont proposées
+    if (!absolute && (dir.includes("w") || dir.includes("n"))) continue;
+    const handle = doc.createElement("div");
+    handle.style.cssText =
+      "position:absolute;width:9px;height:9px;margin:-5px 0 0 -5px;background:#485fc7;" +
+      "border:1px solid #fff;border-radius:2px;pointer-events:auto;" +
+      `cursor:${HANDLE_CURSOR[dir]};`;
+    handle.dataset.dir = dir;
+    handle.addEventListener("mousedown", (event) => startResize(event, dir, node, element, place));
+    layer.appendChild(handle);
+    handles[dir] = handle;
+  }
+  place();
+  doc.body.appendChild(layer);
+}
+
+/** Glissement d'une poignée : aperçu en direct, écriture au relâchement. */
+function startResize(event, dir, node, element, place) {
+  if (event.button !== 0) return;
+  event.preventDefault();
+  event.stopPropagation();
+  const doc = element.ownerDocument;
+  const view = doc.defaultView;
+  if (!view) return;
+
+  const snap = state.snap > 0 ? state.snap : 1;
+  const start = element.getBoundingClientRect();
+  const startW = start.width;
+  const startH = start.height;
+  const absolute = view.getComputedStyle(element).position === "absolute";
+  const baseX = parseFloat(readValue(node.placement?.offset?.x)) || 0;
+  const baseY = parseFloat(readValue(node.placement?.offset?.y)) || 0;
+  const startLeft = parseFloat(element.style.left) || 0;
+  const startTop = parseFloat(element.style.top) || 0;
+  const origin = { x: event.clientX, y: event.clientY };
+
+  let width = startW;
+  let height = startH;
+  let offsetX = baseX;
+  let offsetY = baseY;
+  let changed = false;
+  const horizontal = dir.includes("e") || dir.includes("w");
+  const vertical = dir.includes("n") || dir.includes("s");
+
+  const onMove = (move) => {
+    const dx = move.clientX - origin.x;
+    const dy = move.clientY - origin.y;
+    if (horizontal) {
+      let w = startW + (dir.includes("e") ? dx : -dx);
+      w = Math.max(snap, Math.round(w / snap) * snap);
+      if (w !== width) {
+        width = w;
+        element.style.width = `${w}px`;
+        if (absolute && dir.includes("w")) {
+          offsetX = Math.round(baseX + (startW - w));
+          element.style.left = `${startLeft + (startW - w)}px`;
+        }
+        changed = true;
+      }
+    }
+    if (vertical) {
+      let h = startH + (dir.includes("s") ? dy : -dy);
+      h = Math.max(snap, Math.round(h / snap) * snap);
+      if (h !== height) {
+        height = h;
+        element.style.height = `${h}px`;
+        if (absolute && dir.includes("n")) {
+          offsetY = Math.round(baseY + (startH - h));
+          element.style.top = `${startTop + (startH - h)}px`;
+        }
+        changed = true;
+      }
+    }
+    if (changed) place();
+  };
+
+  const onUp = () => {
+    view.removeEventListener("mousemove", onMove);
+    view.removeEventListener("mouseup", onUp);
+    state.dragMoved = true;
+    if (!changed) return;
+    pushHistory();
+    const write = { width: horizontal && width !== startW, height: vertical && height !== startH };
+    commitSize(node, width, height, write);
+    if (offsetX !== baseX || offsetY !== baseY) commitPosition(node, offsetX, offsetY, baseX, baseY);
+    markDirty();
+    renderAll();
+    setTimeout(() => {
+      state.dragMoved = false;
+    }, 0);
+  };
+
+  view.addEventListener("mousemove", onMove);
+  view.addEventListener("mouseup", onUp);
+}
+
 function frameStyles(box) {
   const scroll = Boolean(box && box.w < measuredViewport() - 1);
   const rules = [
@@ -347,6 +524,7 @@ function renderPreview() {
   frame.style.height = `${Math.round(box.h)}px`;
   host.appendChild(frame);
   fillFrame(frame, box);
+  attachResizeHandles(frame, box);
   if (state.showGrid && state.snap > 0) host.appendChild(gridOverlay(box));
   if (cropped) {
     const note = document.createElement("p");
@@ -410,7 +588,7 @@ function buildNode(doc, node, box, parent) {
     // la racine garde la largeur du relevé : à une autre largeur de fenêtre, l'interface
     // est simplement rognée et défile, elle ne se recompose pas (aucun relevé à cette largeur)
     const reference = measuredViewport();
-    element.style.width = rule === "fill" ? `${reference}px` : width ?? `${reference}px`;
+    element.style.width = width ?? `${reference}px`;
     element.style.height = `${Math.round(box.h)}px`;
   } else if (applyPosition) {
     if (hasPlacement) {

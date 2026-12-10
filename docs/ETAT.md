@@ -96,6 +96,10 @@
 - **Position écrite deux fois** : chaque déplacement (dépôt de souris, flèche) passe par
   `commitPosition()`, qui écrit `placement.offset` **et** `css.inline` (`left`/`top`) ; `current`
   garde la valeur mesurée d'origine, seul `target` bouge, sinon le diff perd sa référence.
+- **Taille** : `commitSize()` écrit `layout.size.width/height` (+ `rule: fixed` si absent) et
+  `css.inline.width/height`, et **seulement** les dimensions réellement tirées — sinon on inscrit
+  une hauteur identique et le `diff` se remplit de bruit. Les poignées gauche et haute ne sont
+  proposées qu'aux blocs en position absolue : ailleurs, elles ne pourraient pas déplacer le bloc.
 - **Explorateur replié** : `defaultCollapsed()` ferme toutes les sections à l'ouverture du fichier ;
   `selectNode()` déplie les ancêtres du bloc choisi. Ne jamais recalculer l'ensemble replié à chaque
   rendu : les branches ouvertes à la main se refermeraient.
