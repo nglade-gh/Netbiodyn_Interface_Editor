@@ -235,15 +235,14 @@
 <text x="10199.0" y="784.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.reactives </text>
 </g>
 <g data-node="behaviour.directions" data-role="text" data-depth="3">
-<rect x="10471.0" y="771.0" width="132.0" height="19.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10475.0" y="784.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.directions</text>
+<rect x="10465.0" y="771.0" width="72.0" height="15.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 </g>
 <g data-node="behaviour.products" data-role="text" data-depth="3">
-<rect x="10748.0" y="771.0" width="132.0" height="19.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10752.0" y="784.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.products —</text>
+<rect x="10616.0" y="771.0" width="132.0" height="19.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10620.0" y="784.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.products —</text>
 </g>
 <g data-node="behaviour.properties" data-role="text" data-depth="3">
-<rect x="11025.0" y="775.0" width="277.0" height="14.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<rect x="10893.0" y="775.0" width="349.0" height="14.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 </g>
 </g>
 <g data-node="behaviour.columns-2" data-role="container" data-depth="2">
@@ -254,36 +253,36 @@
 <text x="10199.0" y="816.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">142×40</text>
 </g>
 <g data-node="behaviour.buttonIsRounded-2" data-role="control" data-depth="3">
-<rect x="10626.0" y="790.0" width="142.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10630.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.buttonIsRoun</text>
-<text x="10630.0" y="816.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">142×40</text>
+<rect x="10554.0" y="790.0" width="142.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10558.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.buttonIsRoun</text>
+<text x="10558.0" y="816.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">142×40</text>
 </g>
 <g data-node="behaviour.columnIsFull" data-role="container" data-depth="3">
-<rect x="10913.0" y="790.0" width="277.0" height="98.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10917.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.columnIsFull — column is-full</text>
-<text x="10917.0" y="816.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">277×98</text>
+<rect x="10841.0" y="790.0" width="349.0" height="98.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10845.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.columnIsFull — column is-full</text>
+<text x="10845.0" y="816.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">349×98</text>
 <g data-node="behaviour.fieldHasAddons" data-role="control" data-depth="4">
-<rect x="10921.0" y="798.0" width="225.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10925.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.fieldHasAddons — field ha</text>
-<text x="10925.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">225×40</text>
+<rect x="10849.0" y="798.0" width="297.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10853.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.fieldHasAddons — field has-addons</text>
+<text x="10853.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">297×40</text>
 <g data-node="behaviour.0Age" data-role="control" data-depth="5">
-<rect x="10921.0" y="798.0" width="106.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10925.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.0Age —</text>
-<text x="10925.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">106×40</text>
+<rect x="10849.0" y="798.0" width="84.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10853.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.0A</text>
+<text x="10853.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">84×40</text>
 </g>
 <g data-node="behaviour.copy" data-role="control" data-depth="5">
-<rect x="11132.0" y="798.0" width="99.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="11136.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.copy </text>
-<text x="11136.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">99×40</text>
+<rect x="11015.0" y="798.0" width="77.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="11019.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.c</text>
+<text x="11019.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">77×40</text>
 </g>
 <g data-node="behaviour.product" data-role="control" data-depth="5">
-<rect x="11329.0" y="798.0" width="140.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="11333.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.product — P</text>
-<text x="11333.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">140×40</text>
+<rect x="11168.0" y="798.0" width="118.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="11172.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.product </text>
+<text x="11172.0" y="824.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">118×40</text>
 </g>
 <g data-node="behaviour.buttonIsRoundedIsDangerIsSmall" data-role="control" data-depth="5">
-<rect x="11609.0" y="798.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="11613.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="11403.0" y="798.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="11407.0" y="811.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 </g>
 <g data-node="behaviour.buttonIsRoundedIsPrimaryIsSmall" data-role="control" data-depth="4">
@@ -292,13 +291,13 @@
 </g>
 </g>
 <g data-node="behaviour.buttonIsRounded-3" data-role="control" data-depth="3">
-<rect x="11480.0" y="790.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="11484.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.buttonIs</text>
-<text x="11484.0" y="816.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+<rect x="11552.0" y="790.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="11556.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.buttonIs</text>
+<text x="11556.0" y="816.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
 </g>
 <g data-node="behaviour.buttonIsRoundedIsPrimaryIsSmall-2" data-role="control" data-depth="3">
-<rect x="11696.0" y="790.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="11700.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="11768.0" y="790.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="11772.0" y="803.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 </g>
 <g data-node="behaviour.columns-3" data-role="container" data-depth="2">
@@ -309,13 +308,13 @@
 <text x="10199.0" y="923.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">110×40</text>
 </g>
 <g data-node="behaviour.buttonIsRounded-5" data-role="control" data-depth="3">
-<rect x="10594.0" y="897.0" width="148.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10598.0" y="910.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.buttonIsRound</text>
-<text x="10598.0" y="923.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">148×40</text>
+<rect x="10522.0" y="897.0" width="148.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10526.0" y="910.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour.buttonIsRound</text>
+<text x="10526.0" y="923.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">148×40</text>
 </g>
 <g data-node="behaviour.buttonIsRoundedIsPrimaryIsSmall-3" data-role="control" data-depth="3">
-<rect x="10895.0" y="905.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="10899.0" y="918.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+<rect x="10823.0" y="905.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10827.0" y="918.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
 </g>
 <g data-node="behaviour.buttonIsRounded-6" data-role="control" data-depth="3">
 <rect x="11213.0" y="897.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>

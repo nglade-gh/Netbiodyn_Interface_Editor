@@ -1187,13 +1187,15 @@ root:
               layout:
                 display: { current: block, target: block }
                 size:
-                  width: { current: 212px, target: 212px, rule: fixed }
-                  height: { current: 19px, target: 19px, rule: fixed }
+                  width: { current: 112px, target: 112px, rule: fixed }
+                  height: { current: 15px, target: 15px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 231px, y: 0px }
+                offset: { x: 225px, y: 0px }
                 snap: { grid: 1px }
+              style:
+                font: { size: { current: 12.8px, target: 12.8px } }
               text:
                 key: Directions
                 en: { current: Directions, target: Directions }
@@ -1210,7 +1212,7 @@ root:
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 456px, y: 0px }
+                offset: { x: 344px, y: 0px }
                 snap: { grid: 1px }
               text:
                 key: Products
@@ -1224,12 +1226,12 @@ root:
                 display: { current: block, target: block }
                 margin: { current: '4px 0px 0px', target: '4px 0px 0px' }
                 size:
-                  width: { current: 437px, target: 437px, rule: fixed }
+                  width: { current: 549px, target: 549px, rule: fixed }
                   height: { current: 14px, target: 14px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 681px, y: 4px }
+                offset: { x: 569px, y: 4px }
                 snap: { grid: 1px }
               style:
                 font: { size: { current: 12px, target: 12px } }
@@ -1286,7 +1288,7 @@ root:
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 456px, y: 0px }
+                offset: { x: 344px, y: 0px }
                 snap: { grid: 1px }
               style:
                 background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
@@ -1300,12 +1302,12 @@ root:
                 display: { current: block, target: block }
                 padding: { current: 8px, target: 8px }
                 size:
-                  width: { current: 437px, target: 437px, rule: fixed }
+                  width: { current: 549px, target: 549px, rule: fixed }
                   height: { current: 98px, target: 98px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 681px, y: 0px }
+                offset: { x: 569px, y: 0px }
                 snap: { grid: 1px }
               children:
                 - id: behaviour.fieldHasAddons
@@ -1318,7 +1320,7 @@ root:
                     justify: { current: start, target: start }
                     margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
                     size:
-                      width: { current: 421px, target: 421px, rule: fill }
+                      width: { current: 533px, target: 533px, rule: fill }
                       height: { current: 40px, target: 40px, rule: fixed }
                   placement:
                     mode: absolute
@@ -1332,9 +1334,9 @@ root:
                       css: { tag: button, class: 'button is-rounded', type: submit }
                       layout:
                         display: { current: block, target: block }
-                        padding: { current: '7px 20px', target: '7px 20px' }
+                        padding: { current: '4px 8.8px', target: '4px 8.8px' }
                         size:
-                          width: { current: 106px, target: 106px, rule: fixed }
+                          width: { current: 84px, target: 84px, rule: fixed }
                           height: { current: 40px, target: 40px, rule: fixed }
                       placement:
                         mode: absolute
@@ -1355,14 +1357,14 @@ root:
                       css: { tag: button, class: 'button is-rounded', type: submit }
                       layout:
                         display: { current: block, target: block }
-                        padding: { current: '7px 20px', target: '7px 20px' }
+                        padding: { current: '4px 8.8px', target: '4px 8.8px' }
                         size:
-                          width: { current: 99px, target: 99px, rule: fixed }
+                          width: { current: 77px, target: 77px, rule: fixed }
                           height: { current: 40px, target: 40px, rule: fixed }
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 105px, y: 0px }
+                        offset: { x: 82px, y: 0px }
                         snap: { grid: 1px }
                       style:
                         background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
@@ -1378,14 +1380,14 @@ root:
                       css: { tag: button, class: 'button is-rounded', type: submit }
                       layout:
                         display: { current: block, target: block }
-                        padding: { current: '7px 20px', target: '7px 20px' }
+                        padding: { current: '4px 8.8px', target: '4px 8.8px' }
                         size:
-                          width: { current: 140px, target: 140px, rule: fixed }
+                          width: { current: 118px, target: 118px, rule: fixed }
                           height: { current: 40px, target: 40px, rule: fixed }
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 203px, y: 0px }
+                        offset: { x: 158px, y: 0px }
                         snap: { grid: 1px }
                       style:
                         background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
@@ -1408,7 +1410,7 @@ root:
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 343px, y: 0px }
+                        offset: { x: 275px, y: 0px }
                         snap: { grid: 1px }
                       style:
                         background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
@@ -1523,7 +1525,7 @@ root:
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 456px, y: 0px }
+                offset: { x: 344px, y: 0px }
                 snap: { grid: 1px }
               style:
                 background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
@@ -1542,7 +1544,7 @@ root:
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 689px, y: 8px }
+                offset: { x: 577px, y: 8px }
                 snap: { grid: 1px }
               style:
                 background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
