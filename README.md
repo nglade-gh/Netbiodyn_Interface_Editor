@@ -109,6 +109,8 @@ YAML → maquette.
 - **règle** : au-dessus de l'aperçu, graduations tous les 10 px, hautes tous les 100 px avec la
   valeur, et marqueurs rouges aux quatre résolutions plus la largeur libre ; elle suit le
   défilement horizontal ;
+- **grille** : points gris aux intersections, au-dessus de l'aperçu ; le pas du bandeau règle la
+  finesse, la couleur et un espacement propre se règlent dans l'onglet **Réglages** ;
 - **glisser-déposer** dans l'aperçu : le bloc suit la souris, le décalage est quantifié par la
   grille et écrit dans `placement.offset` au relâchement ; le clavier (flèches, `Maj` = 10 pas)
   fait la même chose ;

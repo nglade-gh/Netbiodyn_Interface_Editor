@@ -30,6 +30,8 @@ const state = {
   ghostEdge: "#c3c7d1",
   ghostInk: "#6d7180",
   viewportCustom: null,
+  gridColor: "#8b90a4",
+  gridStep: 0,
 };
 
 /** Largeurs proposées dans la règle et dans le sélecteur. */
@@ -61,6 +63,8 @@ function readPrefs() {
     for (const key of ["ghostFill", "ghostEdge", "ghostInk"]) {
       if (typeof raw[key] === "string") state[key] = raw[key];
     }
+    if (typeof raw.gridColor === "string") state.gridColor = raw.gridColor;
+    if (Number.isFinite(raw.gridStep)) state.gridStep = raw.gridStep;
   } catch {
     /* stockage indisponible : les valeurs par défaut suffisent */
   }
@@ -81,6 +85,8 @@ function savePrefs() {
         ghostFill: state.ghostFill,
         ghostEdge: state.ghostEdge,
         ghostInk: state.ghostInk,
+        gridColor: state.gridColor,
+        gridStep: state.gridStep,
       }),
     );
   } catch {
@@ -579,7 +585,7 @@ function renderPreview() {
   host.appendChild(frame);
   fillFrame(frame, box);
   attachResizeHandles(frame, box);
-  if (state.showGrid && state.snap > 0) {
+  if (state.showGrid && (state.snap > 0 || state.gridStep > 0)) {
     const grown = Math.round(frame.getBoundingClientRect().height);
     host.appendChild(gridOverlay({ x: 0, y: 0, w: viewport, h: grown }));
   }
@@ -596,12 +602,13 @@ function renderPreview() {
 
 /** Grille de placement : des points gris aux intersections, au-dessus de tout l'aperçu. */
 function gridOverlay(box) {
+  const step = state.gridStep > 0 ? state.gridStep : state.snap;
   const overlay = document.createElement("div");
   overlay.className = "grid-overlay";
   overlay.style.width = `${Math.round(box.w)}px`;
   overlay.style.height = `${Math.round(box.h)}px`;
-  overlay.style.backgroundImage = "radial-gradient(circle at 0.5px 0.5px, #8b90a4 1px, transparent 1.4px)";
-  overlay.style.backgroundSize = `${state.snap}px ${state.snap}px`;
+  overlay.style.backgroundImage = `radial-gradient(circle at 0.5px 0.5px, ${state.gridColor} 1px, transparent 1.4px)`;
+  overlay.style.backgroundSize = `${step}px ${step}px`;
   return overlay;
 }
 
@@ -1817,7 +1824,7 @@ el("cssDialogClose").addEventListener("click", () => el("cssDialog").close());
 el("cssEditButton").addEventListener("click", () => openCssDialog(state.selected));
 
 /* Couleurs du fantôme (onglet Réglages) */
-for (const key of ["ghostFill", "ghostEdge", "ghostInk"]) {
+for (const key of ["ghostFill", "ghostEdge", "ghostInk", "gridColor"]) {
   el(key).value = state[key];
   el(key).addEventListener("input", (event) => {
     state[key] = event.target.value;
@@ -1825,10 +1832,32 @@ for (const key of ["ghostFill", "ghostEdge", "ghostInk"]) {
     renderPreview();
   });
 }
+el("gridStep").value = String(state.gridStep);
 
 el("ghostReset").addEventListener("click", () => {
-  Object.assign(state, { ghostFill: "#f3f4f7", ghostEdge: "#c3c7d1", ghostInk: "#6d7180" });
-  for (const key of ["ghostFill", "ghostEdge", "ghostInk"]) el(key).value = state[key];
+  Object.assign(state, {
+    ghostFill: "#f3f4f7",
+    ghostEdge: "#c3c7d1",
+    ghostInk: "#6d7180",
+    gridColor: "#8b90a4",
+    gridStep: 0,
+  });
+  for (const key of ["ghostFill", "ghostEdge", "ghostInk", "gridColor", "gridStep"]) el(key).value = state[key];
+  savePrefs();
+  renderPreview();
+});
+
+/* Grille : couleur et espacement des points */
+el("gridColor").addEventListener("input", (event) => {
+  state.gridColor = event.target.value;
+  savePrefs();
+  renderPreview();
+});
+
+el("gridStep").addEventListener("change", (event) => {
+  const value = Math.max(0, Math.min(120, Math.round(Number(event.target.value) || 0)));
+  event.target.value = String(value);
+  state.gridStep = value;
   savePrefs();
   renderPreview();
 });

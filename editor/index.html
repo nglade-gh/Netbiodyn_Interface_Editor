@@ -120,6 +120,12 @@
         <label class="css-row"><span>Remplissage</span><input id="ghostFill" type="color"></label>
         <label class="css-row"><span>Cadre</span><input id="ghostEdge" type="color"></label>
         <label class="css-row"><span>Texte</span><input id="ghostInk" type="color"></label>
+        <p class="yaml-hint">Grille : couleur des points et espacement (0 = celui du bandeau).</p>
+        <label class="css-row"><span>Points</span><input id="gridColor" type="color"></label>
+        <label class="css-row">
+          <span>Espacement</span>
+          <input id="gridStep" type="number" min="0" max="120" step="1">
+        </label>
         <div class="yaml-actions"><button id="ghostReset">Réinitialiser</button></div>
       </div>
       <div id="tab-notes" class="tab-body" hidden><div id="notesView" class="notes-view"></div></div>
@@ -240,6 +246,8 @@
       reste. Ils restent visibles quels que soient les axes cochés. Quand « Style (css) » est
       décoché, ces zones sont en plus remplies de gris très clair. Les trois couleurs (remplissage,
       cadre, texte) se règlent dans l'onglet <strong>Réglages</strong> et sont conservées.</p>
+      <p>Le même onglet règle la <strong>couleur des points de la grille</strong> et leur
+      <strong>espacement</strong> en pixels — 0 laisse l'espacement du bandeau.</p>
 
       <h3>Langue</h3>
       <p>Le sélecteur <code>EN / FR</code> choisit la langue des libellés, lue dans les blocs
