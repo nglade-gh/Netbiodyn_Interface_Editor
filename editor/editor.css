@@ -138,6 +138,7 @@ body.resizing { cursor: col-resize; user-select: none; }
 .file-load input { width: 100%; margin-top: 4px; font-size: 11px; }
 
 .canvas-panel { overflow: auto; background: #eef0f6; padding: 16px; min-height: 0; }
+.stage { width: max-content; }
 
 /* Règle en pixels simulés, au-dessus de l'aperçu : suit le défilement horizontal. */
 .ruler {

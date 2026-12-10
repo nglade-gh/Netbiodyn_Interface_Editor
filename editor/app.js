@@ -32,6 +32,7 @@ const state = {
   viewportCustom: null,
   gridColor: "#8b90a4",
   gridStep: 0,
+  zoom: 1,
 };
 
 /** Largeurs proposées dans la règle et dans le sélecteur. */
@@ -65,6 +66,7 @@ function readPrefs() {
     }
     if (typeof raw.gridColor === "string") state.gridColor = raw.gridColor;
     if (Number.isFinite(raw.gridStep)) state.gridStep = raw.gridStep;
+    if (Number.isFinite(raw.zoom) && raw.zoom >= 1) state.zoom = raw.zoom;
   } catch {
     /* stockage indisponible : les valeurs par défaut suffisent */
   }
@@ -87,6 +89,7 @@ function savePrefs() {
         ghostInk: state.ghostInk,
         gridColor: state.gridColor,
         gridStep: state.gridStep,
+        zoom: state.zoom,
       }),
     );
   } catch {
@@ -555,6 +558,68 @@ async function loadVariant(width) {
 }
 
 /**
+ * Pour une largeur libre : encadre la largeur demandée par les variantes mesurées voisines,
+ * puis interpole linéairement les tailles et les décalages. L'application est fluide — une colonne
+ * `is-6` fait la moitié de la fenêtre — donc l'interpolation entre deux relevés est fidèle à
+ * quelques pixels près ; elle reste annoncée comme telle dans la note.
+ */
+async function bracketingVariants(width) {
+  let lower = null;
+  let upper = null;
+  const baseWidth = measuredViewport(state.layout);
+  for (const candidate of RESOLUTIONS) {
+    // le fichier de base est lui-même le relevé de sa propre largeur
+    const layout = candidate === baseWidth ? state.layout : await loadVariant(candidate);
+    if (!layout) continue;
+    if (candidate <= width && (!lower || candidate > lower.width)) lower = { width: candidate, layout };
+    if (candidate >= width && (!upper || candidate < upper.width)) upper = { width: candidate, layout };
+  }
+  return { lower, upper };
+}
+
+const interpolatePx = (low, high, t) => {
+  if (typeof low !== "string" || !low.endsWith("px")) return low;
+  const a = Number.parseFloat(low);
+  const b = Number.parseFloat(high);
+  if (!Number.isFinite(a) || !Number.isFinite(b)) return low;
+  return `${Math.round(a + (b - a) * t)}px`;
+};
+
+function interpolateLayout(low, high, width) {
+  const t = (width - low.width) / (high.width - low.width);
+  const merge = (a, b) => {
+    if (!a || typeof a !== "object") return a;
+    if ("current" in a || "target" in a) {
+      const ref = b ?? {};
+      const key = "target" in a ? "target" : "current";
+      return { ...a, [key]: interpolatePx(a[key], ref[key], t) };
+    }
+    const out = Array.isArray(a) ? [] : {};
+    for (const [key, value] of Object.entries(a)) out[key] = merge(value, b?.[key]);
+    return out;
+  };
+  const walk = (node, other) => {
+    if (!node) return node;
+    const twin = other?.id === node.id ? other : null;
+    const copy = { ...node };
+    copy.layout = merge(node.layout, twin?.layout);
+    copy.placement = merge(node.placement, twin?.placement);
+    const children = node.children ?? [];
+    if (children.length) {
+      copy.children = children.map((child, index) => walk(child, twin?.children?.[index]));
+    }
+    return copy;
+  };
+  const merged = walk(low.layout.root, high.layout.root);
+  return {
+    ...low.layout,
+    source: { ...low.layout.source, viewport: [width, low.layout.source?.viewport?.[1] ?? 900] },
+    notes: `Interpolé entre ${low.width} et ${high.width} px à partir des relevés mesurés.`,
+    root: merged,
+  };
+}
+
+/**
  * Règle en pixels simulés au-dessus de l'aperçu : graduation fine tous les 10 px,
  * grosse tous les 100 px, et marqueurs rouges aux résolutions courantes.
  */
@@ -586,14 +651,26 @@ function renderRuler() {
   }
 }
 
+let renderToken = 0;
 async function renderPreview() {
+  const token = ++renderToken;
   const host = el("preview");
   host.innerHTML = "";
   renderRuler();
   if (!state.layout) return;
   const viewport = Math.max(320, Math.round(Number(state.viewport) || measuredViewport()));
-  // une variante mesurée à cette largeur existe-t-elle ? sinon, mise en page par la CSS
-  const variant = Math.abs(viewport - measuredViewport()) > 1 ? await loadVariant(viewport) : null;
+  // variante exacte, sinon interpolation entre les deux relevés voisins, sinon CSS
+  const exact = Math.abs(viewport - measuredViewport()) > 1 ? await loadVariant(viewport) : null;
+  let variant = exact;
+  let interpolation = null;
+  if (!exact && Math.abs(viewport - measuredViewport()) > 1) {
+    const { lower, upper } = await bracketingVariants(viewport);
+    if (lower && upper && upper.width > lower.width) {
+      variant = interpolateLayout(lower, upper, viewport);
+      interpolation = [lower.width, upper.width];
+    }
+  }
+  if (token !== renderToken) return; // un rendu plus récent a pris la main
   const active = variant ?? state.layout;
   renderReference = measuredViewport(active);
   reflow = !variant && Math.abs(viewport - renderReference) > 1;
@@ -614,9 +691,11 @@ async function renderPreview() {
   if (variant) {
     const note = document.createElement("p");
     note.className = "preview-note";
-    note.textContent =
-      `Variante mesurée à ${renderReference} px — relevé indépendant du fichier de référence ` +
-      "(lecture seule).";
+    note.textContent = interpolation
+      ? `Largeur ${viewport} px — interpolée entre ${interpolation[0]} et ${interpolation[1]} px ` +
+        "à partir des relevés mesurés (lecture seule)."
+      : `Variante mesurée à ${renderReference} px — relevé indépendant du fichier de référence ` +
+        "(lecture seule).";
     host.appendChild(note);
   } else if (reflow) {
     const note = document.createElement("p");
@@ -1889,6 +1968,21 @@ el("gridStep").addEventListener("change", (event) => {
   savePrefs();
   renderPreview();
 });
+
+/* Zoom : grossissement seul, appliqué à la scène (règle + aperçu). */
+function applyZoom() {
+  const stage = el("stage");
+  if (stage) stage.style.zoom = String(state.zoom);
+}
+
+el("zoomSelect").addEventListener("change", (event) => {
+  state.zoom = Math.max(1, Number(event.target.value) || 1);
+  savePrefs();
+  applyZoom();
+});
+
+el("zoomSelect").value = String(state.zoom);
+applyZoom();
 
 initResizers();
 init();
