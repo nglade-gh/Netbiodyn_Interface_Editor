@@ -86,13 +86,16 @@
   la grille au moment du commit.
 - **`style:` généré** : le générateur écrit fond, couleur, bordure, rayon et police mesurés ; les
   valeurs par défaut de Bulma sont omises, donc un nœud sans `style:` a bien un fond transparent.
-- **Fenêtre simulée** : le cadre prend la largeur demandée, mais la racine garde la largeur du
-  relevé et le contenu défile horizontalement. Ne jamais laisser la maquette se recomposer à une
-  autre largeur : les `placement` n'ont été mesurés qu'à `source.viewport`, et un rendu en flux
-  (largeurs fixes, positions abandonnées) donne un résultat incohérent.
+- **Fenêtre simulée** : à la largeur de `source.viewport` (1280), la géométrie mesurée est rendue
+  exactement. À une autre largeur, `reflow` désactive toute injection de géométrie et laisse la
+  feuille de style remettre en page, avec `max-width:100%` sur chaque bloc — sans cette borne, un
+  `.columns` imbriqué s'étire à la largeur de son contenu (4162 px observés). L'aperçu est alors
+  en lecture seule : déplacer ou redimensionner écrirait une position qui n'est pas celle rendue.
 - **Fantôme** : les cadres sont tracés par `outline` (aucun effet sur la géométrie) et non par
-  `border`, qui décalerait les boîtes de 2 px ; `ghostKind()` les limite aux contrôles et aux
-  fenêtres, sinon tout l'écran est quadrillé. La règle de sélection passe en dernier pour l'emporter.
+  `border`, qui décalerait les boîtes de 2 px ; `ghostKind()` les limite aux contrôles, aux
+  fenêtres et aux zones d'affichage — cette dernière nature se lit souvent dans `labelClass`
+  (`label journal-title`) et non dans la classe du conteneur (`column is-full`). La règle de
+  sélection passe en dernier pour l'emporter.
 - **Position écrite deux fois** : chaque déplacement (dépôt de souris, flèche) passe par
   `commitPosition()`, qui écrit `placement.offset` **et** `css.inline` (`left`/`top`) ; `current`
   garde la valeur mesurée d'origine, seul `target` bouge, sinon le diff perd sa référence.

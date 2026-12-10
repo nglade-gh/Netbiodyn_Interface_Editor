@@ -99,13 +99,13 @@ YAML → maquette.
   **EN / FR** choisit la langue des textes (`text:` du schéma) ; les préférences sont conservées
   dans le navigateur, jamais dans les YAML ;
 - **fantôme** : les boutons, champs et fenêtres portent un cadre toujours tracé — trait plein pour
-  les contrôles, pointillés pour les fenêtres et cartes — quels que soient les axes cochés ; quand
-  « Style (css) » est décoché, ces zones sont en plus remplies de gris très clair. Les trois couleurs
-  se règlent dans l'onglet **Réglages** ;
-- **fenêtre simulée** : le cadre prend la largeur choisie (1080 / 1280 / 1440 / 1920 / libre) ;
-  l'interface garde la largeur du relevé et défile horizontalement quand la fenêtre est plus étroite.
-  Aucune recomposition n'est inventée : les positions ne sont mesurées qu'à la largeur de
-  `source.viewport` ;
+  les contrôles, pointillés pour les fenêtres, cartes et zones d'affichage (journal, console,
+  courbes, tables) — quels que soient les axes cochés ; quand « Style (css) » est décoché, ces zones
+  sont en plus remplies de gris très clair. Les trois couleurs se règlent dans l'onglet **Réglages** ;
+- **fenêtre simulée** : à la largeur du relevé (1280), la géométrie mesurée est exacte ; aux autres
+  largeurs (1080 / 1440 / 1920 / libre), la géométrie mesurée est abandonnée et la feuille de style
+  de l'application remet en page, largeur bornée à la fenêtre. L'aperçu est alors en lecture seule
+  (ni déplacement ni redimensionnement) ; une note sous l'aperçu le rappelle ;
 - **règle** : au-dessus de l'aperçu, graduations tous les 10 px, hautes tous les 100 px avec la
   valeur, et marqueurs rouges aux quatre résolutions plus la largeur libre ; elle suit le
   défilement horizontal ;

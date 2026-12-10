@@ -35,6 +35,12 @@ const state = {
 /** Largeurs proposées dans la règle et dans le sélecteur. */
 const RESOLUTIONS = [1080, 1280, 1440, 1920];
 
+/**
+ * Vrai quand la largeur simulée diffère de celle du relevé : la géométrie mesurée est alors
+ * abandonnée et la feuille de style de l'application remet en page, comme dans le vrai logiciel.
+ */
+let reflow = false;
+
 const el = (id) => document.getElementById(id);
 
 /**
@@ -284,17 +290,23 @@ function paddingOfNode(node) {
 const CONTROL_TAGS = new Set(["button", "input", "select", "textarea"]);
 const CONTROL_CLASS = /(^|[\s-])(control|field|input|select|textarea|button|btn|checkbox|radio|switch)(?=$|[\s-])/;
 const BOX_CLASS = /(^|[\s-])(box|card|modal|window|panel|notification|hero|section|table|menu|tabs|navbar|dropdown-content)(?=$|[\s-])/;
+const DISPLAY_CLASS = /(^|[\s-])(journal|console|output|terminal|screen|canvas|plot|chart|graph|curve|curves|table|preview|log|logs|status|pre|textarea)(?=$|[\s-])/;
 
 /**
  * Nature du cadre fantôme d'un bloc : `control` pour un bouton ou une zone de saisie,
- * `box` pour une fenêtre ou une carte. Ces cadres restent visibles quels que soient les axes.
+ * `box` pour une fenêtre, une carte ou une zone d'affichage. Ces cadres restent visibles
+ * quels que soient les axes cochés.
  */
 function ghostKind(node) {
   const tag = String(readValue(node.css?.tag) ?? "").toLowerCase();
   const cls = String(readValue(node.css?.class) ?? "");
+  const label = String(readValue(node.css?.labelClass) ?? "");
   if (CONTROL_TAGS.has(tag)) return "control";
   if (node.role === "control" && CONTROL_CLASS.test(cls)) return "control";
   if (node.role === "container" && BOX_CLASS.test(cls)) return "box";
+  // zone d'affichage : son rôle se lit souvent dans le titre (journal-title) plutôt que
+  // dans la classe du conteneur (column is-full)
+  if (DISPLAY_CLASS.test(cls) || DISPLAY_CLASS.test(label)) return "box";
   return null;
 }
 
@@ -343,7 +355,7 @@ const HANDLE_CURSOR = {
  */
 function attachResizeHandles(frame, box) {
   const doc = frame.contentDocument;
-  if (!doc || !state.layout) return;
+  if (!doc || !state.layout || reflow) return;
   const node = findNode(state.layout.root, state.selected);
   if (!node) return;
   const element = doc.querySelector(`[data-node="${state.selected}"]`);
@@ -501,6 +513,11 @@ function frameStyles(box) {
   if (!state.cssText) {
     rules.push("[data-node] { font-family: ui-monospace, monospace !important; font-size: 11px !important; font-weight: 400 !important; }");
   }
+  if (reflow) {
+    // sans géométrie mesurée, un conteneur flex peut s'étirer à la largeur de son contenu :
+    // on borne chaque bloc à la largeur de la fenêtre pour éviter des débordements absurdes
+    rules.push("[data-node] { max-width: 100% !important; min-width: 0 !important; }");
+  }
   // en dernier : la sélection doit l'emporter sur les cadres fantômes
   rules.push("[data-node].nbd-selected { outline: 2px solid #485fc7 !important; outline-offset: -2px !important; }");
   return rules.join("\n");
@@ -551,24 +568,28 @@ function renderPreview() {
   if (!state.layout) return;
   const reference = measuredViewport();
   const viewport = Math.max(320, Math.round(Number(state.viewport) || reference));
-  const cropped = viewport < reference - 1;
-  const height = rootBox(state.layout, [viewport, 720]).h;
+  reflow = Math.abs(viewport - reference) > 1;
+  const height = reflow ? 900 : rootBox(state.layout, [viewport, 720]).h;
   const box = { x: 0, y: 0, w: viewport, h: height };
   const frame = document.createElement("iframe");
   frame.className = "html-frame";
-  frame.setAttribute("scrolling", "auto");
+  frame.setAttribute("scrolling", "no");
   frame.style.width = `${Math.round(box.w)}px`;
   frame.style.height = `${Math.round(box.h)}px`;
   host.appendChild(frame);
   fillFrame(frame, box);
   attachResizeHandles(frame, box);
-  if (state.showGrid && state.snap > 0) host.appendChild(gridOverlay(box));
-  if (cropped) {
+  if (state.showGrid && state.snap > 0) {
+    const grown = Math.round(frame.getBoundingClientRect().height);
+    host.appendChild(gridOverlay({ x: 0, y: 0, w: viewport, h: grown }));
+  }
+  if (reflow) {
     const note = document.createElement("p");
     note.className = "preview-note";
     note.textContent =
-      `Fenêtre simulée ${viewport} px — maquette relevée à ${reference} px : ` +
-      "l'interface garde sa largeur mesurée et défile horizontalement.";
+      `Fenêtre simulée ${viewport} px — mise en page recalculée par la feuille de style de ` +
+      `l'application (relevé à ${reference} px). Aperçu en lecture seule : revenir à ${reference} px ` +
+      "pour déplacer et redimensionner.";
     host.appendChild(note);
   }
 }
@@ -594,6 +615,10 @@ function fillFrame(frame, box) {
   );
   doc.close();
   doc.body.appendChild(buildNode(doc, state.layout.root, box, null));
+  // la hauteur du cadre suit le contenu : en mise en page mesurée, des blocs peuvent dépasser
+  // la hauteur du relevé, et rien ne doit être coupé silencieusement
+  const grown = Math.max(360, Math.min(6000, doc.documentElement.scrollHeight));
+  if (reflow || grown > box.h + 1) frame.style.height = `${grown}px`;
 }
 
 /**
@@ -621,7 +646,10 @@ function buildNode(doc, node, box, parent) {
   );
   const applyPosition = state.cssPosition;
 
-  if (!parent) {
+  if (reflow) {
+    // largeur simulée différente du relevé : aucune géométrie n'est imposée, la feuille
+    // de style de l'application remet en page comme dans le vrai logiciel
+  } else if (!parent) {
     // la racine garde la largeur du relevé : à une autre largeur de fenêtre, l'interface
     // est simplement rognée et défile, elle ne se recompose pas (aucun relevé à cette largeur)
     const reference = measuredViewport();
@@ -704,6 +732,8 @@ function buildNode(doc, node, box, parent) {
  */
 function startDrag(event, node, element) {
   if (event.button !== 0 || event.ctrlKey || event.metaKey) return;
+  // à une largeur simulée différente du relevé, la position n'est plus celle qui est rendue
+  if (reflow) return;
   event.stopPropagation();
   const doc = element.ownerDocument;
   const view = doc.defaultView;
