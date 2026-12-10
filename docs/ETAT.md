@@ -86,13 +86,13 @@
   la grille au moment du commit.
 - **`style:` généré** : le générateur écrit fond, couleur, bordure, rayon et police mesurés ; les
   valeurs par défaut de Bulma sont omises, donc un nœud sans `style:` a bien un fond transparent.
-- **Largeur simulée** : le cadre prend la largeur demandée, mais les `placement` n'ont été mesurés
-  qu'à une largeur (celle de `source.viewport`). À une autre largeur, le rendu abandonne les
-  positions et laisse le CSS mettre en page (`flowOnly`), avec une note sous l'aperçu ; sinon on
-  afficherait un décalage de 1280 px dans une fenêtre de 768.
-- **Fantôme** : quand « Style (css) » est décoché, une règle impose fond, bordure et couleur de
-  texte (`ghostFill`, `ghostEdge`, `ghostInk`, réglables dans l'onglet Réglages) — sans elle, tout
-  devient transparent et l'on ne voit plus les zones.
+- **Fenêtre simulée** : le cadre prend la largeur demandée, mais la racine garde la largeur du
+  relevé et le contenu défile horizontalement. Ne jamais laisser la maquette se recomposer à une
+  autre largeur : les `placement` n'ont été mesurés qu'à `source.viewport`, et un rendu en flux
+  (largeurs fixes, positions abandonnées) donne un résultat incohérent.
+- **Fantôme** : les cadres sont tracés par `outline` (aucun effet sur la géométrie) et non par
+  `border`, qui décalerait les boîtes de 2 px ; `ghostKind()` les limite aux contrôles et aux
+  fenêtres, sinon tout l'écran est quadrillé. La règle de sélection passe en dernier pour l'emporter.
 - **Position écrite deux fois** : chaque déplacement (dépôt de souris, flèche) passe par
   `commitPosition()`, qui écrit `placement.offset` **et** `css.inline` (`left`/`top`) ; `current`
   garde la valeur mesurée d'origine, seul `target` bouge, sinon le diff perd sa référence.

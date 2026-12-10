@@ -98,12 +98,13 @@ YAML → maquette.
   Sans aucun axe : maquette annotée (rôle par couleur, identifiant, dimensions). Le sélecteur
   **EN / FR** choisit la langue des textes (`text:` du schéma) ; les préférences sont conservées
   dans le navigateur, jamais dans les YAML ;
-- **fantôme** : quand « Style (css) » est décoché, chaque zone reste lisible — cadre gris sur fond
-  gris très clair, texte gris ; les trois couleurs se règlent dans l'onglet **Réglages** ;
-- **largeur simulée** : le cadre prend la largeur choisie (1280 / 1024 / 768 / libre). À une largeur
-  différente de celle du relevé, les positions mesurées sont abandonnées au profit de la mise en
-  page CSS, et une note sous l'aperçu le rappelle — un décalage mesuré à 1280 px n'a pas de sens à
-  768 ;
+- **fantôme** : les boutons, champs et fenêtres portent un cadre toujours tracé — trait plein pour
+  les contrôles, pointillés pour les fenêtres et cartes — quels que soient les axes cochés ; quand
+  « Style (css) » est décoché, ces zones sont en plus remplies de gris très clair. Les trois couleurs
+  se règlent dans l'onglet **Réglages** ;
+- **fenêtre simulée** : le cadre prend la largeur choisie (1280 / 1024 / 768 / libre) ; l'interface
+  garde la largeur du relevé et défile horizontalement quand la fenêtre est plus étroite. Aucune
+  recomposition n'est inventée : les positions ne sont mesurées qu'à la largeur de `source.viewport` ;
 - **glisser-déposer** dans l'aperçu : le bloc suit la souris, le décalage est quantifié par la
   grille et écrit dans `placement.offset` au relâchement ; le clavier (flèches, `Maj` = 10 pas)
   fait la même chose ;

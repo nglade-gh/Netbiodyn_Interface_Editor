@@ -31,9 +31,6 @@ const state = {
   ghostInk: "#6d7180",
 };
 
-/** Le rendu bascule en flux quand la largeur simulée n'est pas celle du relevé. */
-let flowOnly = false;
-
 const el = (id) => document.getElementById(id);
 
 /**
@@ -280,27 +277,51 @@ function paddingOfNode(node) {
  *  - Style décoché : plus de fond ni de couleur ;
  *  - Texte décoché : police technique et libellés remplacés par les identifiants.
  */
-function frameStyles() {
+const CONTROL_TAGS = new Set(["button", "input", "select", "textarea"]);
+const CONTROL_CLASS = /(^|[\s-])(control|field|input|select|textarea|button|btn|checkbox|radio|switch)(?=$|[\s-])/;
+const BOX_CLASS = /(^|[\s-])(box|card|modal|window|panel|notification|hero|section|table|menu|tabs|navbar|dropdown-content)(?=$|[\s-])/;
+
+/**
+ * Nature du cadre fantôme d'un bloc : `control` pour un bouton ou une zone de saisie,
+ * `box` pour une fenêtre ou une carte. Ces cadres restent visibles quels que soient les axes.
+ */
+function ghostKind(node) {
+  const tag = String(readValue(node.css?.tag) ?? "").toLowerCase();
+  const cls = String(readValue(node.css?.class) ?? "");
+  if (CONTROL_TAGS.has(tag)) return "control";
+  if (node.role === "control" && CONTROL_CLASS.test(cls)) return "control";
+  if (node.role === "container" && BOX_CLASS.test(cls)) return "box";
+  return null;
+}
+
+function frameStyles(box) {
+  const scroll = Boolean(box && box.w < measuredViewport() - 1);
   const rules = [
-    "html, body { margin: 0; padding: 0; background: #ffffff; overflow: hidden; }",
+    `html, body { margin: 0; padding: 0; background: #ffffff;` +
+      ` overflow-x: ${scroll ? "auto" : "hidden"}; overflow-y: hidden; }`,
     "[data-node] { cursor: grab; box-sizing: border-box; }",
-    "[data-node].nbd-selected { outline: 2px solid #485fc7 !important; outline-offset: -2px; }",
     ".nbd-id { font: 10px/1 ui-monospace, monospace; color: #7a7a85; }",
+    // cadres fantômes : visibles quels que soient les axes cochés
+    `[data-node].nbd-ghost-control { outline: 1px solid ${state.ghostEdge} !important; outline-offset: -1px !important; }`,
+    `[data-node].nbd-ghost-box { outline: 1px dashed ${state.ghostEdge} !important; outline-offset: -1px !important; }`,
   ];
   if (!state.cssShape) {
     rules.push("[data-node] { border-radius: 0 !important; box-shadow: none !important; }");
     if (state.cssStyle) rules.push("[data-node] { border-color: transparent !important; }");
   }
   if (!state.cssStyle) {
-    // fantôme : un cadre gris rempli de gris très clair, pour voir les zones même sans couleur
+    // sans couleur : les contrôles restent des cadres remplis de gris très clair
     rules.push(
-      `[data-node] { background: ${state.ghostFill} !important; background-image: none !important;` +
-        ` color: ${state.ghostInk} !important; border: 1px solid ${state.ghostEdge} !important; }`,
+      `[data-node] { background: transparent !important; background-image: none !important;` +
+        ` color: ${state.ghostInk} !important; border-color: transparent !important; }`,
     );
+    rules.push(`[data-node].nbd-ghost-control, [data-node].nbd-ghost-box { background: ${state.ghostFill} !important; }`);
   }
   if (!state.cssText) {
     rules.push("[data-node] { font-family: ui-monospace, monospace !important; font-size: 11px !important; font-weight: 400 !important; }");
   }
+  // en dernier : la sélection doit l'emporter sur les cadres fantômes
+  rules.push("[data-node].nbd-selected { outline: 2px solid #485fc7 !important; outline-offset: -2px !important; }");
   return rules.join("\n");
 }
 
@@ -315,23 +336,24 @@ function renderPreview() {
   host.innerHTML = "";
   if (!state.layout) return;
   const reference = measuredViewport();
-  flowOnly = Math.abs(state.viewport - reference) > 1;
-  const height = rootBox(state.layout, [state.viewport, 720]).h;
-  const box = { x: 0, y: 0, w: state.viewport, h: height };
+  const viewport = Math.max(320, Math.round(Number(state.viewport) || reference));
+  const cropped = viewport < reference - 1;
+  const height = rootBox(state.layout, [viewport, 720]).h;
+  const box = { x: 0, y: 0, w: viewport, h: height };
   const frame = document.createElement("iframe");
   frame.className = "html-frame";
-  frame.setAttribute("scrolling", "no");
+  frame.setAttribute("scrolling", "auto");
   frame.style.width = `${Math.round(box.w)}px`;
   frame.style.height = `${Math.round(box.h)}px`;
   host.appendChild(frame);
   fillFrame(frame, box);
   if (state.showGrid && state.snap > 0) host.appendChild(gridOverlay(box));
-  if (flowOnly) {
+  if (cropped) {
     const note = document.createElement("p");
     note.className = "preview-note";
     note.textContent =
-      `Largeur ${state.viewport} px : position mesurée désactivée (relevé à ${reference} px), ` +
-      "mise en page CSS seule.";
+      `Fenêtre simulée ${viewport} px — maquette relevée à ${reference} px : ` +
+      "l'interface garde sa largeur mesurée et défile horizontalement.";
     host.appendChild(note);
   }
 }
@@ -353,7 +375,7 @@ function fillFrame(frame, box) {
   doc.open();
   doc.write(
     `<!doctype html><html lang="${state.locale}"><head><meta charset="utf-8">` +
-      `<link rel="stylesheet" href="../vendor/centyllion.css"><style>${frameStyles()}</style></head><body></body></html>`,
+      `<link rel="stylesheet" href="../vendor/centyllion.css"><style>${frameStyles(box)}</style></head><body></body></html>`,
   );
   doc.close();
   doc.body.appendChild(buildNode(doc, state.layout.root, box, null));
@@ -369,6 +391,8 @@ function buildNode(doc, node, box, parent) {
   const css = node.css ?? {};
   const element = doc.createElement(css.tag || "div");
   if (css.class) element.className = css.class;
+  const ghost = ghostKind(node);
+  if (ghost) element.classList.add(ghost === "control" ? "nbd-ghost-control" : "nbd-ghost-box");
   element.setAttribute("data-node", node.id);
   element.title = node.title ?? node.id;
 
@@ -380,11 +404,13 @@ function buildNode(doc, node, box, parent) {
   const hasPlacement = Boolean(
     node.placement && (readValue(node.placement.mode) === "absolute" || readValue(node.placement.offset)),
   );
-  const applyPosition = state.cssPosition && !flowOnly;
+  const applyPosition = state.cssPosition;
 
   if (!parent) {
-    // la racine occupe la fenêtre simulée ; sa hauteur reste celle du relevé
-    element.style.width = !applyPosition || rule === "fill" ? "100%" : width ?? `${Math.round(box.w)}px`;
+    // la racine garde la largeur du relevé : à une autre largeur de fenêtre, l'interface
+    // est simplement rognée et défile, elle ne se recompose pas (aucun relevé à cette largeur)
+    const reference = measuredViewport();
+    element.style.width = rule === "fill" ? `${reference}px` : width ?? `${reference}px`;
     element.style.height = `${Math.round(box.h)}px`;
   } else if (applyPosition) {
     if (hasPlacement) {
