@@ -168,6 +168,17 @@ Le dossier parent `NetBioDyn_Simulators/` n'est pas versionné ; `sync_from_chou
 dossier en excluant `.git`, donc l'historique ne voyage pas par rsync — le dépôt distant en est la
 seule copie.
 
+Depuis l'ajout de ce dépôt à la liste du script, il est traité comme les autres :
+
+1. la première fois, dans `NetBioDyn_Simulators/NetBioDyn_Design` :
+   `git init -b main` puis
+   `git remote add origin https://github.com/nglade-gh/Netbiodyn_Interface_Editor.git` ;
+2. `../sync_from_chouette.sh --push` : le script récupère l'historique de chouette — sur un dépôt
+   sans commit il l'adopte tel quel, sans réécrire quoi que ce soit — synchronise les fichiers,
+   puis pousse sur `origin`.
+
+Sans dépôt initialisé, le script le signale et ignore l'étape git pour ce dossier.
+
 ## Comment modifier une interface
 
 1. Ouvrir le YAML de l'écran dans `layouts/`.
