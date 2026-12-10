@@ -102,9 +102,13 @@ YAML → maquette.
   les contrôles, pointillés pour les fenêtres et cartes — quels que soient les axes cochés ; quand
   « Style (css) » est décoché, ces zones sont en plus remplies de gris très clair. Les trois couleurs
   se règlent dans l'onglet **Réglages** ;
-- **fenêtre simulée** : le cadre prend la largeur choisie (1280 / 1024 / 768 / libre) ; l'interface
-  garde la largeur du relevé et défile horizontalement quand la fenêtre est plus étroite. Aucune
-  recomposition n'est inventée : les positions ne sont mesurées qu'à la largeur de `source.viewport` ;
+- **fenêtre simulée** : le cadre prend la largeur choisie (1080 / 1280 / 1440 / 1920 / libre) ;
+  l'interface garde la largeur du relevé et défile horizontalement quand la fenêtre est plus étroite.
+  Aucune recomposition n'est inventée : les positions ne sont mesurées qu'à la largeur de
+  `source.viewport` ;
+- **règle** : au-dessus de l'aperçu, graduations tous les 10 px, hautes tous les 100 px avec la
+  valeur, et marqueurs rouges aux quatre résolutions plus la largeur libre ; elle suit le
+  défilement horizontal ;
 - **glisser-déposer** dans l'aperçu : le bloc suit la souris, le décalage est quantifié par la
   grille et écrit dans `placement.offset` au relâchement ; le clavier (flèches, `Maj` = 10 pas)
   fait la même chose ;

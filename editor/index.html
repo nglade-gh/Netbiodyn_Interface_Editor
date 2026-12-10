@@ -16,15 +16,13 @@
     <label class="inline">
       <span>Largeur simulée</span>
       <select id="viewportSelect">
-        <option>1280</option>
-        <option>1024</option>
-        <option>768</option>
+        <option>1080</option>
+        <option selected>1280</option>
+        <option>1440</option>
         <option>1920</option>
-        <option>2560</option>
-        <option>3840</option>
         <option value="custom">libre…</option>
       </select>
-      <input id="viewportCustom" type="number" min="480" max="2400" step="1" value="1280" hidden>
+      <input id="viewportCustom" type="number" min="320" max="2560" step="1" value="1280" hidden>
     </label>
     <label class="inline">
       <span>Grille</span>
@@ -73,6 +71,10 @@
     <div class="resizer" id="resizeLeft" title="Glisser pour élargir l'explorateur"></div>
 
     <section class="canvas-panel">
+      <div id="ruler" class="ruler">
+        <div class="ruler-ticks"></div>
+        <div id="rulerLabels" class="ruler-labels"></div>
+      </div>
       <div id="preview" class="preview"></div>
     </section>
 
@@ -222,9 +224,14 @@
       aussi le pas du déplacement au clavier.</p>
 
       <h3>Fenêtre simulée</h3>
-      <p>Le cadre prend la largeur choisie dans le bandeau. L'interface garde la largeur du relevé
-      et défile horizontalement quand la fenêtre est plus étroite : rien n'est recomposé, car les
-      positions ne sont mesurées qu'à une seule largeur. Une note sous l'aperçu le rappelle.</p>
+      <p>Le cadre prend la largeur choisie dans le bandeau (1080, 1280, 1440, 1920 ou libre).
+      L'interface garde la largeur du relevé et défile horizontalement quand la fenêtre est plus
+      étroite : rien n'est recomposé, car les positions ne sont mesurées qu'à une seule largeur.
+      Une note sous l'aperçu le rappelle.</p>
+      <p>Au-dessus de l'aperçu, une règle graduée en pixels simulés : trait fin tous les 10 px,
+      trait haut tous les 100 px avec la valeur, et marqueurs rouges aux quatre résolutions — plus
+      la largeur libre dès qu'elle a été saisie. Le marqueur de la largeur courante est plus foncé.
+      La règle suit le défilement horizontal de l'aperçu.</p>
 
       <h3>Réglages</h3>
       <p>Les cadres fantômes — boutons, champs, fenêtres — sont toujours tracés : trait plein pour

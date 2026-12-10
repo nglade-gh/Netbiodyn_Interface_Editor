@@ -29,7 +29,11 @@ const state = {
   ghostFill: "#f3f4f7",
   ghostEdge: "#c3c7d1",
   ghostInk: "#6d7180",
+  viewportCustom: null,
 };
+
+/** Largeurs proposées dans la règle et dans le sélecteur. */
+const RESOLUTIONS = [1080, 1280, 1440, 1920];
 
 const el = (id) => document.getElementById(id);
 
@@ -508,9 +512,42 @@ function measuredViewport() {
   return Number.isFinite(declared) && declared > 0 ? declared : 1280;
 }
 
+/**
+ * Règle en pixels simulés au-dessus de l'aperçu : graduation fine tous les 10 px,
+ * grosse tous les 100 px, et marqueurs rouges aux résolutions courantes.
+ */
+function renderRuler() {
+  const ruler = el("ruler");
+  const host = el("rulerLabels");
+  if (!ruler || !host) return;
+  const custom = state.viewportCustom;
+  const width = Math.max(...RESOLUTIONS, state.viewport, custom ?? 0) + 48;
+  ruler.style.width = `${width}px`;
+  host.textContent = "";
+
+  for (let x = 100; x <= width; x += 100) {
+    const label = document.createElement("span");
+    label.className = "ruler-label";
+    label.style.left = `${x}px`;
+    label.textContent = String(x);
+    host.appendChild(label);
+  }
+
+  const marks = [...RESOLUTIONS];
+  if (custom && !RESOLUTIONS.includes(custom)) marks.push(custom);
+  for (const res of marks) {
+    const mark = document.createElement("span");
+    mark.className = "ruler-label marker" + (res === state.viewport ? " active" : "");
+    mark.style.left = `${res}px`;
+    mark.textContent = res === custom ? `${res} libre` : String(res);
+    host.appendChild(mark);
+  }
+}
+
 function renderPreview() {
   const host = el("preview");
   host.innerHTML = "";
+  renderRuler();
   if (!state.layout) return;
   const reference = measuredViewport();
   const viewport = Math.max(320, Math.round(Number(state.viewport) || reference));
@@ -1512,14 +1549,22 @@ window.addEventListener("keydown", (event) => {
 el("viewportSelect").addEventListener("change", (event) => {
   const custom = event.target.value === "custom";
   el("viewportCustom").hidden = !custom;
-  if (!custom) {
+  if (custom) {
+    const value = Math.max(320, Math.round(Number(el("viewportCustom").value) || state.viewport));
+    el("viewportCustom").value = String(value);
+    state.viewport = value;
+    state.viewportCustom = value;
+  } else {
     state.viewport = Number(event.target.value);
-    renderPreview();
   }
+  renderPreview();
 });
 
 el("viewportCustom").addEventListener("change", (event) => {
-  state.viewport = Number(event.target.value) || 1280;
+  const value = Math.max(320, Math.round(Number(event.target.value) || 1280));
+  event.target.value = String(value);
+  state.viewport = value;
+  state.viewportCustom = value;
   renderPreview();
 });
 

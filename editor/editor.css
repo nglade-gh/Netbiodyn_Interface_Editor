@@ -138,6 +138,50 @@ body.resizing { cursor: col-resize; user-select: none; }
 .file-load input { width: 100%; margin-top: 4px; font-size: 11px; }
 
 .canvas-panel { overflow: auto; background: #eef0f6; padding: 16px; min-height: 0; }
+
+/* Règle en pixels simulés, au-dessus de l'aperçu : suit le défilement horizontal. */
+.ruler {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  height: 36px;
+  margin-bottom: 8px;
+  background: #fbfbfd;
+  border-bottom: 1px solid var(--edge);
+  overflow: hidden;
+}
+.ruler-ticks {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 14px;
+  background-image:
+    repeating-linear-gradient(to right, #c4c9d4 0 1px, transparent 1px 100px),
+    repeating-linear-gradient(to right, #e1e4ea 0 1px, transparent 1px 10px);
+  background-repeat: repeat-x;
+  background-size: 100px 14px, 10px 6px;
+  background-position: 0 100%, 0 100%;
+}
+.ruler-labels { position: absolute; inset: 0; }
+.ruler-label {
+  position: absolute;
+  bottom: 15px;
+  transform: translateX(-50%);
+  font: 9px/1 var(--mono);
+  color: #9aa0ae;
+  white-space: nowrap;
+}
+.ruler-label.marker {
+  top: 0;
+  bottom: 0;
+  transform: none;
+  padding: 2px 0 0 3px;
+  border-left: 1px solid #e05252;
+  color: #c0392b;
+  font-weight: 600;
+}
+.ruler-label.marker.active { color: #8e1f1f; border-left-width: 2px; }
 .preview { background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12); width: max-content; position: relative; }
 .preview svg { display: block; }
 .preview .css-frame { display: block; border: 0; background: #fff; }
