@@ -53,9 +53,13 @@ commandes de cette ligne (`SourceReactiveSelectController`, `DirectionController
 séparé.
 
 Le relevé `10` correspond à un comportement simple. Pour les lignes elles-mêmes — trois réactions,
-plusieurs lignes « Propriétés » et leurs boutons d'ajout et de suppression — c'est
-`10b-editor-behaviour-rich.yaml` (96 nœuds) qui sert de référence : il a été relevé sur
-« Agregation_PA » complété à trois réactions et deux transferts, dans l'application réelle.
+plusieurs lignes « Propriétés », plusieurs prédicats (âge, seuil de champ, nombre de voisins) et
+leurs boutons d'ajout et de suppression — c'est `10b-editor-behaviour-rich.yaml` (124 nœuds) qui
+sert de référence, variantes `@1080`, `@1440` et `@1920` comprises. Il a été relevé sur
+« Agregation_PA » complété à trois réactions, deux transferts et quatre prédicats.
+
+De même, `09b-editor-agent-rich.yaml` (96 nœuds, variantes comprises) montre l'éditeur d'agent avec
+trois propriétés ajoutées : lignes nom / type / valeur par défaut et bouton « Add a property ».
 
 ### 3.3 Éditeur de champ — `11-editor-field.yaml` (25)
 

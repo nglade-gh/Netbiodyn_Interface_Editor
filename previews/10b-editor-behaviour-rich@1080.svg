@@ -1,0 +1,544 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="767" height="1611" viewBox="0 0 767 1611" font-family="ui-monospace, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="18" font-size="13" fill="#31313a">editor-behaviour-rich — Éditeur de comportement — réactions et propriétés</text>
+<text x="24" y="1597" font-size="10" fill="#8a8a95">viewport 1080×900 · racine 719×1535 · liseré orange = target ≠ current</text>
+<g transform="translate(24, 28)">
+<g data-node="behaviourRich.page" data-role="container" data-depth="0">
+<rect x="0.0" y="0.0" width="719.0" height="1535.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.page — Misc</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">719×1535</text>
+<g data-node="behaviourRich.misc-2" data-role="control" data-depth="1">
+<rect x="8.0" y="0.0" width="703.0" height="21.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.misc-2 — Misc</text>
+</g>
+<g data-node="behaviourRich.fieldIsHorizontal" data-role="control" data-depth="1">
+<rect x="711.0" y="30.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="715.0" y="43.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldIsHorizontal — field is-horizontal</text>
+<text x="715.0" y="56.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="behaviourRich.name" data-role="container" data-depth="2">
+<rect x="711.0" y="30.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="715.0" y="43.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.nam</text>
+<text x="715.0" y="56.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="behaviourRich.name-2" data-role="control" data-depth="3">
+<rect x="711.0" y="36.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="715.0" y="49.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.nam</text>
+</g>
+</g>
+<g data-node="behaviourRich.inputIsStatic" data-role="control" data-depth="2">
+<rect x="961.0" y="30.0" width="566.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="965.0" y="43.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.inputIsStatic — input is-static</text>
+<text x="965.0" y="56.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.fieldIsHorizontal-2" data-role="control" data-depth="1">
+<rect x="1414.0" y="82.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1418.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldIsHorizontal-2 — field is-horizontal</text>
+<text x="1418.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="behaviourRich.description" data-role="container" data-depth="2">
+<rect x="1414.0" y="82.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1418.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.des</text>
+<text x="1418.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="behaviourRich.description-2" data-role="control" data-depth="3">
+<rect x="1414.0" y="88.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1418.0" y="101.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.des</text>
+</g>
+</g>
+<g data-node="behaviourRich.inputIsStatic-2" data-role="control" data-depth="2">
+<rect x="1664.0" y="82.0" width="566.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="1668.0" y="95.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.inputIsStatic-2 — input is-static</text>
+<text x="1668.0" y="108.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.conditions" data-role="control" data-depth="1">
+<rect x="2117.0" y="172.0" width="703.0" height="21.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2121.0" y="185.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.conditions — Conditions</text>
+</g>
+<g data-node="behaviourRich.columnIsFull" data-role="container" data-depth="1">
+<rect x="2820.0" y="202.0" width="703.0" height="222.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2824.0" y="215.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.columnIsFull — column is-full</text>
+<text x="2824.0" y="228.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×222</text>
+<g data-node="behaviourRich.level" data-role="widget" data-depth="2">
+<rect x="2828.0" y="210.0" width="0.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.simulationAge" data-role="widget" data-depth="3">
+<rect x="2828.0" y="221.5" width="136.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2832.0" y="234.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.simulat</text>
+<g data-node="behaviourRich.simulationAge-2" data-role="control" data-depth="4">
+<rect x="2828.0" y="221.5" width="136.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2832.0" y="234.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.simulat</text>
+</g>
+</g>
+<g data-node="behaviourRich.levelRight" data-role="widget" data-depth="3">
+<rect x="3550.0" y="210.0" width="101.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3554.0" y="223.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.l</text>
+<g data-node="behaviourRich.help" data-role="control" data-depth="4">
+<rect x="3562.0" y="210.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3566.0" y="223.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavio</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmallLev" data-role="control" data-depth="4">
+<rect x="3680.0" y="210.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3684.0" y="223.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.columnsIsMultiline" data-role="container" data-depth="2">
+<rect x="2820.0" y="256.0" width="703.0" height="168.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2824.0" y="269.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.columnsIsMultiline — columns is-multiline</text>
+<text x="2824.0" y="282.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×168</text>
+<g data-node="behaviourRich.level-2" data-role="widget" data-depth="3">
+<rect x="2828.0" y="264.0" width="687.0" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2832.0" y="277.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-2 — level</text>
+<text x="2832.0" y="290.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">687×40</text>
+<g data-node="behaviourRich.fieldHasAddons" data-role="control" data-depth="4">
+<rect x="2991.0" y="264.0" width="326.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2995.0" y="277.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldHasAddons — field has-addons</text>
+<text x="2995.0" y="290.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">326×40</text>
+<g data-node="behaviourRich.select" data-role="control" data-depth="5">
+<rect x="2991.0" y="264.0" width="85.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="2995.0" y="277.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRic</text>
+<text x="2995.0" y="290.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">85×40</text>
+</g>
+<g data-node="behaviourRich.inputIsStatic-3" data-role="control" data-depth="5">
+<rect x="3160.0" y="264.0" width="242.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3164.0" y="277.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.inputIsStatic-3 — input </text>
+<text x="3164.0" y="290.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">242×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmallLeve" data-role="control" data-depth="4">
+<rect x="4130.0" y="274.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4134.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+<g data-node="behaviourRich.level-3" data-role="widget" data-depth="3">
+<rect x="3515.0" y="320.0" width="687.0" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3519.0" y="333.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-3 — level</text>
+<text x="3519.0" y="346.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">687×40</text>
+<g data-node="behaviourRich.fieldHasAddons-2" data-role="control" data-depth="4">
+<rect x="3678.0" y="320.0" width="326.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3682.0" y="333.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldHasAddons-2 — field has-addons</text>
+<text x="3682.0" y="346.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">326×40</text>
+<g data-node="behaviourRich.select-2" data-role="control" data-depth="5">
+<rect x="3678.0" y="320.0" width="85.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3682.0" y="333.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRic</text>
+<text x="3682.0" y="346.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">85×40</text>
+</g>
+<g data-node="behaviourRich.inputIsStatic-4" data-role="control" data-depth="5">
+<rect x="3847.0" y="320.0" width="242.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3851.0" y="333.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.inputIsStatic-4 — input </text>
+<text x="3851.0" y="346.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">242×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmallLeve-2" data-role="control" data-depth="4">
+<rect x="4817.0" y="330.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4821.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+<g data-node="behaviourRich.level-4" data-role="widget" data-depth="3">
+<rect x="4202.0" y="376.0" width="687.0" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4206.0" y="389.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-4 — level</text>
+<text x="4206.0" y="402.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">687×40</text>
+<g data-node="behaviourRich.fieldHasAddons-3" data-role="control" data-depth="4">
+<rect x="4365.0" y="376.0" width="326.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4369.0" y="389.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldHasAddons-3 — field has-addons</text>
+<text x="4369.0" y="402.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">326×40</text>
+<g data-node="behaviourRich.select-3" data-role="control" data-depth="5">
+<rect x="4365.0" y="376.0" width="85.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4369.0" y="389.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRic</text>
+<text x="4369.0" y="402.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">85×40</text>
+</g>
+<g data-node="behaviourRich.inputIsStatic-5" data-role="control" data-depth="5">
+<rect x="4534.0" y="376.0" width="242.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4538.0" y="389.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.inputIsStatic-5 — input </text>
+<text x="4538.0" y="402.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">242×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmallLeve-3" data-role="control" data-depth="4">
+<rect x="5504.0" y="386.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5508.0" y="399.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.columnIsFull-2" data-role="container" data-depth="1">
+<rect x="3523.0" y="424.0" width="703.0" height="110.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3527.0" y="437.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.columnIsFull-2 — column is-full</text>
+<text x="3527.0" y="450.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×110</text>
+<g data-node="behaviourRich.level-5" data-role="widget" data-depth="2">
+<rect x="3531.0" y="432.0" width="343.5" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3535.0" y="445.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-5 — level</text>
+<g data-node="behaviourRich.fieldThresholds" data-role="widget" data-depth="3">
+<rect x="3531.0" y="443.5" width="146.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3535.0" y="456.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldThr</text>
+<g data-node="behaviourRich.fieldThresholds-2" data-role="control" data-depth="4">
+<rect x="3531.0" y="443.5" width="146.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3535.0" y="456.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldThr</text>
+</g>
+</g>
+<g data-node="behaviourRich.levelRight-2" data-role="widget" data-depth="3">
+<rect x="4359.5" y="432.0" width="101.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4363.5" y="445.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.l</text>
+<g data-node="behaviourRich.help-2" data-role="control" data-depth="4">
+<rect x="4371.5" y="432.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4375.5" y="445.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavio</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmallLev-2" data-role="control" data-depth="4">
+<rect x="4489.5" y="432.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4493.5" y="445.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.level-6" data-role="widget" data-depth="2">
+<rect x="3874.5" y="486.0" width="343.5" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3878.5" y="499.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-6 — level</text>
+<text x="3878.5" y="512.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">344×40</text>
+<g data-node="behaviourRich.buttonIsRounded" data-role="control" data-depth="3">
+<rect x="3874.5" y="486.0" width="124.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="3878.5" y="499.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butto</text>
+<text x="3878.5" y="512.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">124×40</text>
+</g>
+<g data-node="behaviourRich.fieldHasAddons-4" data-role="control" data-depth="3">
+<rect x="4223.5" y="486.0" width="326.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4227.5" y="499.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldHasAddons-4 — field has-addons</text>
+<text x="4227.5" y="512.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">326×40</text>
+<g data-node="behaviourRich.select-4" data-role="control" data-depth="4">
+<rect x="4223.5" y="486.0" width="85.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4227.5" y="499.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRic</text>
+<text x="4227.5" y="512.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">85×40</text>
+</g>
+<g data-node="behaviourRich.inputIsStatic-6" data-role="control" data-depth="4">
+<rect x="4392.5" y="486.0" width="242.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4396.5" y="499.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.inputIsStatic-6 — input </text>
+<text x="4396.5" y="512.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">242×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmallLeve-4" data-role="control" data-depth="3">
+<rect x="4975.5" y="496.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4979.5" y="509.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.columnIsFull-3" data-role="container" data-depth="1">
+<rect x="4226.0" y="534.0" width="703.0" height="110.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4230.0" y="547.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.columnIsFull-3 — column is-full</text>
+<text x="4230.0" y="560.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×110</text>
+<g data-node="behaviourRich.level-7" data-role="widget" data-depth="2">
+<rect x="4234.0" y="542.0" width="343.5" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4238.0" y="555.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-7 — level</text>
+<g data-node="behaviourRich.nbNeighbours" data-role="widget" data-depth="3">
+<rect x="4234.0" y="553.5" width="134.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4238.0" y="566.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.nbNeig</text>
+<g data-node="behaviourRich.nbNeighbours-2" data-role="control" data-depth="4">
+<rect x="4234.0" y="553.5" width="134.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4238.0" y="566.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.nbNeig</text>
+</g>
+</g>
+<g data-node="behaviourRich.levelRight-3" data-role="widget" data-depth="3">
+<rect x="5062.5" y="542.0" width="101.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5066.5" y="555.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.l</text>
+<g data-node="behaviourRich.help-3" data-role="control" data-depth="4">
+<rect x="5074.5" y="542.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5078.5" y="555.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavio</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmallLev-3" data-role="control" data-depth="4">
+<rect x="5192.5" y="542.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5196.5" y="555.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.level-8" data-role="widget" data-depth="2">
+<rect x="4577.5" y="596.0" width="343.5" height="40.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4581.5" y="609.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-8 — level</text>
+<text x="4581.5" y="622.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">344×40</text>
+<g data-node="behaviourRich.nb" data-role="widget" data-depth="3">
+<rect x="4577.5" y="617.5" width="25.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.nb-2" data-role="control" data-depth="4">
+<rect x="4577.5" y="617.5" width="25.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="behaviourRich.fieldHasAddons-5" data-role="control" data-depth="3">
+<rect x="4784.5" y="596.0" width="311.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4788.5" y="609.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldHasAddons-5 — field has-addons</text>
+<text x="4788.5" y="622.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">311×40</text>
+<g data-node="behaviourRich.buttonIsRounded-2" data-role="control" data-depth="4">
+<rect x="4784.5" y="596.0" width="159.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4788.5" y="609.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIsRo</text>
+<text x="4788.5" y="622.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">159×40</text>
+</g>
+<g data-node="behaviourRich.select-5" data-role="control" data-depth="4">
+<rect x="5102.5" y="596.0" width="85.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5106.5" y="609.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRic</text>
+<text x="5106.5" y="622.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">85×40</text>
+</g>
+<g data-node="behaviourRich.select-6" data-role="control" data-depth="4">
+<rect x="5271.5" y="596.0" width="69.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5275.5" y="609.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourR</text>
+<text x="5275.5" y="622.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">69×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmallLeve-5" data-role="control" data-depth="3">
+<rect x="5564.5" y="606.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5568.5" y="619.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.boundaryConditions" data-role="container" data-depth="1">
+<rect x="4929.0" y="644.0" width="703.0" height="117.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4933.0" y="657.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.boundaryConditions — Boundary conditions</text>
+<text x="4933.0" y="670.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×117</text>
+<g data-node="behaviourRich.boundaryConditions-2" data-role="control" data-depth="2">
+<rect x="4937.0" y="652.0" width="229.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4941.0" y="665.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.boundaryConditions-2 —</text>
+</g>
+<g data-node="behaviourRich.fieldIsGrouped" data-role="control" data-depth="2">
+<rect x="5166.0" y="679.0" width="229.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5170.0" y="692.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldIsGrouped — field</text>
+<g data-node="behaviourRich.left" data-role="control" data-depth="3">
+<rect x="5166.0" y="679.0" width="67.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5170.0" y="692.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour</text>
+<g data-node="behaviourRich.leftSwitch" data-role="control" data-depth="4">
+<rect x="5166.0" y="679.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="behaviourRich.right" data-role="control" data-depth="3">
+<rect x="5300.0" y="679.0" width="76.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5304.0" y="692.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRi</text>
+<g data-node="behaviourRich.rightSwitch" data-role="control" data-depth="4">
+<rect x="5300.0" y="679.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.fieldIsGrouped-2" data-role="control" data-depth="2">
+<rect x="5395.0" y="722.0" width="229.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5399.0" y="735.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldIsGrouped-2 — fie</text>
+<g data-node="behaviourRich.top" data-role="control" data-depth="3">
+<rect x="5395.0" y="722.0" width="64.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5399.0" y="735.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviour</text>
+<g data-node="behaviourRich.topSwitch" data-role="control" data-depth="4">
+<rect x="5395.0" y="722.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="behaviourRich.bottom" data-role="control" data-depth="3">
+<rect x="5524.0" y="722.0" width="88.0" height="31.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5528.0" y="735.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich</text>
+<g data-node="behaviourRich.bottomSwitch" data-role="control" data-depth="4">
+<rect x="5524.0" y="722.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.reactions" data-role="control" data-depth="1">
+<rect x="5632.0" y="811.0" width="703.0" height="21.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5636.0" y="824.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.reactions — Reactions</text>
+</g>
+<g data-node="behaviourRich.fieldIsHorizontal-3" data-role="control" data-depth="1">
+<rect x="6335.0" y="842.0" width="703.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6339.0" y="855.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldIsHorizontal-3 — field is-horizontal</text>
+<text x="6339.0" y="868.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×40</text>
+<g data-node="behaviourRich.speed" data-role="container" data-depth="2">
+<rect x="6335.0" y="842.0" width="113.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6339.0" y="855.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.spe</text>
+<text x="6339.0" y="868.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">113×40</text>
+<g data-node="behaviourRich.speed-2" data-role="control" data-depth="3">
+<rect x="6335.0" y="848.0" width="113.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6339.0" y="861.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.spe</text>
+</g>
+</g>
+<g data-node="behaviourRich.inputIsStatic-7" data-role="control" data-depth="2">
+<rect x="6585.0" y="842.0" width="566.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6589.0" y="855.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.inputIsStatic-7 — input is-static</text>
+<text x="6589.0" y="868.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">566×40</text>
+</g>
+</g>
+<g data-node="behaviourRich.fieldInfluences" data-role="container" data-depth="1">
+<rect x="7038.0" y="894.0" width="703.0" height="112.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7042.0" y="907.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldInfluences — Field influences</text>
+<text x="7042.0" y="920.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×112</text>
+<g data-node="behaviourRich.fieldInfluences-2" data-role="control" data-depth="2">
+<rect x="7046.0" y="902.0" width="453.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7050.0" y="915.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fieldInfluences-2 — Field influences</text>
+</g>
+<g data-node="behaviourRich.000" data-role="container" data-depth="2">
+<rect x="7491.0" y="956.0" width="234.0" height="56.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7495.0" y="969.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.000</text>
+<text x="7495.0" y="982.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">234×56</text>
+<g data-node="behaviourRich.000Slider" data-role="control" data-depth="3">
+<rect x="7499.0" y="980.0" width="129.0" height="8.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.level-9" data-role="widget" data-depth="1">
+<rect x="7741.0" y="1005.0" width="703.0" height="30.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7745.0" y="1018.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.level-9 — level</text>
+<g data-node="behaviourRich.reactions-2" data-role="widget" data-depth="2">
+<rect x="7741.0" y="1016.5" width="89.0" height="19.0" fill="#e8f7ee" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7745.0" y="1029.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich</text>
+<g data-node="behaviourRich.reactions-3" data-role="control" data-depth="3">
+<rect x="7741.0" y="1016.5" width="89.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7745.0" y="1029.5" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich</text>
+</g>
+</g>
+<g data-node="behaviourRich.help-4" data-role="control" data-depth="2">
+<rect x="9041.0" y="1005.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9045.0" y="1018.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavio</text>
+</g>
+</g>
+<g data-node="behaviourRich.columnsIsMultiline-2" data-role="container" data-depth="1">
+<rect x="8436.0" y="1051.0" width="0.0" height="384.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.columns" data-role="container" data-depth="2">
+<rect x="8436.0" y="1051.0" width="0.0" height="35.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.reactives" data-role="text" data-depth="3">
+<rect x="8444.0" y="1059.0" width="164.0" height="19.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8448.0" y="1072.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.reactives —</text>
+</g>
+<g data-node="behaviourRich.directions" data-role="text" data-depth="3">
+<rect x="8788.0" y="1059.0" width="44.0" height="19.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8792.0" y="1072.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+<g data-node="behaviourRich.products" data-role="text" data-depth="3">
+<rect x="8892.0" y="1059.0" width="164.0" height="19.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8896.0" y="1072.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.products — </text>
+</g>
+<g data-node="behaviourRich.properties" data-role="text" data-depth="3">
+<rect x="9236.0" y="1063.0" width="164.0" height="14.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+</g>
+</g>
+<g data-node="behaviourRich.columns-2" data-role="container" data-depth="2">
+<rect x="8436.0" y="1086.0" width="0.0" height="114.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.buttonIsRounded-3" data-role="control" data-depth="3">
+<rect x="8444.0" y="1094.0" width="142.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8448.0" y="1107.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIs</text>
+<text x="8448.0" y="1120.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">142×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-4" data-role="control" data-depth="3">
+<rect x="8826.0" y="1094.0" width="142.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8830.0" y="1107.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIs</text>
+<text x="8830.0" y="1120.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">142×40</text>
+</g>
+<g data-node="behaviourRich.columnIsFull-4" data-role="container" data-depth="3">
+<rect x="9148.0" y="1094.0" width="164.0" height="98.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9152.0" y="1107.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.columnIsFul</text>
+<text x="9152.0" y="1120.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">164×98</text>
+<g data-node="behaviourRich.fieldHasAddons-6" data-role="control" data-depth="4">
+<rect x="9156.0" y="1102.0" width="112.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9160.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.fie</text>
+<text x="9160.0" y="1128.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">112×40</text>
+<g data-node="behaviourRich.buttonIsRounded-5" data-role="control" data-depth="5">
+<rect x="9156.0" y="1102.0" width="125.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9160.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butto</text>
+<text x="9160.0" y="1128.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">125×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-6" data-role="control" data-depth="5">
+<rect x="9405.0" y="1102.0" width="118.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9409.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="9409.0" y="1128.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">118×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-7" data-role="control" data-depth="5">
+<rect x="9640.0" y="1102.0" width="230.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9644.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIsRounded-7 — bu</text>
+<text x="9644.0" y="1128.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">230×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall" data-role="control" data-depth="5">
+<rect x="10099.0" y="1102.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="10103.0" y="1115.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall" data-role="control" data-depth="4">
+<rect x="9268.0" y="1154.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9272.0" y="1167.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-8" data-role="control" data-depth="3">
+<rect x="9491.0" y="1094.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9495.0" y="1107.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="9495.0" y="1120.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall-2" data-role="control" data-depth="3">
+<rect x="9679.0" y="1094.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9683.0" y="1107.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+<g data-node="behaviourRich.columns-3" data-role="container" data-depth="2">
+<rect x="8436.0" y="1209.0" width="0.0" height="70.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.buttonIsRounded-9" data-role="control" data-depth="3">
+<rect x="8444.0" y="1217.0" width="110.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8448.0" y="1230.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.bu</text>
+<text x="8448.0" y="1243.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">110×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-10" data-role="control" data-depth="3">
+<rect x="8794.0" y="1217.0" width="148.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8798.0" y="1230.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.buttonIsR</text>
+<text x="8798.0" y="1243.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">148×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall-3" data-role="control" data-depth="3">
+<rect x="9130.0" y="1225.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9134.0" y="1238.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-11" data-role="control" data-depth="3">
+<rect x="9337.0" y="1217.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9341.0" y="1230.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="9341.0" y="1243.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall-2" data-role="control" data-depth="3">
+<rect x="9525.0" y="1217.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9529.0" y="1230.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+<g data-node="behaviourRich.columns-4" data-role="container" data-depth="2">
+<rect x="8436.0" y="1287.0" width="0.0" height="70.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.buttonIsRounded-12" data-role="control" data-depth="3">
+<rect x="8444.0" y="1295.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8448.0" y="1308.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="8448.0" y="1321.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-13" data-role="control" data-depth="3">
+<rect x="8804.0" y="1295.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8808.0" y="1308.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="8808.0" y="1321.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall-4" data-role="control" data-depth="3">
+<rect x="9112.0" y="1303.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9116.0" y="1316.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-14" data-role="control" data-depth="3">
+<rect x="9319.0" y="1295.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9323.0" y="1308.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="9323.0" y="1321.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall-3" data-role="control" data-depth="3">
+<rect x="9507.0" y="1295.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9511.0" y="1308.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+<g data-node="behaviourRich.columns-5" data-role="container" data-depth="2">
+<rect x="8436.0" y="1365.0" width="0.0" height="70.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="behaviourRich.buttonIsRounded-15" data-role="control" data-depth="3">
+<rect x="8444.0" y="1373.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8448.0" y="1386.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="8448.0" y="1399.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-16" data-role="control" data-depth="3">
+<rect x="8804.0" y="1373.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8808.0" y="1386.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="8808.0" y="1399.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsPrimaryIsSmall-5" data-role="control" data-depth="3">
+<rect x="9112.0" y="1381.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9116.0" y="1394.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+<g data-node="behaviourRich.buttonIsRounded-17" data-role="control" data-depth="3">
+<rect x="9319.0" y="1373.0" width="120.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9323.0" y="1386.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.butt</text>
+<text x="9323.0" y="1399.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">120×40</text>
+</g>
+<g data-node="behaviourRich.buttonIsRoundedIsDangerIsSmall-4" data-role="control" data-depth="3">
+<rect x="9507.0" y="1373.0" width="36.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="9511.0" y="1386.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behavi</text>
+</g>
+</g>
+</g>
+<g data-node="behaviourRich.thePropertiesColumnChoosesAPropert" data-role="text" data-depth="1">
+<rect x="8444.0" y="1451.0" width="703.0" height="76.0" fill="#ffffff" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="8448.0" y="1464.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">behaviourRich.thePropertiesColumnChoosesAPropert — The Properties column chooses a property, an operation (copy, t</text>
+<text x="8448.0" y="1477.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">703×76</text>
+</g>
+</g>
+</g></svg>

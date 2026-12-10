@@ -163,5 +163,16 @@
     "anchor": "class BehaviourEditController",
     "note": "Même éditeur qu'en `10`, relevé avec un comportement complet : trois lignes de réaction, plusieurs lignes « Propriétés » (dont une sur une réaction) et leurs boutons d'ajout et de suppression. C'est la vue où se règlent réactifs, directions, produits, opérations et transferts, ligne par ligne.",
     "measured_at": "2026-12-13"
+  },
+  {
+    "key": "editor-agent-rich",
+    "file": "09b-editor-agent-rich.yaml",
+    "id": "editor-agent-rich",
+    "title": "Éditeur d'agent — plusieurs propriétés",
+    "prefix": "agentRich",
+    "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/GrainEditController.kt",
+    "anchor": "class GrainEditController",
+    "note": "Même éditeur qu'en `09`, relevé avec trois propriétés ajoutées : la section Properties, ses lignes (nom, type, valeur par défaut) et le bouton « Add a property » sont dans l'arbre, donc positionnables.",
+    "measured_at": "2026-12-13"
   }
 ]

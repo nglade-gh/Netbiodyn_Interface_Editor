@@ -107,9 +107,11 @@ YAML → maquette.
   conservée ;
 - **fenêtre simulée** : à la largeur du relevé (1280), la géométrie mesurée est exacte ; aux autres
   largeurs, l'éditeur charge la **variante mesurée** (`layouts/<nom>@1080.yaml`, `@1440`, `@1920`)
-  quand elle existe — Simulation, Modèle et Paramètres l'ont. Sans variante, la géométrie mesurée est
-  abandonnée au profit de la feuille de style, chaque bloc borné à la fenêtre. Dans les deux cas
-  l'aperçu est en lecture seule ; une note sous l'aperçu le rappelle ;
+  quand elle existe — Simulation, Modèle, Paramètres, Éditeur d'agent (riche) et Éditeur de
+  comportement (riche) l'ont ; à une largeur libre il interpole entre les deux relevés voisins.
+  Sans variante, la géométrie mesurée est abandonnée au profit de la feuille de style, chaque bloc
+  borné à la fenêtre — c'est une approximation, pas une mesure. Dans tous les cas l'aperçu hors
+  1280 est en lecture seule ; une note sous l'aperçu le rappelle ;
 - **règle** : au-dessus de l'aperçu, graduations tous les 10 px, hautes tous les 100 px avec la
   valeur, et marqueurs rouges aux quatre résolutions plus la largeur libre ; elle suit le
   défilement horizontal ;
