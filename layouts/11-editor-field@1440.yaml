@@ -11,7 +11,7 @@ notes: >
 source:
   files:
     - web/src/jsMain/kotlin/com/centyllion/client/controller/model/FieldEditController.kt
-  measured_at: 2026-12-09
+  measured_at: 2026-12-11
   viewport: [1440, 900]
 
 root:
@@ -24,7 +24,7 @@ root:
     padding: { current: '0px 8px 8px', target: '0px 8px 8px' }
     size:
       width: { current: 989px, target: 989px, rule: fixed }
-      height: { current: 466px, target: 466px, rule: fixed }
+      height: { current: 752px, target: 752px, rule: fixed }
   style:
     background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
     border: { radius: { current: '0px 6px 6px', target: '0px 6px 6px' } }
@@ -560,102 +560,49 @@ root:
               style:
                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
-    - id: field.fieldIsHorizontal-6
-      role: control
-      title: 'field is-horizontal'
-      css: { tag: div, class: 'field is-horizontal' }
+    - id: field.boundaryConditions
+      role: container
+      title: 'Boundary conditions'
+      css: { tag: div, class: 'column is-full' }
       layout:
-        display: { current: flex, target: flex }
-        direction: { current: row, target: row }
-        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+        display: { current: block, target: block }
+        padding: { current: 8px, target: 8px }
         size:
           width: { current: 973px, target: 973px, rule: fixed }
-          height: { current: 44px, target: 44px, rule: fixed }
+          height: { current: 343px, target: 343px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
         offset: { x: 0px, y: 274px }
         snap: { grid: 1px }
+      text:
+        key: 'Boundary conditions'
+        en: { current: 'Boundary conditions', target: 'Boundary conditions' }
+        fr: { current: 'Conditions aux limites', target: 'Conditions aux limites' }
       children:
-        - id: field.boundaryConditions
-          role: container
+        - id: field.boundaryConditions-2
+          role: control
           title: 'Boundary conditions'
-          css: { tag: div, class: 'field-label is-normal' }
+          css: { tag: label, class: label }
           layout:
             display: { current: block, target: block }
-            padding: { current: '6px 0px 0px', target: '6px 0px 0px' }
-            margin: { current: '0px 24px 0px 0px', target: '0px 24px 0px 0px' }
+            margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
             size:
-              width: { current: 158px, target: 158px, rule: fixed }
-              height: { current: 44px, target: 44px, rule: fixed }
+              width: { current: 957px, target: 957px, rule: fill }
+              height: { current: 19px, target: 19px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
             offset: { x: 0px, y: 0px }
             snap: { grid: 1px }
+          style:
+            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+            font: { weight: { current: 700, target: 700 } }
           text:
             key: 'Boundary conditions'
             en: { current: 'Boundary conditions', target: 'Boundary conditions' }
             fr: { current: 'Conditions aux limites', target: 'Conditions aux limites' }
-          children:
-            - id: field.boundaryConditions-2
-              role: control
-              title: 'Boundary conditions'
-              css: { tag: label, class: label }
-              layout:
-                display: { current: block, target: block }
-                size:
-                  width: { current: 158px, target: 158px, rule: fixed }
-                  height: { current: 38px, target: 38px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 0px, y: 0px }
-                snap: { grid: 1px }
-              style:
-                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                font: { weight: { current: 700, target: 700 } }
-              text:
-                key: 'Boundary conditions'
-                en: { current: 'Boundary conditions', target: 'Boundary conditions' }
-                fr: { current: 'Conditions aux limites', target: 'Conditions aux limites' }
-        - id: field.toric
-          role: control
-          title: Toric
-          css: { tag: div, class: field }
-          layout:
-            display: { current: block, target: block }
-            size:
-              width: { current: 791px, target: 791px, rule: fixed }
-              height: { current: 19px, target: 19px, rule: fixed }
-          placement:
-            mode: absolute
-            anchor: { h: left, v: top }
-            offset: { x: 182px, y: 0px }
-            snap: { grid: 1px }
-          text:
-            key: Toric
-            en: { current: Toric, target: Toric }
-            fr: { current: Torique, target: Torique }
-          children:
-            - id: field.toricSwitch
-              role: control
-              title: 'switch is-info is-small is-rounded is-outlined'
-              css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-              layout:
-                display: { current: block, target: block }
-                size:
-                  width: { current: 13px, target: 13px, rule: fixed }
-                  height: { current: 13px, target: 13px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 0px, y: 0px }
-                snap: { grid: 1px }
-              style:
-                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                font: { size: { current: 13.3333px, target: 13.3333px } }
-    - id: field.fieldIsHorizontal-7
+    - id: field.fieldIsHorizontal-6
       role: control
       title: 'field is-horizontal'
       css: { tag: div, class: 'field is-horizontal' }
@@ -669,7 +616,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 330px }
+        offset: { x: 0px, y: 617px }
         snap: { grid: 1px }
       children:
         - id: field.formula
@@ -772,7 +719,7 @@ root:
                 background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
                 color: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }, radius: { current: 4px, target: 4px } }
-    - id: field.fieldIsHorizontal-8
+    - id: field.fieldIsHorizontal-7
       role: control
       title: 'field is-horizontal'
       css: { tag: div, class: 'field is-horizontal' }
@@ -785,7 +732,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 418px }
+        offset: { x: 0px, y: 704px }
         snap: { grid: 1px }
       children:
         - id: field.opacity

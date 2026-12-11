@@ -11,7 +11,7 @@ notes: >
 source:
   files:
     - web/src/jsMain/kotlin/com/centyllion/client/controller/model/GrainEditController.kt
-  measured_at: 2026-12-09
+  measured_at: 2026-12-11
   viewport: [1080, 900]
 
 root:
@@ -24,7 +24,7 @@ root:
     padding: { current: '0px 8px 8px', target: '0px 8px 8px' }
     size:
       width: { current: 719px, target: 719px, rule: fixed }
-      height: { current: 1091px, target: 1091px, rule: fixed }
+      height: { current: 1322px, target: 1322px, rule: fixed }
   style:
     background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
     border: { radius: { current: '0px 6px 6px', target: '0px 6px 6px' } }
@@ -273,7 +273,7 @@ root:
                 justify: { current: start, target: start }
                 margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
                 size:
-                  width: { current: 184px, target: 184px, rule: fixed }
+                  width: { current: 310px, target: 310px, rule: fixed }
                   height: { current: 40px, target: 40px, rule: fixed }
               placement:
                 mode: absolute
@@ -319,101 +319,6 @@ root:
                     background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                     color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
                     border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
-            - id: agent.fieldIsGrouped
-              role: control
-              title: 'field is-grouped'
-              css: { tag: div, class: 'field is-grouped' }
-              layout:
-                display: { current: flex, target: flex }
-                direction: { current: row, target: row }
-                justify: { current: start, target: start }
-                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
-                size:
-                  width: { current: 240px, target: 240px, rule: fixed }
-                  height: { current: 40px, target: 40px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 196px, y: 0px }
-                snap: { grid: 1px }
-              children:
-                - id: agent.size
-                  role: container
-                  title: Size
-                  css: { tag: div, class: control }
-                  layout:
-                    display: { current: block, target: block }
-                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
-                    size:
-                      width: { current: 37px, target: 37px, rule: fixed }
-                      height: { current: 40px, target: 40px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  text:
-                    key: Size
-                    en: { current: Size, target: Size }
-                    fr: { current: Taille, target: Taille }
-                  children:
-                    - id: agent.size-2
-                      role: control
-                      title: Size
-                      css: { tag: label, class: label }
-                      layout:
-                        display: { current: block, target: block }
-                        size:
-                          width: { current: 37px, target: 37px, rule: fill }
-                          height: { current: 19px, target: 19px, rule: fixed }
-                      placement:
-                        mode: absolute
-                        anchor: { h: left, v: top }
-                        offset: { x: 0px, y: 0px }
-                        snap: { grid: 1px }
-                      style:
-                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                        font: { weight: { current: 700, target: 700 } }
-                      text:
-                        key: Size
-                        en: { current: Size, target: Size }
-                        fr: { current: Taille, target: Taille }
-                - id: agent.sliderIsSmallIsCircle
-                  role: control
-                  title: 'slider is-small is-circle'
-                  css: { tag: input, class: 'slider is-small is-circle', type: range }
-                  layout:
-                    display: { current: block, target: block }
-                    margin: { current: '16px 0px', target: '16px 0px' }
-                    size:
-                      width: { current: 129px, target: 129px, rule: fixed }
-                      height: { current: 6px, target: 6px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 49px, y: 16px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(157, 150, 142)', target: 'rgb(157, 150, 142)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
-                - id: agent.02
-                  role: container
-                  title: 0.2
-                  css: { tag: div, class: control }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 25px, target: 25px, rule: fixed }
-                      height: { current: 40px, target: 40px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 190px, y: 0px }
-                    snap: { grid: 1px }
-                  text:
-                    key: 0.2
-                    en: { current: 0.2, target: 0.2 }
-                    fr: { current: 0.2, target: 0.2 }
             - id: agent.invisible
               role: control
               title: Invisible
@@ -421,12 +326,12 @@ root:
               layout:
                 display: { current: block, target: block }
                 size:
-                  width: { current: 118px, target: 118px, rule: fixed }
+                  width: { current: 244px, target: 244px, rule: fixed }
                   height: { current: 19px, target: 19px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 448px, y: 0px }
+                offset: { x: 322px, y: 0px }
                 snap: { grid: 1px }
               text:
                 key: Invisible
@@ -685,7 +590,7 @@ root:
                 key: Movement
                 en: { current: Movement, target: Movement }
                 fr: { current: 'Déplacement', target: 'Déplacement' }
-        - id: agent.fieldIsGrouped-2
+        - id: agent.fieldIsGrouped
           role: control
           title: 'field is-grouped'
           css: { tag: div, class: 'field is-grouped' }
@@ -749,7 +654,7 @@ root:
         padding: { current: 8px, target: 8px }
         size:
           width: { current: 703px, target: 703px, rule: fixed }
-          height: { current: 117px, target: 117px, rule: fixed }
+          height: { current: 171px, target: 171px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
@@ -782,187 +687,6 @@ root:
             key: 'Boundary conditions'
             en: { current: 'Boundary conditions', target: 'Boundary conditions' }
             fr: { current: 'Conditions aux limites', target: 'Conditions aux limites' }
-        - id: agent.fieldIsGrouped-3
-          role: control
-          title: 'field is-grouped'
-          css: { tag: div, class: 'field is-grouped' }
-          layout:
-            display: { current: flex, target: flex }
-            direction: { current: row, target: row }
-            justify: { current: start, target: start }
-            margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-            size:
-              width: { current: 687px, target: 687px, rule: fill }
-              height: { current: 31px, target: 31px, rule: fixed }
-          placement:
-            mode: absolute
-            anchor: { h: left, v: top }
-            offset: { x: 0px, y: 27px }
-            snap: { grid: 1px }
-          children:
-            - id: agent.left
-              role: control
-              title: Left
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-                size:
-                  width: { current: 67px, target: 67px, rule: fixed }
-                  height: { current: 19px, target: 19px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 0px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Left
-                en: { current: Left, target: Left }
-                fr: { current: Gauche, target: Gauche }
-              children:
-                - id: agent.leftSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
-            - id: agent.right
-              role: control
-              title: Right
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                size:
-                  width: { current: 76px, target: 76px, rule: fixed }
-                  height: { current: 31px, target: 31px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 67px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Right
-                en: { current: Right, target: Right }
-                fr: { current: Droite, target: Droite }
-              children:
-                - id: agent.rightSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
-        - id: agent.fieldIsGrouped-4
-          role: control
-          title: 'field is-grouped'
-          css: { tag: div, class: 'field is-grouped' }
-          layout:
-            display: { current: flex, target: flex }
-            direction: { current: row, target: row }
-            justify: { current: start, target: start }
-            size:
-              width: { current: 687px, target: 687px, rule: fill }
-              height: { current: 31px, target: 31px, rule: fixed }
-          placement:
-            mode: absolute
-            anchor: { h: left, v: top }
-            offset: { x: 0px, y: 70px }
-            snap: { grid: 1px }
-          children:
-            - id: agent.top
-              role: control
-              title: Top
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-                size:
-                  width: { current: 64px, target: 64px, rule: fixed }
-                  height: { current: 19px, target: 19px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 0px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Top
-                en: { current: Top, target: Top }
-                fr: { current: Haut, target: Haut }
-              children:
-                - id: agent.topSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
-            - id: agent.bottom
-              role: control
-              title: Bottom
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                size:
-                  width: { current: 88px, target: 88px, rule: fixed }
-                  height: { current: 31px, target: 31px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 65px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Bottom
-                en: { current: Bottom, target: Bottom }
-                fr: { current: Bas, target: Bas }
-              children:
-                - id: agent.bottomSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
     - id: agent.columnsIsMultiline
       role: container
       title: 'columns is-multiline'
@@ -974,11 +698,11 @@ root:
         margin: { current: '-8px -8px 16px', target: '-8px -8px 16px' }
         size:
           width: { current: 719px, target: 719px, rule: fill }
-          height: { current: 335px, target: 335px, rule: fixed }
+          height: { current: 512px, target: 512px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: -8px, y: 493px }
+        offset: { x: -8px, y: 547px }
         snap: { grid: 1px }
       children:
         - id: agent.productions
@@ -990,7 +714,7 @@ root:
             padding: { current: 8px, target: 8px }
             size:
               width: { current: 719px, target: 719px, rule: fill }
-              height: { current: 112px, target: 112px, rule: fixed }
+              height: { current: 171px, target: 171px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
@@ -1032,7 +756,7 @@ root:
                 padding: { current: 8px, target: 8px }
                 size:
                   width: { current: 240px, target: 240px, rule: fixed }
-                  height: { current: 56px, target: 56px, rule: fixed }
+                  height: { current: 115px, target: 115px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
@@ -1061,6 +785,25 @@ root:
                   style:
                     color: { current: 'rgb(157, 150, 142)', target: 'rgb(157, 150, 142)' }
                     font: { size: { current: 13.3333px, target: 13.3333px } }
+                - id: agent.000Input
+                  role: control
+                  title: 'input is-rounded'
+                  css: { tag: input, class: 'input is-rounded', type: text }
+                  layout:
+                    display: { current: block, target: block }
+                    padding: { current: '7px 17px', target: '7px 17px' }
+                    size:
+                      width: { current: 224px, target: 224px, rule: fill }
+                      height: { current: 40px, target: 40px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 40px }
+                    snap: { grid: 1px }
+                  style:
+                    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
         - id: agent.influences
           role: container
           title: Influences
@@ -1070,11 +813,11 @@ root:
             padding: { current: 8px, target: 8px }
             size:
               width: { current: 719px, target: 719px, rule: fill }
-              height: { current: 112px, target: 112px, rule: fixed }
+              height: { current: 171px, target: 171px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 0px, y: 112px }
+            offset: { x: 0px, y: 171px }
             snap: { grid: 1px }
           text:
             key: Influences
@@ -1112,7 +855,7 @@ root:
                 padding: { current: 8px, target: 8px }
                 size:
                   width: { current: 240px, target: 240px, rule: fixed }
-                  height: { current: 56px, target: 56px, rule: fixed }
+                  height: { current: 115px, target: 115px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
@@ -1141,6 +884,25 @@ root:
                   style:
                     color: { current: 'rgb(157, 150, 142)', target: 'rgb(157, 150, 142)' }
                     font: { size: { current: 13.3333px, target: 13.3333px } }
+                - id: agent.010Input
+                  role: control
+                  title: 'input is-rounded'
+                  css: { tag: input, class: 'input is-rounded', type: text }
+                  layout:
+                    display: { current: block, target: block }
+                    padding: { current: '7px 17px', target: '7px 17px' }
+                    size:
+                      width: { current: 224px, target: 224px, rule: fill }
+                      height: { current: 40px, target: 40px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 40px }
+                    snap: { grid: 1px }
+                  style:
+                    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
         - id: agent.permeability
           role: container
           title: Permeability
@@ -1150,11 +912,11 @@ root:
             padding: { current: 8px, target: 8px }
             size:
               width: { current: 719px, target: 719px, rule: fill }
-              height: { current: 112px, target: 112px, rule: fixed }
+              height: { current: 171px, target: 171px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 0px, y: 224px }
+            offset: { x: 0px, y: 342px }
             snap: { grid: 1px }
           text:
             key: Permeability
@@ -1192,7 +954,7 @@ root:
                 padding: { current: 8px, target: 8px }
                 size:
                   width: { current: 240px, target: 240px, rule: fixed }
-                  height: { current: 56px, target: 56px, rule: fixed }
+                  height: { current: 115px, target: 115px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
@@ -1221,6 +983,25 @@ root:
                   style:
                     color: { current: 'rgb(157, 150, 142)', target: 'rgb(157, 150, 142)' }
                     font: { size: { current: 13.3333px, target: 13.3333px } }
+                - id: agent.100Input
+                  role: control
+                  title: 'input is-rounded'
+                  css: { tag: input, class: 'input is-rounded', type: text }
+                  layout:
+                    display: { current: block, target: block }
+                    padding: { current: '7px 17px', target: '7px 17px' }
+                    size:
+                      width: { current: 224px, target: 224px, rule: fill }
+                      height: { current: 40px, target: 40px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 40px }
+                    snap: { grid: 1px }
+                  style:
+                    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
     - id: agent.properties
       role: control
       title: Properties
@@ -1234,7 +1015,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 879px }
+        offset: { x: 0px, y: 1110px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -1258,7 +1039,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 917px }
+        offset: { x: 8px, y: 1148px }
         snap: { grid: 1px }
       children:
         - id: agent.levelLeft
@@ -1415,7 +1196,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 977px }
+        offset: { x: 0px, y: 1208px }
         snap: { grid: 1px }
       style:
         background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
@@ -1438,7 +1219,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 1007px }
+        offset: { x: 0px, y: 1238px }
         snap: { grid: 1px }
       text:
         key: 'Properties of an agent: age is built in (identifier 0) and gives the birth age of the agents of this type; the other properties take identifiers 1 to n in their declaration order. A name starts with a letter or _, then letters, digits or _; a name has one single type in the whole model.'

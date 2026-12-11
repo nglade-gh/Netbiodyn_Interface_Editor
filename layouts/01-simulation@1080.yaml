@@ -11,7 +11,7 @@ notes: >
 source:
   files:
     - web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulatorViewController.kt
-  measured_at: 2026-12-09
+  measured_at: 2026-12-11
   viewport: [1080, 900]
 
 root:
@@ -27,7 +27,7 @@ root:
     margin: { current: '-8px', target: '-8px' }
     size:
       width: { current: 1017px, target: 1017px, rule: fixed }
-      height: { current: 1278px, target: 1278px, rule: fixed }
+      height: { current: 1253px, target: 1253px, rule: fixed }
   children:
     - id: simulation.level
       role: widget
@@ -72,7 +72,7 @@ root:
             - id: simulation.netbiodyn-2
               role: control
               title: NetBioDyn
-              css: { tag: label, class: 'label is-large level-item tutorial-target' }
+              css: { tag: label, class: 'label is-large level-item' }
               layout:
                 display: { current: flex, target: flex }
                 direction: { current: row, target: row }
@@ -88,7 +88,6 @@ root:
                 snap: { grid: 1px }
               style:
                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                border: { radius: { current: 4px, target: 4px } }
                 font: { size: { current: 24px, target: 24px }, weight: { current: 700, target: 700 } }
               text:
                 key: NetBioDyn
@@ -329,7 +328,7 @@ root:
         padding: { current: 8px, target: 8px }
         size:
           width: { current: 1017px, target: 1017px, rule: fill }
-          height: { current: 1222px, target: 1222px, rule: fixed }
+          height: { current: 1197px, target: 1197px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
@@ -403,7 +402,7 @@ root:
             margin: { current: '-8px', target: '-8px' }
             size:
               width: { current: 1001px, target: 1001px, rule: fill }
-              height: { current: 1154px, target: 1154px, rule: fixed }
+              height: { current: 1129px, target: 1129px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
@@ -3031,7 +3030,7 @@ root:
                 margin: { current: '-8px -8px 16px', target: '-8px -8px 16px' }
                 size:
                   width: { current: 501px, target: 501px, rule: fixed }
-                  height: { current: 926px, target: 926px, rule: fixed }
+                  height: { current: 1039px, target: 1039px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
@@ -3047,40 +3046,41 @@ root:
                     padding: { current: 8px, target: 8px }
                     size:
                       width: { current: 501px, target: 501px, rule: fill }
-                      height: { current: 120px, target: 120px, rule: fixed }
+                      height: { current: 139px, target: 139px, rule: fixed }
                   placement:
                     mode: absolute
                     anchor: { h: left, v: top }
                     offset: { x: 0px, y: 0px }
                     snap: { grid: 1px }
                   children:
-                    - id: simulation.level-2
+                    - id: simulation.levelLeft
                       role: widget
-                      title: level
-                      css: { tag: div, class: level }
+                      title: level-left
+                      css: { tag: div, class: level-left }
                       layout:
                         display: { current: flex, target: flex }
                         direction: { current: row, target: row }
                         align: { current: center, target: center }
-                        justify: { current: space-between, target: space-between }
-                        margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                        justify: { current: start, target: start }
                         size:
-                          width: { current: 485px, target: 485px, rule: fill }
-                          height: { current: 40px, target: 40px, rule: fixed }
+                          width: { current: 553px, target: 553px, rule: fixed }
+                          height: { current: 52px, target: 52px, rule: fixed }
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
                         offset: { x: 0px, y: 0px }
                         snap: { grid: 1px }
                       children:
-                        - id: simulation.fieldHasAddons-2
+                        - id: simulation.fieldHasAddonsLevelItem
                           role: control
-                          title: 'field has-addons'
-                          css: { tag: div, class: 'field has-addons' }
+                          title: 'field has-addons level-item'
+                          css: { tag: div, class: 'field has-addons level-item' }
                           layout:
                             display: { current: flex, target: flex }
                             direction: { current: row, target: row }
+                            align: { current: center, target: center }
                             justify: { current: start, target: start }
+                            margin: { current: '0px 12px 12px 0px', target: '0px 12px 12px 0px' }
                             size:
                               width: { current: 236px, target: 236px, rule: fixed }
                               height: { current: 40px, target: 40px, rule: fixed }
@@ -3190,7 +3190,10 @@ root:
                           title: 0
                           css: { tag: button, class: 'button is-rounded is-success centy-tooltip', type: submit }
                           layout:
-                            display: { current: block, target: block }
+                            display: { current: flex, target: flex }
+                            direction: { current: row, target: row }
+                            align: { current: center, target: center }
+                            justify: { current: center, target: center }
                             padding: { current: '7px 20px', target: '7px 20px' }
                             size:
                               width: { current: 52px, target: 52px, rule: fixed }
@@ -3198,7 +3201,7 @@ root:
                           placement:
                             mode: absolute
                             anchor: { h: left, v: top }
-                            offset: { x: 236px, y: 0px }
+                            offset: { x: 263px, y: 6px }
                             snap: { grid: 1px }
                           style:
                             background: { current: 'rgb(63, 222, 119)', target: 'rgb(63, 222, 119)' }
@@ -3208,21 +3211,23 @@ root:
                             key: 0
                             en: { current: 0, target: 0 }
                             fr: { current: 0, target: 0 }
-                        - id: simulation.fieldIsGrouped-2
+                        - id: simulation.fieldIsGroupedLevelItem
                           role: control
-                          title: 'field is-grouped'
-                          css: { tag: div, class: 'field is-grouped' }
+                          title: 'field is-grouped level-item'
+                          css: { tag: div, class: 'field is-grouped level-item' }
                           layout:
                             display: { current: flex, target: flex }
                             direction: { current: row, target: row }
+                            align: { current: center, target: center }
                             justify: { current: start, target: start }
+                            margin: { current: '0px 0px 0px 22.4px', target: '0px 0px 0px 22.4px' }
                             size:
                               width: { current: 204px, target: 204px, rule: fixed }
                               height: { current: 40px, target: 40px, rule: fixed }
                           placement:
                             mode: absolute
                             anchor: { h: left, v: top }
-                            offset: { x: 288px, y: 0px }
+                            offset: { x: 349px, y: 6px }
                             snap: { grid: 1px }
                           children:
                             - id: simulation.sliderIsInfoIsCircle
@@ -3266,7 +3271,7 @@ root:
                                 key: '50 fps'
                                 en: { current: '50 fps', target: '50 fps' }
                                 fr: { current: '50 fps', target: '50 fps' }
-                    - id: simulation.level-3
+                    - id: simulation.level-2
                       role: widget
                       title: level
                       css: { tag: div, class: level }
@@ -3277,29 +3282,36 @@ root:
                         justify: { current: space-between, target: space-between }
                         size:
                           width: { current: 485px, target: 485px, rule: fill }
-                          height: { current: 40px, target: 40px, rule: fixed }
+                          height: { current: 47px, target: 47px, rule: fixed }
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 0px, y: 64px }
+                        offset: { x: 0px, y: 76px }
                         snap: { grid: 1px }
                       children:
-                        - id: simulation.fieldIsGrouped-3
+                        - id: simulation.fieldIsGroupedLevelItem-2
                           role: control
-                          title: 'field is-grouped'
-                          css: { tag: div, class: 'field is-grouped' }
+                          title: 'field is-grouped level-item'
+                          css: { tag: div, class: 'field is-grouped level-item' }
                           layout:
                             display: { current: flex, target: flex }
                             direction: { current: row, target: row }
+                            gap: { current: 8px, target: 8px }
+                            align: { current: center, target: center }
                             justify: { current: start, target: start }
+                            padding: { current: '2.4px 9.6px', target: '2.4px 9.6px' }
+                            margin: { current: '0px 12px 0px 16px', target: '0px 12px 0px 16px' }
                             size:
-                              width: { current: 217px, target: 217px, rule: fixed }
-                              height: { current: 40px, target: 40px, rule: fixed }
+                              width: { current: 246px, target: 246px, rule: fixed }
+                              height: { current: 47px, target: 47px, rule: fixed }
                           placement:
                             mode: absolute
                             anchor: { h: left, v: top }
-                            offset: { x: 40px, y: 0px }
+                            offset: { x: 16px, y: 0px }
                             snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgba(0, 0, 0, 0.03)', target: 'rgba(0, 0, 0, 0.03)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(181, 181, 181)', target: 'rgb(181, 181, 181)' }, radius: { current: 4px, target: 4px } }
                           children:
                             - id: simulation.saturation
                               role: container
@@ -3310,11 +3322,11 @@ root:
                                 margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
                                 size:
                                   width: { current: 83px, target: 83px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
+                                  height: { current: 19px, target: 19px, rule: fixed }
                               placement:
                                 mode: absolute
                                 anchor: { h: left, v: top }
-                                offset: { x: 0px, y: 0px }
+                                offset: { x: 1px, y: 12px }
                                 snap: { grid: 1px }
                               text:
                                 key: Saturation
@@ -3333,13 +3345,13 @@ root:
                               placement:
                                 mode: absolute
                                 anchor: { h: left, v: top }
-                                offset: { x: 95px, y: 0px }
+                                offset: { x: 104px, y: 1px }
                                 snap: { grid: 1px }
                               style:
                                 background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
                                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-                        - id: simulation.fieldIsGroupedLevelItem
+                        - id: simulation.fieldIsGroupedLevelItem-3
                           role: control
                           title: 'field is-grouped level-item'
                           css: { tag: div, class: 'field is-grouped level-item' }
@@ -3354,7 +3366,7 @@ root:
                           placement:
                             mode: absolute
                             anchor: { h: left, v: top }
-                            offset: { x: 377px, y: 0px }
+                            offset: { x: 377px, y: 3px }
                             snap: { grid: 1px }
                           children:
                             - id: simulation.buttonIsRoundedCentyTooltip
@@ -3395,320 +3407,51 @@ root:
                                 background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
                                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-                - id: simulation.journal1
+                - id: simulation.fill
                   role: container
-                  title: 'Journal (1)'
-                  css: { tag: div, class: 'column is-full', labelTag: label, labelClass: 'label journal-title' }
+                  title: 'Fill ?'
+                  css: { tag: div, class: 'column is-full', labelTag: label, labelClass: 'label is-size-7' }
                   layout:
                     display: { current: block, target: block }
                     padding: { current: 8px, target: 8px }
                     size:
                       width: { current: 501px, target: 501px, rule: fill }
-                      height: { current: 806px, target: 806px, rule: fixed }
+                      height: { current: 901px, target: 901px, rule: fixed }
                   placement:
                     mode: absolute
                     anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 120px }
+                    offset: { x: 0px, y: 139px }
                     snap: { grid: 1px }
                   text:
-                    key: 'Journal (1)'
-                    en: { current: 'Journal (1)', target: 'Journal (1)' }
-                    fr: { current: 'Journal (1)', target: 'Journal (1)' }
+                    key: 'Fill ?'
+                    en: { current: 'Fill ?', target: 'Fill ?' }
+                    fr: { current: 'Remplir ?', target: 'Remplir ?' }
                   children:
-                    - id: simulation.level-4
-                      role: widget
-                      title: level
-                      css: { tag: div, class: level }
+                    - id: simulation.fieldHasAddons-2
+                      role: control
+                      title: 'field has-addons'
+                      css: { tag: div, class: 'field has-addons' }
                       layout:
                         display: { current: flex, target: flex }
                         direction: { current: row, target: row }
-                        align: { current: center, target: center }
-                        justify: { current: space-between, target: space-between }
+                        wrap: { current: wrap, target: wrap }
+                        justify: { current: start, target: start }
+                        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
                         size:
-                          width: { current: 485px, target: 485px, rule: fill }
-                          height: { current: 52px, target: 52px, rule: fixed }
+                          width: { current: 162px, target: 162px, rule: fixed }
+                          height: { current: 120px, target: 120px, rule: fixed }
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 0px, y: 600px }
+                        offset: { x: 10px, y: 528px }
                         snap: { grid: 1px }
                       children:
-                        - id: simulation.fill
-                          role: container
-                          title: 'Fill ?'
-                          css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
-                          layout:
-                            display: { current: flex, target: flex }
-                            direction: { current: row, target: row }
-                            align: { current: center, target: center }
-                            justify: { current: center, target: center }
-                            size:
-                              width: { current: 390px, target: 390px, rule: fixed }
-                              height: { current: 52px, target: 52px, rule: fixed }
-                          placement:
-                            mode: absolute
-                            anchor: { h: left, v: top }
-                            offset: { x: 0px, y: 0px }
-                            snap: { grid: 1px }
-                          text:
-                            key: 'Fill ?'
-                            en: { current: 'Fill ?', target: 'Fill ?' }
-                            fr: { current: 'Remplir ?', target: 'Remplir ?' }
-                          children:
-                            - id: simulation.fieldHasAddons-3
-                              role: control
-                              title: 'field has-addons'
-                              css: { tag: div, class: 'field has-addons' }
-                              layout:
-                                display: { current: flex, target: flex }
-                                direction: { current: row, target: row }
-                                justify: { current: start, target: start }
-                                margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-                                size:
-                                  width: { current: 330px, target: 330px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 0px, y: 0px }
-                                snap: { grid: 1px }
-                              children:
-                                - id: simulation.buttonIsRoundedIsPrimary
-                                  role: control
-                                  title: 'button is-rounded is-primary'
-                                  css: { tag: button, class: 'button is-rounded is-primary', type: submit }
-                                  layout:
-                                    display: { current: block, target: block }
-                                    padding: { current: '7px 20px', target: '7px 20px' }
-                                    size:
-                                      width: { current: 48px, target: 48px, rule: fixed }
-                                      height: { current: 40px, target: 40px, rule: fixed }
-                                  placement:
-                                    mode: absolute
-                                    anchor: { h: left, v: top }
-                                    offset: { x: 0px, y: 0px }
-                                    snap: { grid: 1px }
-                                  style:
-                                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
-                                - id: simulation.buttonIsRoundedIsOutlinedIsPrimary
-                                  role: control
-                                  title: 'button is-rounded is-outlined is-primary'
-                                  css: { tag: button, class: 'button is-rounded is-outlined is-primary', type: submit }
-                                  layout:
-                                    display: { current: block, target: block }
-                                    padding: { current: '7px 20px', target: '7px 20px' }
-                                    size:
-                                      width: { current: 48px, target: 48px, rule: fixed }
-                                      height: { current: 40px, target: 40px, rule: fixed }
-                                  placement:
-                                    mode: absolute
-                                    anchor: { h: left, v: top }
-                                    offset: { x: 47px, y: 0px }
-                                    snap: { grid: 1px }
-                                  style:
-                                    color: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' } }
-                                - id: simulation.buttonIsRoundedIsPrimary-2
-                                  role: control
-                                  title: 'button is-rounded is-primary'
-                                  css: { tag: button, class: 'button is-rounded is-primary', type: submit }
-                                  layout:
-                                    display: { current: block, target: block }
-                                    padding: { current: '7px 20px', target: '7px 20px' }
-                                    size:
-                                      width: { current: 48px, target: 48px, rule: fixed }
-                                      height: { current: 40px, target: 40px, rule: fixed }
-                                  placement:
-                                    mode: absolute
-                                    anchor: { h: left, v: top }
-                                    offset: { x: 94px, y: 0px }
-                                    snap: { grid: 1px }
-                                  style:
-                                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                                - id: simulation.buttonIsRoundedIsPrimary-3
-                                  role: control
-                                  title: 'button is-rounded is-primary'
-                                  css: { tag: button, class: 'button is-rounded is-primary', type: submit }
-                                  layout:
-                                    display: { current: block, target: block }
-                                    padding: { current: '7px 20px', target: '7px 20px' }
-                                    size:
-                                      width: { current: 48px, target: 48px, rule: fixed }
-                                      height: { current: 40px, target: 40px, rule: fixed }
-                                  placement:
-                                    mode: absolute
-                                    anchor: { h: left, v: top }
-                                    offset: { x: 141px, y: 0px }
-                                    snap: { grid: 1px }
-                                  style:
-                                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                                - id: simulation.buttonIsRoundedIsPrimary-4
-                                  role: control
-                                  title: 'button is-rounded is-primary'
-                                  css: { tag: button, class: 'button is-rounded is-primary', type: submit }
-                                  layout:
-                                    display: { current: block, target: block }
-                                    padding: { current: '7px 20px', target: '7px 20px' }
-                                    size:
-                                      width: { current: 48px, target: 48px, rule: fixed }
-                                      height: { current: 40px, target: 40px, rule: fixed }
-                                  placement:
-                                    mode: absolute
-                                    anchor: { h: left, v: top }
-                                    offset: { x: 188px, y: 0px }
-                                    snap: { grid: 1px }
-                                  style:
-                                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                                - id: simulation.buttonIsRoundedIsPrimary-5
-                                  role: control
-                                  title: 'button is-rounded is-primary'
-                                  css: { tag: button, class: 'button is-rounded is-primary', type: submit }
-                                  layout:
-                                    display: { current: block, target: block }
-                                    padding: { current: '7px 20px', target: '7px 20px' }
-                                    size:
-                                      width: { current: 48px, target: 48px, rule: fixed }
-                                      height: { current: 40px, target: 40px, rule: fixed }
-                                  placement:
-                                    mode: absolute
-                                    anchor: { h: left, v: top }
-                                    offset: { x: 235px, y: 0px }
-                                    snap: { grid: 1px }
-                                  style:
-                                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                                - id: simulation.buttonIsRoundedIsPrimary-6
-                                  role: control
-                                  title: 'button is-rounded is-primary'
-                                  css: { tag: button, class: 'button is-rounded is-primary', type: submit }
-                                  layout:
-                                    display: { current: block, target: block }
-                                    padding: { current: '7px 20px', target: '7px 20px' }
-                                    size:
-                                      width: { current: 48px, target: 48px, rule: fixed }
-                                      height: { current: 40px, target: 40px, rule: fixed }
-                                  placement:
-                                    mode: absolute
-                                    anchor: { h: left, v: top }
-                                    offset: { x: 282px, y: 0px }
-                                    snap: { grid: 1px }
-                                  style:
-                                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
-                            - id: simulation.fillSwitch
-                              role: control
-                              title: 'switch is-success is-small is-rounded'
-                              css: { tag: input, class: 'switch is-success is-small is-rounded', type: checkbox }
-                              layout:
-                                display: { current: block, target: block }
-                                size:
-                                  width: { current: 13px, target: 13px, rule: fixed }
-                                  height: { current: 13px, target: 13px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 346px, y: 16px }
-                                snap: { grid: 1px }
-                              style:
-                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                                font: { size: { current: 13.3333px, target: 13.3333px } }
-                        - id: simulation.fine
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-4
                           role: control
-                          title: Fine
-                          css: { tag: button, class: 'button is-rounded', type: submit }
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
                           layout:
                             display: { current: block, target: block }
-                            padding: { current: '7px 20px', target: '7px 20px' }
-                            size:
-                              width: { current: 93px, target: 93px, rule: fixed }
-                              height: { current: 40px, target: 40px, rule: fixed }
-                          placement:
-                            mode: absolute
-                            anchor: { h: left, v: top }
-                            offset: { x: 390px, y: 6px }
-                            snap: { grid: 1px }
-                          style:
-                            background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-                          text:
-                            key: Fine
-                            en: { current: Fine, target: Fine }
-                            fr: { current: Fin, target: Fin }
-                        - id: simulation.fieldHasAddons-4
-                          role: control
-                          title: 'field has-addons'
-                          css: { tag: div, class: 'field has-addons' }
-                          layout:
-                            display: { current: flex, target: flex }
-                            direction: { current: row, target: row }
-                            justify: { current: start, target: start }
-                            size:
-                              width: { current: 145px, target: 145px, rule: fixed }
-                              height: { current: 40px, target: 40px, rule: fixed }
-                          placement:
-                            mode: absolute
-                            anchor: { h: left, v: top }
-                            offset: { x: 484px, y: 6px }
-                            snap: { grid: 1px }
-                          children:
-                            - id: simulation.inputIsRounded
-                              role: control
-                              title: 'input is-rounded'
-                              css: { tag: input, class: 'input is-rounded', type: text }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 17px', target: '7px 17px' }
-                                size:
-                                  width: { current: 98px, target: 98px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 0px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
-                                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
-                            - id: simulation.buttonIsRoundedIsPrimary-7
-                              role: control
-                              title: 'button is-rounded is-primary'
-                              css: { tag: button, class: 'button is-rounded is-primary', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 48px, target: 48px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 97px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
-                        - id: simulation.buttonIsRoundedIsDanger
-                          role: control
-                          title: 'button is-rounded is-danger'
-                          css: { tag: button, class: 'button is-rounded is-danger', type: submit }
-                          layout:
-                            display: { current: flex, target: flex }
-                            direction: { current: row, target: row }
-                            align: { current: center, target: center }
-                            justify: { current: center, target: center }
                             padding: { current: '7px 20px', target: '7px 20px' }
                             size:
                               width: { current: 48px, target: 48px, rule: fixed }
@@ -3716,317 +3459,593 @@ root:
                           placement:
                             mode: absolute
                             anchor: { h: left, v: top }
-                            offset: { x: 629px, y: 6px }
+                            offset: { x: 0px, y: 0px }
                             snap: { grid: 1px }
                           style:
-                            background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
                             color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
-                    - id: simulation.level-5
-                      role: widget
-                      title: level
-                      css: { tag: div, class: level }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
+                        - id: simulation.buttonIsRoundedIsOutlinedIsPrimary
+                          role: control
+                          title: 'button is-rounded is-outlined is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-outlined is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 47px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            color: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' } }
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-5
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 94px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-6
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 40px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-7
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 47px, y: 40px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-8
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 94px, y: 40px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-9
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 80px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
+                    - id: simulation.fillSwitch
+                      role: control
+                      title: 'switch is-success is-small is-rounded'
+                      css: { tag: input, class: 'switch is-success is-small is-rounded', type: checkbox }
                       layout:
-                        display: { current: flex, target: flex }
-                        direction: { current: row, target: row }
-                        align: { current: center, target: center }
-                        justify: { current: space-between, target: space-between }
-                        margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+                        display: { current: block, target: block }
                         size:
-                          width: { current: 485px, target: 485px, rule: fill }
+                          width: { current: 13px, target: 13px, rule: fixed }
+                          height: { current: 13px, target: 13px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 188px, y: 545px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                        font: { size: { current: 13.3333px, target: 13.3333px } }
+                    - id: simulation.fine
+                      role: control
+                      title: Fine
+                      css: { tag: button, class: 'button is-rounded', type: submit }
+                      layout:
+                        display: { current: block, target: block }
+                        padding: { current: '7px 20px', target: '7px 20px' }
+                        size:
+                          width: { current: 93px, target: 93px, rule: fixed }
                           height: { current: 40px, target: 40px, rule: fixed }
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 0px, y: 652px }
+                        offset: { x: 238px, y: 528px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+                      text:
+                        key: Fine
+                        en: { current: Fine, target: Fine }
+                        fr: { current: Fin, target: Fin }
+                    - id: simulation.fieldHasAddons-3
+                      role: control
+                      title: 'field has-addons'
+                      css: { tag: div, class: 'field has-addons' }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        wrap: { current: wrap, target: wrap }
+                        justify: { current: start, target: start }
+                        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+                        size:
+                          width: { current: 82px, target: 82px, rule: fixed }
+                          height: { current: 120px, target: 120px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 338px, y: 528px }
                         snap: { grid: 1px }
                       children:
-                        - id: simulation.fieldHasAddons-5
+                        - id: simulation.inputIsRounded
                           role: control
-                          title: 'field has-addons'
-                          css: { tag: div, class: 'field has-addons' }
+                          title: 'input is-rounded'
+                          css: { tag: input, class: 'input is-rounded', type: text }
                           layout:
-                            display: { current: flex, target: flex }
-                            direction: { current: row, target: row }
-                            justify: { current: start, target: start }
+                            display: { current: block, target: block }
+                            padding: { current: '7px 17px', target: '7px 17px' }
                             size:
-                              width: { current: 829px, target: 829px, rule: fixed }
+                              width: { current: 83px, target: 83px, rule: fill }
                               height: { current: 40px, target: 40px, rule: fixed }
                           placement:
                             mode: absolute
                             anchor: { h: left, v: top }
                             offset: { x: 0px, y: 0px }
                             snap: { grid: 1px }
-                          children:
-                            - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-4
-                              role: control
-                              title: 'button is-rounded is-primary centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 102px, target: 102px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 0px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
-                            - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-5
-                              role: control
-                              title: 'button is-rounded is-primary centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 89px, target: 89px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 101px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-6
-                              role: control
-                              title: 'button is-rounded is-primary centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 104px, target: 104px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 188px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsInfoCentyTooltip
-                              role: control
-                              title: 'button is-rounded is-info centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 115px, target: 115px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 292px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsInfoCentyTooltip-2
-                              role: control
-                              title: 'button is-rounded is-info centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 48px, target: 48px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 406px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsDangerCentyToolti
-                              role: control
-                              title: 'button is-rounded is-danger centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-danger centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 106px, target: 106px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 453px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsInfoCentyTooltip-3
-                              role: control
-                              title: 'button is-rounded is-info centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 48px, target: 48px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 557px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsInfoCentyTooltip-4
-                              role: control
-                              title: 'button is-rounded is-info centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 48px, target: 48px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 604px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsInfoCentyTooltip-5
-                              role: control
-                              title: 'button is-rounded is-info centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 48px, target: 48px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 651px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
-                                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
-                            - id: simulation.buttonIsRoundedIsWarningCentyToolt-2
-                              role: control
-                              title: 'button is-rounded is-warning centy-tooltip'
-                              css: { tag: button, class: 'button is-rounded is-warning centy-tooltip', type: submit }
-                              layout:
-                                display: { current: block, target: block }
-                                padding: { current: '7px 20px', target: '7px 20px' }
-                                size:
-                                  width: { current: 131px, target: 131px, rule: fixed }
-                                  height: { current: 40px, target: 40px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 698px, y: 0px }
-                                snap: { grid: 1px }
-                              style:
-                                background: { current: 'rgb(255, 221, 87)', target: 'rgb(255, 221, 87)' }
-                                color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
-                                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
-                        - id: simulation.toric
-                          role: container
-                          title: 'Toric ?'
-                          css: { tag: div, class: level-item, labelTag: label, labelClass: 'label is-size-7' }
+                          style:
+                            background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                            color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
+                        - id: simulation.buttonIsRoundedIsPrimary
+                          role: control
+                          title: 'button is-rounded is-primary'
+                          css: { tag: button, class: 'button is-rounded is-primary', type: submit }
                           layout:
-                            display: { current: flex, target: flex }
-                            direction: { current: row, target: row }
-                            align: { current: center, target: center }
-                            justify: { current: center, target: center }
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
                             size:
-                              width: { current: 154px, target: 154px, rule: fixed }
-                              height: { current: 37px, target: 37px, rule: fixed }
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
                           placement:
                             mode: absolute
                             anchor: { h: left, v: top }
-                            offset: { x: 829px, y: 1px }
+                            offset: { x: 0px, y: 60px }
                             snap: { grid: 1px }
-                          text:
-                            key: 'Toric ?'
-                            en: { current: 'Toric ?', target: 'Toric ?' }
-                            fr: { current: 'Torique ?', target: 'Torique ?' }
-                          children:
-                            - id: simulation.toricSwitch
-                              role: control
-                              title: 'switch is-info is-small is-rounded'
-                              css: { tag: input, class: 'switch is-info is-small is-rounded', type: checkbox }
-                              layout:
-                                display: { current: block, target: block }
-                                size:
-                                  width: { current: 13px, target: 13px, rule: fixed }
-                                  height: { current: 13px, target: 13px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 16px, y: 19px }
-                                snap: { grid: 1px }
-                              style:
-                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                                font: { size: { current: 13.3333px, target: 13.3333px } }
-                            - id: simulation.overwrite
-                              role: control
-                              title: 'Overwrite ?'
-                              css: { tag: label, class: 'label is-size-7' }
-                              layout:
-                                display: { current: block, target: block }
-                                margin: { current: '0px 0px 2.4px', target: '0px 0px 2.4px' }
-                                size:
-                                  width: { current: 78px, target: 78px, rule: fixed }
-                                  height: { current: 14px, target: 14px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 76px, y: 2px }
-                                snap: { grid: 1px }
-                              style:
-                                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                                font: { size: { current: 12px, target: 12px }, weight: { current: 700, target: 700 } }
-                              text:
-                                key: 'Overwrite ?'
-                                en: { current: 'Overwrite ?', target: 'Overwrite ?' }
-                                fr: { current: 'Écraser ?', target: 'Écraser ?' }
-                            - id: simulation.toricSwitch-2
-                              role: control
-                              title: 'switch is-warning is-small is-rounded'
-                              css: { tag: input, class: 'switch is-warning is-small is-rounded', type: checkbox }
-                              layout:
-                                display: { current: block, target: block }
-                                size:
-                                  width: { current: 13px, target: 13px, rule: fixed }
-                                  height: { current: 13px, target: 13px, rule: fixed }
-                              placement:
-                                mode: absolute
-                                anchor: { h: left, v: top }
-                                offset: { x: 93px, y: 19px }
-                                snap: { grid: 1px }
-                              style:
-                                color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                                font: { size: { current: 13.3333px, target: 13.3333px } }
-                    - id: simulation.journal1Button
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
+                    - id: simulation.fillButton
+                      role: control
+                      title: 'button is-rounded is-danger'
+                      css: { tag: button, class: 'button is-rounded is-danger', type: submit }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        align: { current: center, target: center }
+                        justify: { current: center, target: center }
+                        padding: { current: '7px 20px', target: '7px 20px' }
+                        size:
+                          width: { current: 48px, target: 48px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 427px, y: 528px }
+                        snap: { grid: 1px }
+                      style:
+                        background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
+                        color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                    - id: simulation.fieldHasAddons-4
+                      role: control
+                      title: 'field has-addons'
+                      css: { tag: div, class: 'field has-addons' }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        wrap: { current: wrap, target: wrap }
+                        justify: { current: start, target: start }
+                        size:
+                          width: { current: 453px, target: 453px, rule: fixed }
+                          height: { current: 40px, target: 40px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 10px, y: 660px }
+                        snap: { grid: 1px }
+                      children:
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-10
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 102px, target: 102px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-11
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 89px, target: 89px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 101px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsPrimaryCentyToolt-12
+                          role: control
+                          title: 'button is-rounded is-primary centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 104px, target: 104px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 188px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsInfoCentyTooltip
+                          role: control
+                          title: 'button is-rounded is-info centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 115px, target: 115px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 292px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsInfoCentyTooltip-2
+                          role: control
+                          title: 'button is-rounded is-info centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 406px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
+                    - id: simulation.fieldHasAddons-5
+                      role: control
+                      title: 'field has-addons'
+                      css: { tag: div, class: 'field has-addons' }
+                      layout:
+                        display: { current: flex, target: flex }
+                        direction: { current: row, target: row }
+                        wrap: { current: wrap, target: wrap }
+                        justify: { current: start, target: start }
+                        margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
+                        size:
+                          width: { current: 208px, target: 208px, rule: fixed }
+                          height: { current: 80px, target: 80px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 10px, y: 700px }
+                        snap: { grid: 1px }
+                      children:
+                        - id: simulation.buttonIsRoundedIsDangerCentyToolti
+                          role: control
+                          title: 'button is-rounded is-danger centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-danger centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 106px, target: 106px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
+                        - id: simulation.buttonIsRoundedIsInfoCentyTooltip-3
+                          role: control
+                          title: 'button is-rounded is-info centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 105px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsInfoCentyTooltip-4
+                          role: control
+                          title: 'button is-rounded is-info centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 152px, y: 0px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsInfoCentyTooltip-5
+                          role: control
+                          title: 'button is-rounded is-info centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-info centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 48px, target: 48px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 0px, y: 40px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+                            color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' } }
+                        - id: simulation.buttonIsRoundedIsWarningCentyToolt-2
+                          role: control
+                          title: 'button is-rounded is-warning centy-tooltip'
+                          css: { tag: button, class: 'button is-rounded is-warning centy-tooltip', type: submit }
+                          layout:
+                            display: { current: block, target: block }
+                            padding: { current: '7px 20px', target: '7px 20px' }
+                            size:
+                              width: { current: 131px, target: 131px, rule: fixed }
+                              height: { current: 40px, target: 40px, rule: fixed }
+                          placement:
+                            mode: absolute
+                            anchor: { h: left, v: top }
+                            offset: { x: 47px, y: 40px }
+                            snap: { grid: 1px }
+                          style:
+                            background: { current: 'rgb(255, 221, 87)', target: 'rgb(255, 221, 87)' }
+                            color: { current: 'rgba(0, 0, 0, 0.7)', target: 'rgba(0, 0, 0, 0.7)' }
+                            border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
+                    - id: simulation.pasteOptions
+                      role: control
+                      title: 'Paste options'
+                      css: { tag: label, class: 'label is-size-7' }
+                      layout:
+                        display: { current: block, target: block }
+                        size:
+                          width: { current: 64px, target: 64px, rule: fixed }
+                          height: { current: 84px, target: 84px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 245px, y: 704px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(122, 122, 122)', target: 'rgb(122, 122, 122)' }
+                        font: { size: { current: 12px, target: 12px }, weight: { current: 700, target: 700 } }
+                      text:
+                        key: 'Paste options'
+                        en: { current: 'Paste options', target: 'Paste options' }
+                        fr: { current: 'Paste options', target: 'Paste options' }
+                    - id: simulation.toric
+                      role: control
+                      title: 'Toric ?'
+                      css: { tag: label, class: 'label is-size-7' }
+                      layout:
+                        display: { current: block, target: block }
+                        margin: { current: '0px 0px 2.4px', target: '0px 0px 2.4px' }
+                        size:
+                          width: { current: 44px, target: 44px, rule: fixed }
+                          height: { current: 14px, target: 14px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 325px, y: 706px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        font: { size: { current: 12px, target: 12px }, weight: { current: 700, target: 700 } }
+                      text:
+                        key: 'Toric ?'
+                        en: { current: 'Toric ?', target: 'Toric ?' }
+                        fr: { current: 'Torique ?', target: 'Torique ?' }
+                    - id: simulation.fillSwitch-2
+                      role: control
+                      title: 'switch is-info is-small is-rounded'
+                      css: { tag: input, class: 'switch is-info is-small is-rounded', type: checkbox }
+                      layout:
+                        display: { current: block, target: block }
+                        size:
+                          width: { current: 13px, target: 13px, rule: fixed }
+                          height: { current: 13px, target: 13px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 325px, y: 722px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                        font: { size: { current: 13.3333px, target: 13.3333px } }
+                    - id: simulation.overwrite
+                      role: control
+                      title: 'Overwrite ?'
+                      css: { tag: label, class: 'label is-size-7' }
+                      layout:
+                        display: { current: block, target: block }
+                        margin: { current: '0px 0px 2.4px', target: '0px 0px 2.4px' }
+                        size:
+                          width: { current: 78px, target: 78px, rule: fixed }
+                          height: { current: 14px, target: 14px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 388px, y: 706px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        font: { size: { current: 12px, target: 12px }, weight: { current: 700, target: 700 } }
+                      text:
+                        key: 'Overwrite ?'
+                        en: { current: 'Overwrite ?', target: 'Overwrite ?' }
+                        fr: { current: 'Écraser ?', target: 'Écraser ?' }
+                    - id: simulation.fillSwitch-3
+                      role: control
+                      title: 'switch is-warning is-small is-rounded'
+                      css: { tag: input, class: 'switch is-warning is-small is-rounded', type: checkbox }
+                      layout:
+                        display: { current: block, target: block }
+                        size:
+                          width: { current: 13px, target: 13px, rule: fixed }
+                          height: { current: 13px, target: 13px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 405px, y: 722px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
+                        font: { size: { current: 13.3333px, target: 13.3333px } }
+                    - id: simulation.journal1
+                      role: control
+                      title: 'Journal (1)'
+                      css: { tag: label, class: 'label journal-title' }
+                      layout:
+                        display: { current: block, target: block }
+                        margin: { current: '0px 0px 8px', target: '0px 0px 8px' }
+                        size:
+                          width: { current: 95px, target: 95px, rule: fixed }
+                          height: { current: 19px, target: 19px, rule: fixed }
+                      placement:
+                        mode: absolute
+                        anchor: { h: left, v: top }
+                        offset: { x: 43px, y: 818px }
+                        snap: { grid: 1px }
+                      style:
+                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                        font: { weight: { current: 600, target: 600 } }
+                      text:
+                        key: 'Journal (1)'
+                        en: { current: 'Journal (1)', target: 'Journal (1)' }
+                        fr: { current: 'Journal (1)', target: 'Journal (1)' }
+                    - id: simulation.fillButton-2
                       role: control
                       title: 'button is-rounded is-primary centy-tooltip'
                       css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
@@ -4042,13 +4061,13 @@ root:
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 374px, y: 717px }
+                        offset: { x: 374px, y: 811px }
                         snap: { grid: 1px }
                       style:
                         background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
                         color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                         border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
-                    - id: simulation.journal1Button-2
+                    - id: simulation.fillButton-3
                       role: control
                       title: 'button is-rounded is-primary centy-tooltip'
                       css: { tag: button, class: 'button is-rounded is-primary centy-tooltip', type: submit }
@@ -4064,7 +4083,7 @@ root:
                       placement:
                         mode: absolute
                         anchor: { h: left, v: top }
-                        offset: { x: 428px, y: 717px }
+                        offset: { x: 428px, y: 811px }
                         snap: { grid: 1px }
                       style:
                         background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
@@ -4079,7 +4098,7 @@ root:
                 padding: { current: 8px, target: 8px }
                 size:
                   width: { current: 250px, target: 250px, rule: fixed }
-                  height: { current: 1154px, target: 1154px, rule: fixed }
+                  height: { current: 1129px, target: 1129px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
@@ -4250,7 +4269,7 @@ root:
                   placement:
                     mode: absolute
                     anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 64px }
+                    offset: { x: 0px, y: 130px }
                     snap: { grid: 1px }
                   style:
                     font: { size: { current: 20px, target: 20px } }
@@ -4273,7 +4292,7 @@ root:
                   placement:
                     mode: absolute
                     anchor: { h: left, v: top }
-                    offset: { x: -8px, y: 469px }
+                    offset: { x: -8px, y: 327px }
                     snap: { grid: 1px }
                   children:
                     - id: simulation.step
@@ -4828,7 +4847,7 @@ root:
                   placement:
                     mode: absolute
                     anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 701px }
+                    offset: { x: 0px, y: 559px }
                     snap: { grid: 1px }
                   style:
                     font: { size: { current: 20px, target: 20px } }
@@ -4851,7 +4870,7 @@ root:
                   placement:
                     mode: absolute
                     anchor: { h: left, v: top }
-                    offset: { x: -8px, y: 1106px }
+                    offset: { x: -8px, y: 956px }
                     snap: { grid: 1px }
                   children:
                     - id: simulation.step-3

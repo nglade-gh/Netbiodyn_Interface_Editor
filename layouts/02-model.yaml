@@ -11,7 +11,7 @@ notes: >
 source:
   files:
     - web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt
-  measured_at: 2026-12-09
+  measured_at: 2026-12-11
   viewport: [1280, 900]
 
 root:
@@ -72,7 +72,7 @@ root:
             - id: model.netbiodyn-2
               role: control
               title: NetBioDyn
-              css: { tag: label, class: 'label is-large level-item tutorial-target' }
+              css: { tag: label, class: 'label is-large level-item' }
               layout:
                 display: { current: flex, target: flex }
                 direction: { current: row, target: row }
@@ -88,7 +88,6 @@ root:
                 snap: { grid: 1px }
               style:
                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                border: { radius: { current: 4px, target: 4px } }
                 font: { size: { current: 24px, target: 24px }, weight: { current: 700, target: 700 } }
               text:
                 key: NetBioDyn
@@ -3020,9 +3019,9 @@ root:
                                     color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
                                     border: { radius: { current: 290486px, target: 290486px } }
                                     font: { size: { current: 0px, target: 0px } }
-            - id: model.selectAElementToEditIt
+            - id: model.selectAnElementToEditIt
               role: text
-              title: 'Select a element to edit it'
+              title: 'Select an element to edit it'
               css: { tag: h1, class: 'subtitle has-text-centered' }
               layout:
                 display: { current: block, target: block }
@@ -3037,6 +3036,6 @@ root:
               style:
                 font: { size: { current: 20px, target: 20px } }
               text:
-                key: 'Select a element to edit it'
-                en: { current: 'Select a element to edit it', target: 'Select a element to edit it' }
-                fr: { current: 'Sélectionner un élément pour l''éditer', target: 'Sélectionner un élément pour l''éditer' }
+                key: 'Select an element to edit it'
+                en: { current: 'Select an element to edit it', target: 'Select an element to edit it' }
+                fr: { current: 'Select an element to edit it', target: 'Select an element to edit it' }

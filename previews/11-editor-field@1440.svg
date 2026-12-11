@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1037" height="542" viewBox="0 0 1037 542" font-family="ui-monospace, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="1037" height="828" viewBox="0 0 1037 828" font-family="ui-monospace, monospace">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="24" y="18" font-size="13" fill="#31313a">editor-field — Éditeur de champ</text>
-<text x="24" y="528" font-size="10" fill="#8a8a95">viewport 1440×900 · racine 989×466 · liseré orange = target ≠ current</text>
+<text x="24" y="814" font-size="10" fill="#8a8a95">viewport 1440×900 · racine 989×752 · liseré orange = target ≠ current</text>
 <g transform="translate(24, 28)">
 <g data-node="field.page" data-role="container" data-depth="0">
-<rect x="0.0" y="0.0" width="989.0" height="466.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<rect x="0.0" y="0.0" width="989.0" height="752.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <text x="4.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.page — box editor</text>
-<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">989×466</text>
+<text x="4.0" y="26.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">989×752</text>
 <g data-node="field.fieldIsHorizontal" data-role="control" data-depth="1">
 <rect x="8.0" y="0.0" width="973.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
 <text x="12.0" y="13.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal — field is-horizontal</text>
@@ -136,73 +136,60 @@
 </g>
 </g>
 </g>
+<g data-node="field.boundaryConditions" data-role="container" data-depth="1">
+<rect x="4873.0" y="274.0" width="973.0" height="343.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4877.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.boundaryConditions — Boundary conditions</text>
+<text x="4877.0" y="300.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">973×343</text>
+<g data-node="field.boundaryConditions-2" data-role="control" data-depth="2">
+<rect x="4881.0" y="282.0" width="957.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="4885.0" y="295.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.boundaryConditions-2 — Boundary conditions</text>
+</g>
+</g>
 <g data-node="field.fieldIsHorizontal-6" data-role="control" data-depth="1">
-<rect x="4873.0" y="274.0" width="973.0" height="44.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="4877.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-6 — field is-horizontal</text>
-<text x="4877.0" y="300.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">973×44</text>
-<g data-node="field.boundaryConditions" data-role="container" data-depth="2">
-<rect x="4873.0" y="274.0" width="158.0" height="44.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="4877.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.boundaryConditions</text>
-<text x="4877.0" y="300.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">158×44</text>
-<g data-node="field.boundaryConditions-2" data-role="control" data-depth="3">
-<rect x="4873.0" y="280.0" width="158.0" height="38.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="4877.0" y="293.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.boundaryConditions</text>
-<text x="4877.0" y="306.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">158×38</text>
+<rect x="5846.0" y="617.0" width="973.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5850.0" y="630.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-6 — field is-horizontal</text>
+<text x="5850.0" y="643.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">973×60</text>
+<g data-node="field.formula" data-role="container" data-depth="2">
+<rect x="5846.0" y="617.0" width="162.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5850.0" y="630.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.formula — Formula</text>
+<text x="5850.0" y="643.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">162×60</text>
+<g data-node="field.formula-2" data-role="control" data-depth="3">
+<rect x="5846.0" y="623.0" width="162.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="5850.0" y="636.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.formula-2 — Formula</text>
 </g>
 </g>
-<g data-node="field.toric" data-role="control" data-depth="2">
-<rect x="5213.0" y="274.0" width="791.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="5217.0" y="287.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.toric — Toric</text>
-<g data-node="field.toricSwitch" data-role="control" data-depth="3">
-<rect x="5213.0" y="274.0" width="13.0" height="13.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<g data-node="field.fieldBody-3" data-role="container" data-depth="2">
+<rect x="6170.0" y="617.0" width="811.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6174.0" y="630.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldBody-3 — field-body</text>
+<text x="6174.0" y="643.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">811×60</text>
+<g data-node="field.help" data-role="control" data-depth="3">
+<rect x="6180.0" y="617.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6184.0" y="630.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.h</text>
+</g>
+<g data-node="field.textareaIsStaticIsDangerHasTextDan" data-role="control" data-depth="3">
+<rect x="6297.0" y="617.0" width="727.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6301.0" y="630.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.textareaIsStaticIsDangerHasTextDan — textarea is-static is-danger has-text-danger</text>
+<text x="6301.0" y="643.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">727×60</text>
 </g>
 </g>
 </g>
 <g data-node="field.fieldIsHorizontal-7" data-role="control" data-depth="1">
-<rect x="5846.0" y="330.0" width="973.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="5850.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-7 — field is-horizontal</text>
-<text x="5850.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">973×60</text>
-<g data-node="field.formula" data-role="container" data-depth="2">
-<rect x="5846.0" y="330.0" width="162.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="5850.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.formula — Formula</text>
-<text x="5850.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">162×60</text>
-<g data-node="field.formula-2" data-role="control" data-depth="3">
-<rect x="5846.0" y="336.0" width="162.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="5850.0" y="349.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.formula-2 — Formula</text>
-</g>
-</g>
-<g data-node="field.fieldBody-3" data-role="container" data-depth="2">
-<rect x="6170.0" y="330.0" width="811.0" height="60.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="6174.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldBody-3 — field-body</text>
-<text x="6174.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">811×60</text>
-<g data-node="field.help" data-role="control" data-depth="3">
-<rect x="6180.0" y="330.0" width="53.0" height="30.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="6184.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.h</text>
-</g>
-<g data-node="field.textareaIsStaticIsDangerHasTextDan" data-role="control" data-depth="3">
-<rect x="6297.0" y="330.0" width="727.0" height="60.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="6301.0" y="343.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.textareaIsStaticIsDangerHasTextDan — textarea is-static is-danger has-text-danger</text>
-<text x="6301.0" y="356.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">727×60</text>
-</g>
-</g>
-</g>
-<g data-node="field.fieldIsHorizontal-8" data-role="control" data-depth="1">
-<rect x="6819.0" y="418.0" width="973.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="6823.0" y="431.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-8 — field is-horizontal</text>
-<text x="6823.0" y="444.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">973×40</text>
+<rect x="6819.0" y="704.0" width="973.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6823.0" y="717.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.fieldIsHorizontal-7 — field is-horizontal</text>
+<text x="6823.0" y="730.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">973×40</text>
 <g data-node="field.opacity" data-role="container" data-depth="2">
-<rect x="6819.0" y="418.0" width="158.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="6823.0" y="431.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.opacity — Opacity </text>
-<text x="6823.0" y="444.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">158×40</text>
+<rect x="6819.0" y="704.0" width="158.0" height="40.0" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6823.0" y="717.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.opacity — Opacity </text>
+<text x="6823.0" y="730.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">158×40</text>
 <g data-node="field.opacity-2" data-role="control" data-depth="3">
-<rect x="6819.0" y="424.0" width="158.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="6823.0" y="437.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.opacity-2 — Opacit</text>
+<rect x="6819.0" y="710.0" width="158.0" height="19.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="6823.0" y="723.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.opacity-2 — Opacit</text>
 </g>
 </g>
 <g data-node="field.inputIsStatic-5" data-role="control" data-depth="2">
-<rect x="7159.0" y="418.0" width="791.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
-<text x="7163.0" y="431.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.inputIsStatic-5 — input is-static</text>
-<text x="7163.0" y="444.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">791×40</text>
+<rect x="7159.0" y="704.0" width="791.0" height="40.0" fill="#fff6e0" stroke="#b5b5b5" stroke-width="1" rx="2"/>
+<text x="7163.0" y="717.0" font-size="11" fill="#31313a" font-family="ui-monospace, monospace">field.inputIsStatic-5 — input is-static</text>
+<text x="7163.0" y="730.0" font-size="10" fill="#8a8a95" font-family="ui-monospace, monospace">791×40</text>
 </g>
 </g>
 </g>

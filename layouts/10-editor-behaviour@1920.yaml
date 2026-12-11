@@ -11,7 +11,7 @@ notes: >
 source:
   files:
     - web/src/jsMain/kotlin/com/centyllion/client/controller/model/BehaviourEditController.kt
-  measured_at: 2026-12-09
+  measured_at: 2026-12-11
   viewport: [1920, 900]
 
 root:
@@ -24,7 +24,7 @@ root:
     padding: { current: '0px 8px 8px', target: '0px 8px 8px' }
     size:
       width: { current: 1349px, target: 1349px, rule: fixed }
-      height: { current: 1039px, target: 1039px, rule: fixed }
+      height: { current: 1075px, target: 1075px, rule: fixed }
   style:
     background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
     border: { radius: { current: '0px 6px 6px', target: '0px 6px 6px' } }
@@ -365,121 +365,251 @@ root:
                 color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
                 font: { size: { current: 12px, target: 12px } }
-    - id: behaviour.level-2
-      role: widget
-      title: level
-      css: { tag: div, class: level }
+    - id: behaviour.columnIsFull
+      role: container
+      title: 'column is-full'
+      css: { tag: div, class: 'column is-full' }
       layout:
-        display: { current: flex, target: flex }
-        direction: { current: row, target: row }
-        align: { current: center, target: center }
-        justify: { current: space-between, target: space-between }
-        margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
+        display: { current: block, target: block }
+        padding: { current: 8px, target: 8px }
         size:
-          width: { current: 1317px, target: 1317px, rule: fixed }
-          height: { current: 30px, target: 30px, rule: fixed }
+          width: { current: 1333px, target: 1333px, rule: fixed }
+          height: { current: 110px, target: 110px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 264px }
+        offset: { x: 0px, y: 256px }
         snap: { grid: 1px }
       children:
-        - id: behaviour.fieldThresholds
+        - id: behaviour.level-2
           role: widget
-          title: 'Field thresholds'
-          css: { tag: div, class: level-left }
+          title: level
+          css: { tag: div, class: level }
           layout:
             display: { current: flex, target: flex }
             direction: { current: row, target: row }
             align: { current: center, target: center }
-            justify: { current: start, target: start }
+            justify: { current: space-between, target: space-between }
+            margin: { current: '0px 0px 24px', target: '0px 0px 24px' }
             size:
-              width: { current: 146px, target: 146px, rule: fixed }
-              height: { current: 19px, target: 19px, rule: fixed }
-          placement:
-            mode: absolute
-            anchor: { h: left, v: top }
-            offset: { x: 0px, y: 6px }
-            snap: { grid: 1px }
-          text:
-            key: 'Field thresholds'
-            en: { current: 'Field thresholds', target: 'Field thresholds' }
-            fr: { current: 'Seuils des champs', target: 'Seuils des champs' }
-          children:
-            - id: behaviour.fieldThresholds-2
-              role: control
-              title: 'Field thresholds'
-              css: { tag: label, class: 'label level-item' }
-              layout:
-                display: { current: flex, target: flex }
-                direction: { current: row, target: row }
-                align: { current: center, target: center }
-                justify: { current: center, target: center }
-                size:
-                  width: { current: 146px, target: 146px, rule: fill }
-                  height: { current: 19px, target: 19px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 0px, y: 0px }
-                snap: { grid: 1px }
-              style:
-                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                font: { weight: { current: 700, target: 700 } }
-              text:
-                key: 'Field thresholds'
-                en: { current: 'Field thresholds', target: 'Field thresholds' }
-                fr: { current: 'Seuils des champs', target: 'Seuils des champs' }
-        - id: behaviour.levelRight-2
-          role: widget
-          title: level-right
-          css: { tag: div, class: level-right }
-          layout:
-            display: { current: flex, target: flex }
-            direction: { current: row, target: row }
-            align: { current: center, target: center }
-            justify: { current: end, target: end }
-            size:
-              width: { current: 101px, target: 101px, rule: fixed }
+              width: { current: 1317px, target: 1317px, rule: fill }
               height: { current: 30px, target: 30px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
-            offset: { x: 1216px, y: 0px }
+            offset: { x: 0px, y: 0px }
             snap: { grid: 1px }
           children:
-            - id: behaviour.help-2
-              role: control
-              title: Help
-              css: { tag: button, class: 'button is-info is-small level-item', type: submit }
+            - id: behaviour.fieldThresholds
+              role: widget
+              title: 'Field thresholds'
+              css: { tag: div, class: level-left }
               layout:
                 display: { current: flex, target: flex }
                 direction: { current: row, target: row }
                 align: { current: center, target: center }
-                justify: { current: center, target: center }
-                padding: { current: '5px 12px', target: '5px 12px' }
-                margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                justify: { current: start, target: start }
                 size:
-                  width: { current: 53px, target: 53px, rule: fixed }
+                  width: { current: 146px, target: 146px, rule: fixed }
+                  height: { current: 19px, target: 19px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 6px }
+                snap: { grid: 1px }
+              text:
+                key: 'Field thresholds'
+                en: { current: 'Field thresholds', target: 'Field thresholds' }
+                fr: { current: 'Seuils des champs', target: 'Seuils des champs' }
+              children:
+                - id: behaviour.fieldThresholds-2
+                  role: control
+                  title: 'Field thresholds'
+                  css: { tag: label, class: 'label level-item' }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    align: { current: center, target: center }
+                    justify: { current: center, target: center }
+                    size:
+                      width: { current: 146px, target: 146px, rule: fill }
+                      height: { current: 19px, target: 19px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 0px }
+                    snap: { grid: 1px }
+                  style:
+                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                    font: { weight: { current: 700, target: 700 } }
+                  text:
+                    key: 'Field thresholds'
+                    en: { current: 'Field thresholds', target: 'Field thresholds' }
+                    fr: { current: 'Seuils des champs', target: 'Seuils des champs' }
+            - id: behaviour.levelRight-2
+              role: widget
+              title: level-right
+              css: { tag: div, class: level-right }
+              layout:
+                display: { current: flex, target: flex }
+                direction: { current: row, target: row }
+                align: { current: center, target: center }
+                justify: { current: end, target: end }
+                size:
+                  width: { current: 101px, target: 101px, rule: fixed }
                   height: { current: 30px, target: 30px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 1216px, y: 0px }
+                snap: { grid: 1px }
+              children:
+                - id: behaviour.help-2
+                  role: control
+                  title: Help
+                  css: { tag: button, class: 'button is-info is-small level-item', type: submit }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    align: { current: center, target: center }
+                    justify: { current: center, target: center }
+                    padding: { current: '5px 12px', target: '5px 12px' }
+                    margin: { current: '0px 12px 0px 0px', target: '0px 12px 0px 0px' }
+                    size:
+                      width: { current: 53px, target: 53px, rule: fixed }
+                      height: { current: 30px, target: 30px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 0px }
+                    snap: { grid: 1px }
+                  style:
+                    background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
+                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 2px, target: 2px } }
+                    font: { size: { current: 12px, target: 12px } }
+                  text:
+                    key: Help
+                    en: { current: Help, target: Help }
+                    fr: { current: Aide, target: Aide }
+                - id: behaviour.buttonIsRoundedIsPrimaryIsSmallLev-2
+                  role: control
+                  title: 'button is-rounded is-primary is-small level-item'
+                  css: { tag: button, class: 'button is-rounded is-primary is-small level-item', type: submit }
+                  layout:
+                    display: { current: flex, target: flex }
+                    direction: { current: row, target: row }
+                    align: { current: center, target: center }
+                    justify: { current: center, target: center }
+                    padding: { current: '5px 15px', target: '5px 15px' }
+                    size:
+                      width: { current: 36px, target: 36px, rule: fixed }
+                      height: { current: 30px, target: 30px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 65px, y: 0px }
+                    snap: { grid: 1px }
+                  style:
+                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                    font: { size: { current: 12px, target: 12px } }
+        - id: behaviour.level-3
+          role: widget
+          title: level
+          css: { tag: div, class: level }
+          layout:
+            display: { current: flex, target: flex }
+            direction: { current: row, target: row }
+            align: { current: center, target: center }
+            justify: { current: space-between, target: space-between }
+            size:
+              width: { current: 1317px, target: 1317px, rule: fill }
+              height: { current: 40px, target: 40px, rule: fixed }
+          placement:
+            mode: absolute
+            anchor: { h: left, v: top }
+            offset: { x: 0px, y: 54px }
+            snap: { grid: 1px }
+          children:
+            - id: behaviour.buttonIsRounded
+              role: control
+              title: 'button is-rounded'
+              css: { tag: button, class: 'button is-rounded', type: submit }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 20px', target: '7px 20px' }
+                size:
+                  width: { current: 124px, target: 124px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
                 offset: { x: 0px, y: 0px }
                 snap: { grid: 1px }
               style:
-                background: { current: 'rgb(101, 51, 167)', target: 'rgb(101, 51, 167)' }
-                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 2px, target: 2px } }
-                font: { size: { current: 12px, target: 12px } }
-              text:
-                key: Help
-                en: { current: Help, target: Help }
-                fr: { current: Aide, target: Aide }
-            - id: behaviour.buttonIsRoundedIsPrimaryIsSmallLev-2
+                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+            - id: behaviour.fieldHasAddons
               role: control
-              title: 'button is-rounded is-primary is-small level-item'
-              css: { tag: button, class: 'button is-rounded is-primary is-small level-item', type: submit }
+              title: 'field has-addons'
+              css: { tag: div, class: 'field has-addons' }
+              layout:
+                display: { current: flex, target: flex }
+                direction: { current: row, target: row }
+                justify: { current: start, target: start }
+                size:
+                  width: { current: 326px, target: 326px, rule: fixed }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 540px, y: 0px }
+                snap: { grid: 1px }
+              children:
+                - id: behaviour.select
+                  role: control
+                  title: select
+                  css: { tag: select, type: select-one }
+                  layout:
+                    display: { current: block, target: block }
+                    padding: { current: '7px 40px 7px 16px', target: '7px 40px 7px 16px' }
+                    size:
+                      width: { current: 85px, target: 85px, rule: fixed }
+                      height: { current: 40px, target: 40px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 0px, y: 0px }
+                    snap: { grid: 1px }
+                  style:
+                    background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
+                - id: behaviour.inputIsStatic-3
+                  role: control
+                  title: 'input is-static'
+                  css: { tag: input, class: 'input is-static', type: text }
+                  layout:
+                    display: { current: block, target: block }
+                    padding: { current: '7px 40px 7px 0px', target: '7px 40px 7px 0px' }
+                    size:
+                      width: { current: 242px, target: 242px, rule: fixed }
+                      height: { current: 40px, target: 40px, rule: fixed }
+                  placement:
+                    mode: absolute
+                    anchor: { h: left, v: top }
+                    offset: { x: 84px, y: 0px }
+                    snap: { grid: 1px }
+                  style:
+                    color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 4px, target: 4px } }
+            - id: behaviour.buttonIsRoundedIsDangerIsSmallLeve
+              role: control
+              title: 'button is-rounded is-danger is-small level-item'
+              css: { tag: button, class: 'button is-rounded is-danger is-small level-item', type: submit }
               layout:
                 display: { current: flex, target: flex }
                 direction: { current: row, target: row }
@@ -492,14 +622,14 @@ root:
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 65px, y: 0px }
+                offset: { x: 1281px, y: 5px }
                 snap: { grid: 1px }
               style:
-                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
                 color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
                 font: { size: { current: 12px, target: 12px } }
-    - id: behaviour.level-3
+    - id: behaviour.level-4
       role: widget
       title: level
       css: { tag: div, class: level }
@@ -515,7 +645,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 8px, y: 318px }
+        offset: { x: 8px, y: 374px }
         snap: { grid: 1px }
       children:
         - id: behaviour.nbNeighbours
@@ -642,11 +772,11 @@ root:
         padding: { current: 8px, target: 8px }
         size:
           width: { current: 1333px, target: 1333px, rule: fixed }
-          height: { current: 117px, target: 117px, rule: fixed }
+          height: { current: 171px, target: 171px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 364px }
+        offset: { x: 0px, y: 420px }
         snap: { grid: 1px }
       text:
         key: 'Boundary conditions'
@@ -675,187 +805,6 @@ root:
             key: 'Boundary conditions'
             en: { current: 'Boundary conditions', target: 'Boundary conditions' }
             fr: { current: 'Conditions aux limites', target: 'Conditions aux limites' }
-        - id: behaviour.fieldIsGrouped
-          role: control
-          title: 'field is-grouped'
-          css: { tag: div, class: 'field is-grouped' }
-          layout:
-            display: { current: flex, target: flex }
-            direction: { current: row, target: row }
-            justify: { current: start, target: start }
-            margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-            size:
-              width: { current: 1317px, target: 1317px, rule: fill }
-              height: { current: 31px, target: 31px, rule: fixed }
-          placement:
-            mode: absolute
-            anchor: { h: left, v: top }
-            offset: { x: 0px, y: 27px }
-            snap: { grid: 1px }
-          children:
-            - id: behaviour.left
-              role: control
-              title: Left
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-                size:
-                  width: { current: 67px, target: 67px, rule: fixed }
-                  height: { current: 19px, target: 19px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 0px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Left
-                en: { current: Left, target: Left }
-                fr: { current: Gauche, target: Gauche }
-              children:
-                - id: behaviour.leftSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
-            - id: behaviour.right
-              role: control
-              title: Right
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                size:
-                  width: { current: 76px, target: 76px, rule: fixed }
-                  height: { current: 31px, target: 31px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 67px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Right
-                en: { current: Right, target: Right }
-                fr: { current: Droite, target: Droite }
-              children:
-                - id: behaviour.rightSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
-        - id: behaviour.fieldIsGrouped-2
-          role: control
-          title: 'field is-grouped'
-          css: { tag: div, class: 'field is-grouped' }
-          layout:
-            display: { current: flex, target: flex }
-            direction: { current: row, target: row }
-            justify: { current: start, target: start }
-            size:
-              width: { current: 1317px, target: 1317px, rule: fill }
-              height: { current: 31px, target: 31px, rule: fixed }
-          placement:
-            mode: absolute
-            anchor: { h: left, v: top }
-            offset: { x: 0px, y: 70px }
-            snap: { grid: 1px }
-          children:
-            - id: behaviour.top
-              role: control
-              title: Top
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-                size:
-                  width: { current: 64px, target: 64px, rule: fixed }
-                  height: { current: 19px, target: 19px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 0px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Top
-                en: { current: Top, target: Top }
-                fr: { current: Haut, target: Haut }
-              children:
-                - id: behaviour.topSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
-            - id: behaviour.bottom
-              role: control
-              title: Bottom
-              css: { tag: div, class: field }
-              layout:
-                display: { current: block, target: block }
-                size:
-                  width: { current: 88px, target: 88px, rule: fixed }
-                  height: { current: 31px, target: 31px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 65px, y: 0px }
-                snap: { grid: 1px }
-              text:
-                key: Bottom
-                en: { current: Bottom, target: Bottom }
-                fr: { current: Bas, target: Bas }
-              children:
-                - id: behaviour.bottomSwitch
-                  role: control
-                  title: 'switch is-info is-small is-rounded is-outlined'
-                  css: { tag: input, class: 'switch is-info is-small is-rounded is-outlined', type: checkbox }
-                  layout:
-                    display: { current: block, target: block }
-                    size:
-                      width: { current: 13px, target: 13px, rule: fixed }
-                      height: { current: 13px, target: 13px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  style:
-                    color: { current: 'rgb(0, 0, 0)', target: 'rgb(0, 0, 0)' }
-                    font: { size: { current: 13.3333px, target: 13.3333px } }
     - id: behaviour.reactions
       role: control
       title: Reactions
@@ -869,7 +818,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 531px }
+        offset: { x: 0px, y: 641px }
         snap: { grid: 1px }
       style:
         color: { current: 'rgb(139, 0, 0)', target: 'rgb(139, 0, 0)' }
@@ -892,7 +841,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 562px }
+        offset: { x: 0px, y: 672px }
         snap: { grid: 1px }
       children:
         - id: behaviour.speed
@@ -937,7 +886,7 @@ root:
                 key: Speed
                 en: { current: Speed, target: Speed }
                 fr: { current: Vitesse, target: Vitesse }
-        - id: behaviour.inputIsStatic-3
+        - id: behaviour.inputIsStatic-4
           role: control
           title: 'input is-static'
           css: { tag: input, class: 'input is-static', type: text }
@@ -964,11 +913,11 @@ root:
         padding: { current: 8px, target: 8px }
         size:
           width: { current: 1333px, target: 1333px, rule: fixed }
-          height: { current: 112px, target: 112px, rule: fixed }
+          height: { current: 171px, target: 171px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 614px }
+        offset: { x: 0px, y: 724px }
         snap: { grid: 1px }
       text:
         key: 'Field influences'
@@ -1006,7 +955,7 @@ root:
             padding: { current: 8px, target: 8px }
             size:
               width: { current: 444px, target: 444px, rule: fixed }
-              height: { current: 56px, target: 56px, rule: fixed }
+              height: { current: 115px, target: 115px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
@@ -1035,7 +984,26 @@ root:
               style:
                 color: { current: 'rgb(157, 150, 142)', target: 'rgb(157, 150, 142)' }
                 font: { size: { current: 13.3333px, target: 13.3333px } }
-    - id: behaviour.level-4
+            - id: behaviour.000Input
+              role: control
+              title: 'input is-rounded'
+              css: { tag: input, class: 'input is-rounded', type: text }
+              layout:
+                display: { current: block, target: block }
+                padding: { current: '7px 17px', target: '7px 17px' }
+                size:
+                  width: { current: 428px, target: 428px, rule: fill }
+                  height: { current: 40px, target: 40px, rule: fixed }
+              placement:
+                mode: absolute
+                anchor: { h: left, v: top }
+                offset: { x: 0px, y: 40px }
+                snap: { grid: 1px }
+              style:
+                background: { current: 'rgb(242, 241, 247)', target: 'rgb(242, 241, 247)' }
+                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
+    - id: behaviour.level-5
       role: widget
       title: level
       css: { tag: div, class: level }
@@ -1051,7 +1019,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 725px }
+        offset: { x: 0px, y: 894px }
         snap: { grid: 1px }
       children:
         - id: behaviour.reactions-2
@@ -1138,11 +1106,11 @@ root:
         margin: { current: '-8px -8px 16px', target: '-8px -8px 16px' }
         size:
           width: { current: 1349px, target: 1349px, rule: fill }
-          height: { current: 206px, target: 206px, rule: fixed }
+          height: { current: 73px, target: 73px, rule: fixed }
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: -8px, y: 771px }
+        offset: { x: -8px, y: 940px }
         snap: { grid: 1px }
       children:
         - id: behaviour.columns
@@ -1249,14 +1217,14 @@ root:
             margin: { current: '-8px', target: '-8px' }
             size:
               width: { current: 1349px, target: 1349px, rule: fill }
-              height: { current: 98px, target: 98px, rule: fixed }
+              height: { current: 54px, target: 54px, rule: fixed }
           placement:
             mode: absolute
             anchor: { h: left, v: top }
             offset: { x: 0px, y: 19px }
             snap: { grid: 1px }
           children:
-            - id: behaviour.buttonIsRounded
+            - id: behaviour.buttonIsRounded-2
               role: control
               title: 'button is-rounded'
               css: { tag: button, class: 'button is-rounded', type: submit }
@@ -1264,7 +1232,7 @@ root:
                 display: { current: block, target: block }
                 padding: { current: '7px 20px', target: '7px 20px' }
                 size:
-                  width: { current: 142px, target: 142px, rule: fixed }
+                  width: { current: 148px, target: 148px, rule: fixed }
                   height: { current: 40px, target: 40px, rule: fixed }
               placement:
                 mode: absolute
@@ -1275,7 +1243,7 @@ root:
                 background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-            - id: behaviour.buttonIsRounded-2
+            - id: behaviour.buttonIsRounded-3
               role: control
               title: 'button is-rounded'
               css: { tag: button, class: 'button is-rounded', type: submit }
@@ -1283,7 +1251,7 @@ root:
                 display: { current: block, target: block }
                 padding: { current: '7px 20px', target: '7px 20px' }
                 size:
-                  width: { current: 142px, target: 142px, rule: fixed }
+                  width: { current: 149px, target: 149px, rule: fixed }
                   height: { current: 40px, target: 40px, rule: fixed }
               placement:
                 mode: absolute
@@ -1294,150 +1262,27 @@ root:
                 background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                 color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-            - id: behaviour.columnIsFull
-              role: container
-              title: 'column is-full'
-              css: { tag: div, class: 'column is-full' }
+            - id: behaviour.buttonIsRoundedIsPrimaryIsSmall
+              role: control
+              title: 'button is-rounded is-primary is-small'
+              css: { tag: button, class: 'button is-rounded is-primary is-small', type: submit }
               layout:
                 display: { current: block, target: block }
-                padding: { current: 8px, target: 8px }
+                padding: { current: '5px 15px', target: '5px 15px' }
                 size:
-                  width: { current: 549px, target: 549px, rule: fixed }
-                  height: { current: 98px, target: 98px, rule: fixed }
+                  width: { current: 36px, target: 36px, rule: fixed }
+                  height: { current: 30px, target: 30px, rule: fixed }
               placement:
                 mode: absolute
                 anchor: { h: left, v: top }
-                offset: { x: 569px, y: 0px }
+                offset: { x: 577px, y: 8px }
                 snap: { grid: 1px }
-              children:
-                - id: behaviour.fieldHasAddons
-                  role: control
-                  title: 'field has-addons'
-                  css: { tag: div, class: 'field has-addons' }
-                  layout:
-                    display: { current: flex, target: flex }
-                    direction: { current: row, target: row }
-                    justify: { current: start, target: start }
-                    margin: { current: '0px 0px 12px', target: '0px 0px 12px' }
-                    size:
-                      width: { current: 533px, target: 533px, rule: fill }
-                      height: { current: 40px, target: 40px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 0px }
-                    snap: { grid: 1px }
-                  children:
-                    - id: behaviour.0Age
-                      role: control
-                      title: '0  age'
-                      css: { tag: button, class: 'button is-rounded', type: submit }
-                      layout:
-                        display: { current: block, target: block }
-                        padding: { current: '4px 8.8px', target: '4px 8.8px' }
-                        size:
-                          width: { current: 84px, target: 84px, rule: fixed }
-                          height: { current: 40px, target: 40px, rule: fixed }
-                      placement:
-                        mode: absolute
-                        anchor: { h: left, v: top }
-                        offset: { x: 0px, y: 0px }
-                        snap: { grid: 1px }
-                      style:
-                        background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: '290486px 0px 0px 290486px', target: '290486px 0px 0px 290486px' } }
-                      text:
-                        key: '0  age'
-                        en: { current: '0  age', target: '0  age' }
-                        fr: { current: '0  age', target: '0  age' }
-                    - id: behaviour.copy
-                      role: control
-                      title: copy
-                      css: { tag: button, class: 'button is-rounded', type: submit }
-                      layout:
-                        display: { current: block, target: block }
-                        padding: { current: '4px 8.8px', target: '4px 8.8px' }
-                        size:
-                          width: { current: 77px, target: 77px, rule: fixed }
-                          height: { current: 40px, target: 40px, rule: fixed }
-                      placement:
-                        mode: absolute
-                        anchor: { h: left, v: top }
-                        offset: { x: 82px, y: 0px }
-                        snap: { grid: 1px }
-                      style:
-                        background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' } }
-                      text:
-                        key: copy
-                        en: { current: copy, target: copy }
-                        fr: { current: copy, target: copy }
-                    - id: behaviour.product
-                      role: control
-                      title: 'Product ←'
-                      css: { tag: button, class: 'button is-rounded', type: submit }
-                      layout:
-                        display: { current: block, target: block }
-                        padding: { current: '4px 8.8px', target: '4px 8.8px' }
-                        size:
-                          width: { current: 118px, target: 118px, rule: fixed }
-                          height: { current: 40px, target: 40px, rule: fixed }
-                      placement:
-                        mode: absolute
-                        anchor: { h: left, v: top }
-                        offset: { x: 158px, y: 0px }
-                        snap: { grid: 1px }
-                      style:
-                        background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                        color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' } }
-                      text:
-                        key: 'Product ←'
-                        en: { current: 'Product ←', target: 'Product ←' }
-                        fr: { current: 'Product ←', target: 'Product ←' }
-                    - id: behaviour.buttonIsRoundedIsDangerIsSmall
-                      role: control
-                      title: 'button is-rounded is-danger is-small'
-                      css: { tag: button, class: 'button is-rounded is-danger is-small', type: submit }
-                      layout:
-                        display: { current: block, target: block }
-                        padding: { current: '5px 15px', target: '5px 15px' }
-                        size:
-                          width: { current: 36px, target: 36px, rule: fixed }
-                          height: { current: 30px, target: 30px, rule: fixed }
-                      placement:
-                        mode: absolute
-                        anchor: { h: left, v: top }
-                        offset: { x: 275px, y: 0px }
-                        snap: { grid: 1px }
-                      style:
-                        background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
-                        color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                        border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: '0px 290486px 290486px 0px', target: '0px 290486px 290486px 0px' } }
-                        font: { size: { current: 12px, target: 12px } }
-                - id: behaviour.buttonIsRoundedIsPrimaryIsSmall
-                  role: control
-                  title: 'button is-rounded is-primary is-small'
-                  css: { tag: button, class: 'button is-rounded is-primary is-small', type: submit }
-                  layout:
-                    display: { current: block, target: block }
-                    padding: { current: '5px 15px', target: '5px 15px' }
-                    size:
-                      width: { current: 36px, target: 36px, rule: fixed }
-                      height: { current: 30px, target: 30px, rule: fixed }
-                  placement:
-                    mode: absolute
-                    anchor: { h: left, v: top }
-                    offset: { x: 0px, y: 52px }
-                    snap: { grid: 1px }
-                  style:
-                    background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                    color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                    border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
-                    font: { size: { current: 12px, target: 12px } }
-            - id: behaviour.buttonIsRounded-3
+              style:
+                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
+                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
+                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
+                font: { size: { current: 12px, target: 12px } }
+            - id: behaviour.buttonIsRounded-4
               role: control
               title: 'button is-rounded'
               css: { tag: button, class: 'button is-rounded', type: submit }
@@ -1476,120 +1321,6 @@ root:
                 color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
                 border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
                 font: { size: { current: 12px, target: 12px } }
-        - id: behaviour.columns-3
-          role: container
-          title: columns
-          css: { tag: div, class: columns }
-          layout:
-            display: { current: flex, target: flex }
-            direction: { current: row, target: row }
-            margin: { current: '8px -8px 5.6px', target: '8px -8px 5.6px' }
-            size:
-              width: { current: 1349px, target: 1349px, rule: fill }
-              height: { current: 54px, target: 54px, rule: fixed }
-          placement:
-            mode: absolute
-            anchor: { h: left, v: top }
-            offset: { x: 0px, y: 139px }
-            snap: { grid: 1px }
-          children:
-            - id: behaviour.buttonIsRounded-4
-              role: control
-              title: 'button is-rounded'
-              css: { tag: button, class: 'button is-rounded', type: submit }
-              layout:
-                display: { current: block, target: block }
-                padding: { current: '7px 20px', target: '7px 20px' }
-                size:
-                  width: { current: 110px, target: 110px, rule: fixed }
-                  height: { current: 40px, target: 40px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 7px, y: 0px }
-                snap: { grid: 1px }
-              style:
-                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-            - id: behaviour.buttonIsRounded-5
-              role: control
-              title: 'button is-rounded'
-              css: { tag: button, class: 'button is-rounded', type: submit }
-              layout:
-                display: { current: block, target: block }
-                padding: { current: '7px 20px', target: '7px 20px' }
-                size:
-                  width: { current: 148px, target: 148px, rule: fixed }
-                  height: { current: 40px, target: 40px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 344px, y: 0px }
-                snap: { grid: 1px }
-              style:
-                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-            - id: behaviour.buttonIsRoundedIsPrimaryIsSmall-3
-              role: control
-              title: 'button is-rounded is-primary is-small'
-              css: { tag: button, class: 'button is-rounded is-primary is-small', type: submit }
-              layout:
-                display: { current: block, target: block }
-                padding: { current: '5px 15px', target: '5px 15px' }
-                size:
-                  width: { current: 36px, target: 36px, rule: fixed }
-                  height: { current: 30px, target: 30px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 577px, y: 8px }
-                snap: { grid: 1px }
-              style:
-                background: { current: 'rgb(149, 149, 248)', target: 'rgb(149, 149, 248)' }
-                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
-                font: { size: { current: 12px, target: 12px } }
-            - id: behaviour.buttonIsRounded-6
-              role: control
-              title: 'button is-rounded'
-              css: { tag: button, class: 'button is-rounded', type: submit }
-              layout:
-                display: { current: block, target: block }
-                padding: { current: '7px 20px', target: '7px 20px' }
-                size:
-                  width: { current: 120px, target: 120px, rule: fixed }
-                  height: { current: 40px, target: 40px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 1131px, y: 0px }
-                snap: { grid: 1px }
-              style:
-                background: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                color: { current: 'rgb(54, 54, 54)', target: 'rgb(54, 54, 54)' }
-                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgb(219, 219, 219)', target: 'rgb(219, 219, 219)' }, radius: { current: 290486px, target: 290486px } }
-            - id: behaviour.buttonIsRoundedIsDangerIsSmall-2
-              role: control
-              title: 'button is-rounded is-danger is-small'
-              css: { tag: button, class: 'button is-rounded is-danger is-small', type: submit }
-              layout:
-                display: { current: block, target: block }
-                padding: { current: '5px 15px', target: '5px 15px' }
-                size:
-                  width: { current: 36px, target: 36px, rule: fixed }
-                  height: { current: 30px, target: 30px, rule: fixed }
-              placement:
-                mode: absolute
-                anchor: { h: left, v: top }
-                offset: { x: 1307px, y: 0px }
-                snap: { grid: 1px }
-              style:
-                background: { current: 'rgb(210, 65, 147)', target: 'rgb(210, 65, 147)' }
-                color: { current: 'rgb(255, 255, 255)', target: 'rgb(255, 255, 255)' }
-                border: { width: { current: 1px, target: 1px }, style: { current: solid, target: solid }, color: { current: 'rgba(0, 0, 0, 0)', target: 'rgba(0, 0, 0, 0)' }, radius: { current: 290486px, target: 290486px } }
-                font: { size: { current: 12px, target: 12px } }
     - id: behaviour.thePropertiesColumnChoosesAPropert
       role: text
       title: 'The Properties column chooses a property, an operation (copy, transfer, exchange, add, sub) and the source reactive; the destination is the product of the line. The operation applies only when both agents declare the same property with the same type.'
@@ -1602,7 +1333,7 @@ root:
       placement:
         mode: absolute
         anchor: { h: left, v: top }
-        offset: { x: 0px, y: 993px }
+        offset: { x: 0px, y: 1029px }
         snap: { grid: 1px }
       text:
         key: 'The Properties column chooses a property, an operation (copy, transfer, exchange, add, sub) and the source reactive; the destination is the product of the line. The operation applies only when both agents declare the same property with the same type.'

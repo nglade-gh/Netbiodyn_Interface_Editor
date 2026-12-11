@@ -1,1 +1,1672 @@
-{"viewport": [1280, 900], "tree": {"tag": "div", "cls": "box editor", "rect": [348, 264, 869, 466], "style": {"display": "block", "padding": "0px 8px 8px", "background": "rgb(242, 241, 247)", "radius": "0px 6px 6px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field is-horizontal", "rect": [356, 264, 853, 40], "style": {"display": "flex", "direction": "row", "margin": "0px 0px 12px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 264, 138, 40], "style": {"display": "block", "padding": "6px 0px 0px", "margin": "0px 24px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Name", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 270, 138, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Name", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [518, 264, 691, 40], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [518, 264, 384, 40], "style": {"display": "block", "margin": "0px 12px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control is-expanded has-icons-right", "rect": [518, 264, 384, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "input", "cls": "input is-static", "rect": [518, 264, 384, 40], "style": {"display": "inline-flex", "direction": "row", "padding": "7px 40px 7px 0px", "align": "center", "justify": "flex-start", "color": "rgb(54, 54, 54)", "border": "1px solid rgba(0, 0, 0, 0)", "radius": "4px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir", "overflow": "clip"}, "label": "", "control": {"tag": "input", "type": "text", "w": 384, "h": 40, "value": "influx"}, "children": []}]}]}, {"tag": "div", "cls": "field", "rect": [914, 264, 295, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control", "rect": [914, 264, 295, 19], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "ID = 0", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [914, 264, 295, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "ID = 0", "control": null, "children": []}]}]}]}]}, {"tag": "div", "cls": "field is-horizontal", "rect": [356, 316, 853, 40], "style": {"display": "flex", "direction": "row", "margin": "0px 0px 12px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 316, 138, 40], "style": {"display": "block", "padding": "6px 0px 0px", "margin": "0px 24px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Display", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 322, 138, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Display", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [518, 316, 691, 40], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field has-addons", "rect": [518, 316, 333, 40], "style": {"display": "flex", "direction": "row", "margin": "0px 12px 0px 0px", "justify": "flex-start", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control", "rect": [518, 316, 80, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "dropdown", "rect": [518, 316, 80, 40], "style": {"display": "inline-flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "button", "cls": "button is-rounded", "rect": [518, 316, 80, 40], "style": {"display": "inline-flex", "direction": "row", "padding": "7px 20px", "align": "center", "justify": "center", "background": "rgb(255, 255, 255)", "color": "rgb(54, 54, 54)", "border": "1px solid rgb(219, 219, 219)", "radius": "290486px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": {"tag": "button", "type": "submit", "text": "", "w": 80, "h": 40}, "children": []}]}]}]}, {"tag": "div", "cls": "field", "rect": [863, 316, 346, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [863, 316, 346, 19], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Invisible", "control": null, "children": [{"tag": "input", "cls": "switch is-info is-small is-rounded is-outlined", "rect": [863, 316, 13, 13], "style": {"display": "block", "color": "rgb(0, 0, 0)", "fontSize": "13.3333px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": {"tag": "input", "type": "checkbox", "w": 13, "h": 13, "value": "off"}, "children": []}]}]}]}]}, {"tag": "div", "cls": "field is-horizontal", "rect": [356, 368, 853, 40], "style": {"display": "flex", "direction": "row", "margin": "0px 0px 12px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 368, 138, 40], "style": {"display": "block", "padding": "6px 0px 0px", "margin": "0px 24px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Description", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 374, 138, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Description", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [518, 368, 691, 40], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [518, 368, 691, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control is-expanded has-icons-right", "rect": [518, 368, 691, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "input", "cls": "input is-static", "rect": [518, 368, 691, 40], "style": {"display": "inline-flex", "direction": "row", "padding": "7px 40px 7px 0px", "align": "center", "justify": "flex-start", "color": "rgb(54, 54, 54)", "border": "1px solid rgba(0, 0, 0, 0)", "radius": "4px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir", "overflow": "clip"}, "label": "", "control": {"tag": "input", "type": "text", "w": 691, "h": 40, "value": ""}, "children": []}]}]}]}]}, {"tag": "div", "cls": "field is-horizontal", "rect": [356, 420, 853, 40], "style": {"display": "flex", "direction": "row", "margin": "0px 0px 12px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 420, 138, 40], "style": {"display": "block", "padding": "6px 0px 0px", "margin": "0px 24px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Half-life", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 426, 138, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Half-life", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [518, 420, 691, 40], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [518, 420, 691, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control is-expanded has-icons-right", "rect": [518, 420, 691, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "input", "cls": "input is-static", "rect": [518, 420, 691, 40], "style": {"display": "inline-flex", "direction": "row", "padding": "7px 40px 7px 0px", "align": "center", "justify": "flex-start", "color": "rgb(54, 54, 54)", "border": "1px solid rgba(0, 0, 0, 0)", "radius": "4px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir", "overflow": "clip"}, "label": "", "control": {"tag": "input", "type": "text", "w": 691, "h": 40, "value": "5"}, "children": []}]}]}]}]}, {"tag": "div", "cls": "field is-horizontal", "rect": [356, 472, 853, 54], "style": {"display": "flex", "direction": "row", "margin": "0px 0px 12px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 472, 138, 54], "style": {"display": "block", "padding": "6px 0px 0px", "margin": "0px 24px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Movement", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 478, 138, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Movement", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [518, 472, 691, 54], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field is-grouped", "rect": [518, 472, 466, 54], "style": {"display": "flex", "direction": "row", "margin": "0px 12px 0px 0px", "justify": "flex-start", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control", "rect": [518, 472, 50, 54], "style": {"display": "block", "margin": "0px 12px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Speed", "control": null, "children": []}, {"tag": "div", "cls": "field", "rect": [581, 472, 242, 54], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control is-expanded has-icons-right", "rect": [581, 472, 242, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "input", "cls": "input is-static", "rect": [581, 472, 242, 40], "style": {"display": "inline-flex", "direction": "row", "padding": "7px 40px 7px 0px", "align": "center", "justify": "flex-start", "color": "rgb(54, 54, 54)", "border": "1px solid rgba(0, 0, 0, 0)", "radius": "4px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir", "overflow": "clip"}, "label": "", "control": {"tag": "input", "type": "text", "w": 242, "h": 40, "value": "0.5"}, "children": []}]}]}]}, {"tag": "div", "cls": "field", "rect": [997, 472, 212, 54], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control", "rect": [997, 472, 212, 54], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": []}]}]}]}, {"tag": "div", "cls": "field is-horizontal", "rect": [356, 538, 853, 44], "style": {"display": "flex", "direction": "row", "margin": "0px 0px 12px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 538, 138, 44], "style": {"display": "block", "padding": "6px 0px 0px", "margin": "0px 24px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Boundary conditions", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 544, 138, 38], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Boundary conditions", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [518, 538, 691, 44], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [518, 538, 691, 44], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [518, 538, 691, 19], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Toric", "control": null, "children": [{"tag": "input", "cls": "switch is-info is-small is-rounded is-outlined", "rect": [518, 538, 13, 13], "style": {"display": "block", "color": "rgb(0, 0, 0)", "fontSize": "13.3333px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": {"tag": "input", "type": "checkbox", "w": 13, "h": 13, "value": "on"}, "children": []}]}]}]}]}, {"tag": "div", "cls": "field is-horizontal", "rect": [356, 594, 853, 60], "style": {"display": "flex", "direction": "row", "margin": "0px 0px 12px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 594, 142, 60], "style": {"display": "block", "padding": "6px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Formula", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 600, 142, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Formula", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [498, 594, 711, 60], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [508, 594, 53, 60], "style": {"display": "block", "margin": "0px 10px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control", "rect": [508, 594, 53, 30], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "button", "cls": "button is-info is-small", "rect": [508, 594, 53, 30], "style": {"display": "inline-flex", "direction": "row", "padding": "5px 12px", "align": "center", "justify": "center", "background": "rgb(101, 51, 167)", "color": "rgb(255, 255, 255)", "border": "1px solid rgba(0, 0, 0, 0)", "radius": "2px", "fontSize": "12px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Help", "control": {"tag": "button", "type": "submit", "text": "Help", "w": 53, "h": 30}, "children": []}]}]}, {"tag": "div", "cls": "field centy-formula", "rect": [572, 594, 627, 60], "style": {"display": "block", "margin": "0px 10px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control is-expanded has-icons-right tooltip is-tooltip-activ", "rect": [572, 594, 627, 60], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "textarea", "cls": "textarea is-static is-danger has-text-danger", "rect": [572, 594, 627, 60], "style": {"display": "block", "padding": "11px", "align": "center", "justify": "flex-start", "background": "rgb(242, 241, 247)", "color": "rgb(210, 65, 147)", "border": "1px solid rgb(210, 65, 147)", "radius": "4px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir", "overflow": "auto hidden"}, "label": "", "control": {"tag": "textarea", "type": "textarea", "w": 627, "h": 60, "value": ""}, "children": []}]}]}]}]}, {"tag": "div", "cls": "field", "rect": [356, 668, 853, 2], "style": {"display": "block", "margin": "14.4px 0px 11.2px", "border": "2px solid rgb(50, 115, 220)", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": []}, {"tag": "div", "cls": "field is-horizontal", "rect": [356, 682, 853, 40], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field-label is-normal", "rect": [356, 682, 138, 40], "style": {"display": "block", "padding": "6px 0px 0px", "margin": "0px 24px 0px 0px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "Opacity (%)", "control": null, "children": [{"tag": "label", "cls": "label", "rect": [356, 688, 138, 19], "style": {"display": "block", "color": "rgb(54, 54, 54)", "fontSize": "16px", "fontWeight": "700", "fontFamily": "Avenir"}, "label": "Opacity (%)", "control": null, "children": []}]}, {"tag": "div", "cls": "field-body", "rect": [518, 682, 691, 40], "style": {"display": "flex", "direction": "row", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "field", "rect": [518, 682, 691, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "div", "cls": "control is-expanded has-icons-right", "rect": [518, 682, 691, 40], "style": {"display": "block", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir"}, "label": "", "control": null, "children": [{"tag": "input", "cls": "input is-static", "rect": [518, 682, 691, 40], "style": {"display": "inline-flex", "direction": "row", "padding": "7px 40px 7px 0px", "align": "center", "justify": "flex-start", "color": "rgb(54, 54, 54)", "border": "1px solid rgba(0, 0, 0, 0)", "radius": "4px", "fontSize": "16px", "fontWeight": "400", "fontFamily": "Avenir", "overflow": "clip"}, "label": "", "control": {"tag": "input", "type": "text", "w": 691, "h": 40, "value": "100"}, "children": []}]}]}]}]}]}}
+{
+ "viewport": [
+  1280,
+  900
+ ],
+ "tree": {
+  "tag": "div",
+  "cls": "column is-6",
+  "rect": [
+   332,
+   140,
+   901,
+   892
+  ],
+  "style": {
+   "display": "block",
+   "padding": "8px",
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "fontFamily": "Avenir"
+  },
+  "label": "",
+  "control": null,
+  "children": [
+   {
+    "tag": "div",
+    "cls": "tabs is-boxed is-fullwidth",
+    "rect": [
+     340,
+     148,
+     885,
+     42
+    ],
+    "style": {
+     "display": "flex",
+     "direction": "row",
+     "margin": "0px 0px 24px",
+     "align": "stretch",
+     "justify": "space-between",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "fontFamily": "Avenir",
+     "overflow": "auto hidden"
+    },
+    "label": "",
+    "control": null,
+    "children": [
+     {
+      "tag": "li",
+      "cls": "",
+      "rect": [
+       340,
+       148,
+       314,
+       41
+      ],
+      "style": {
+       "display": "block",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "fontFamily": "Avenir"
+      },
+      "label": "",
+      "control": null,
+      "children": []
+     },
+     {
+      "tag": "li",
+      "cls": "is-active",
+      "rect": [
+       654,
+       148,
+       277,
+       41
+      ],
+      "style": {
+       "display": "block",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "fontFamily": "Avenir"
+      },
+      "label": "",
+      "control": null,
+      "children": []
+     },
+     {
+      "tag": "li",
+      "cls": "",
+      "rect": [
+       931,
+       148,
+       294,
+       41
+      ],
+      "style": {
+       "display": "block",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "fontFamily": "Avenir"
+      },
+      "label": "",
+      "control": null,
+      "children": []
+     }
+    ]
+   },
+   {
+    "tag": "div",
+    "cls": "column is-full",
+    "rect": [
+     340,
+     214,
+     885,
+     810
+    ],
+    "style": {
+     "display": "block",
+     "padding": "8px",
+     "fontSize": "16px",
+     "fontWeight": "400",
+     "fontFamily": "Avenir"
+    },
+    "label": "",
+    "control": null,
+    "children": [
+     {
+      "tag": "div",
+      "cls": "tabs is-boxed editor",
+      "rect": [
+       348,
+       222,
+       869,
+       42
+      ],
+      "style": {
+       "display": "flex",
+       "direction": "row",
+       "align": "stretch",
+       "justify": "space-between",
+       "radius": "0px 0px 10px",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "fontFamily": "Avenir",
+       "overflow": "auto hidden"
+      },
+      "label": "",
+      "control": null,
+      "children": [
+       {
+        "tag": "li",
+        "cls": "is-active",
+        "rect": [
+         348,
+         222,
+         103,
+         41
+        ],
+        "style": {
+         "display": "block",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": []
+       }
+      ]
+     },
+     {
+      "tag": "div",
+      "cls": "box editor",
+      "rect": [
+       348,
+       264,
+       869,
+       752
+      ],
+      "style": {
+       "display": "block",
+       "padding": "0px 8px 8px",
+       "background": "rgb(242, 241, 247)",
+       "radius": "0px 6px 6px",
+       "fontSize": "16px",
+       "fontWeight": "400",
+       "fontFamily": "Avenir"
+      },
+      "label": "",
+      "control": null,
+      "children": [
+       {
+        "tag": "div",
+        "cls": "field is-horizontal",
+        "rect": [
+         356,
+         264,
+         853,
+         40
+        ],
+        "style": {
+         "display": "flex",
+         "direction": "row",
+         "margin": "0px 0px 12px",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": [
+         {
+          "tag": "div",
+          "cls": "field-label is-normal",
+          "rect": [
+           356,
+           264,
+           138,
+           40
+          ],
+          "style": {
+           "display": "block",
+           "padding": "6px 0px 0px",
+           "margin": "0px 24px 0px 0px",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "Name",
+          "control": null,
+          "children": [
+           {
+            "tag": "label",
+            "cls": "label",
+            "rect": [
+             356,
+             270,
+             138,
+             19
+            ],
+            "style": {
+             "display": "block",
+             "color": "rgb(54, 54, 54)",
+             "fontSize": "16px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Name",
+            "control": null,
+            "children": []
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "cls": "field-body",
+          "rect": [
+           518,
+           264,
+           691,
+           40
+          ],
+          "style": {
+           "display": "flex",
+           "direction": "row",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "",
+          "control": null,
+          "children": [
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             518,
+             264,
+             384,
+             40
+            ],
+            "style": {
+             "display": "block",
+             "margin": "0px 12px 0px 0px",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control is-expanded has-icons-right",
+              "rect": [
+               518,
+               264,
+               384,
+               40
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "input",
+                "cls": "input is-static",
+                "rect": [
+                 518,
+                 264,
+                 384,
+                 40
+                ],
+                "style": {
+                 "display": "inline-flex",
+                 "direction": "row",
+                 "padding": "7px 40px 7px 0px",
+                 "align": "center",
+                 "justify": "flex-start",
+                 "color": "rgb(54, 54, 54)",
+                 "border": "1px solid rgba(0, 0, 0, 0)",
+                 "radius": "4px",
+                 "fontSize": "16px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir",
+                 "overflow": "clip"
+                },
+                "label": "",
+                "control": {
+                 "tag": "input",
+                 "type": "text",
+                 "w": 384,
+                 "h": 40,
+                 "value": "influx"
+                },
+                "children": []
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             914,
+             264,
+             295,
+             40
+            ],
+            "style": {
+             "display": "block",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control",
+              "rect": [
+               914,
+               264,
+               295,
+               19
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "ID = 0",
+              "control": null,
+              "children": [
+               {
+                "tag": "label",
+                "cls": "label",
+                "rect": [
+                 914,
+                 264,
+                 295,
+                 19
+                ],
+                "style": {
+                 "display": "block",
+                 "color": "rgb(54, 54, 54)",
+                 "fontSize": "16px",
+                 "fontWeight": "700",
+                 "fontFamily": "Avenir"
+                },
+                "label": "ID = 0",
+                "control": null,
+                "children": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "div",
+        "cls": "field is-horizontal",
+        "rect": [
+         356,
+         316,
+         853,
+         40
+        ],
+        "style": {
+         "display": "flex",
+         "direction": "row",
+         "margin": "0px 0px 12px",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": [
+         {
+          "tag": "div",
+          "cls": "field-label is-normal",
+          "rect": [
+           356,
+           316,
+           138,
+           40
+          ],
+          "style": {
+           "display": "block",
+           "padding": "6px 0px 0px",
+           "margin": "0px 24px 0px 0px",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "Display",
+          "control": null,
+          "children": [
+           {
+            "tag": "label",
+            "cls": "label",
+            "rect": [
+             356,
+             322,
+             138,
+             19
+            ],
+            "style": {
+             "display": "block",
+             "color": "rgb(54, 54, 54)",
+             "fontSize": "16px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Display",
+            "control": null,
+            "children": []
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "cls": "field-body",
+          "rect": [
+           518,
+           316,
+           691,
+           40
+          ],
+          "style": {
+           "display": "flex",
+           "direction": "row",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "",
+          "control": null,
+          "children": [
+           {
+            "tag": "div",
+            "cls": "field has-addons",
+            "rect": [
+             518,
+             316,
+             333,
+             40
+            ],
+            "style": {
+             "display": "flex",
+             "direction": "row",
+             "margin": "0px 12px 0px 0px",
+             "justify": "flex-start",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control",
+              "rect": [
+               518,
+               316,
+               80,
+               40
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "div",
+                "cls": "dropdown",
+                "rect": [
+                 518,
+                 316,
+                 80,
+                 40
+                ],
+                "style": {
+                 "display": "inline-flex",
+                 "direction": "row",
+                 "fontSize": "16px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir"
+                },
+                "label": "",
+                "control": null,
+                "children": [
+                 {
+                  "tag": "button",
+                  "cls": "button is-rounded",
+                  "rect": [
+                   518,
+                   316,
+                   80,
+                   40
+                  ],
+                  "style": {
+                   "display": "inline-flex",
+                   "direction": "row",
+                   "padding": "7px 20px",
+                   "align": "center",
+                   "justify": "center",
+                   "background": "rgb(255, 255, 255)",
+                   "color": "rgb(54, 54, 54)",
+                   "border": "1px solid rgb(219, 219, 219)",
+                   "radius": "290486px",
+                   "fontSize": "16px",
+                   "fontWeight": "400",
+                   "fontFamily": "Avenir"
+                  },
+                  "label": "",
+                  "control": {
+                   "tag": "button",
+                   "type": "submit",
+                   "text": "",
+                   "w": 80,
+                   "h": 40
+                  },
+                  "children": []
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             863,
+             316,
+             346,
+             40
+            ],
+            "style": {
+             "display": "block",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "field",
+              "rect": [
+               863,
+               316,
+               346,
+               19
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "Invisible",
+              "control": null,
+              "children": [
+               {
+                "tag": "input",
+                "cls": "switch is-info is-small is-rounded is-outlined",
+                "rect": [
+                 863,
+                 316,
+                 13,
+                 13
+                ],
+                "style": {
+                 "display": "block",
+                 "color": "rgb(0, 0, 0)",
+                 "fontSize": "13.3333px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir"
+                },
+                "label": "",
+                "control": {
+                 "tag": "input",
+                 "type": "checkbox",
+                 "w": 13,
+                 "h": 13,
+                 "value": "off"
+                },
+                "children": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "div",
+        "cls": "field is-horizontal",
+        "rect": [
+         356,
+         368,
+         853,
+         40
+        ],
+        "style": {
+         "display": "flex",
+         "direction": "row",
+         "margin": "0px 0px 12px",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": [
+         {
+          "tag": "div",
+          "cls": "field-label is-normal",
+          "rect": [
+           356,
+           368,
+           138,
+           40
+          ],
+          "style": {
+           "display": "block",
+           "padding": "6px 0px 0px",
+           "margin": "0px 24px 0px 0px",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "Description",
+          "control": null,
+          "children": [
+           {
+            "tag": "label",
+            "cls": "label",
+            "rect": [
+             356,
+             374,
+             138,
+             19
+            ],
+            "style": {
+             "display": "block",
+             "color": "rgb(54, 54, 54)",
+             "fontSize": "16px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Description",
+            "control": null,
+            "children": []
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "cls": "field-body",
+          "rect": [
+           518,
+           368,
+           691,
+           40
+          ],
+          "style": {
+           "display": "flex",
+           "direction": "row",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "",
+          "control": null,
+          "children": [
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             518,
+             368,
+             691,
+             40
+            ],
+            "style": {
+             "display": "block",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control is-expanded has-icons-right",
+              "rect": [
+               518,
+               368,
+               691,
+               40
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "input",
+                "cls": "input is-static",
+                "rect": [
+                 518,
+                 368,
+                 691,
+                 40
+                ],
+                "style": {
+                 "display": "inline-flex",
+                 "direction": "row",
+                 "padding": "7px 40px 7px 0px",
+                 "align": "center",
+                 "justify": "flex-start",
+                 "color": "rgb(54, 54, 54)",
+                 "border": "1px solid rgba(0, 0, 0, 0)",
+                 "radius": "4px",
+                 "fontSize": "16px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir",
+                 "overflow": "clip"
+                },
+                "label": "",
+                "control": {
+                 "tag": "input",
+                 "type": "text",
+                 "w": 691,
+                 "h": 40,
+                 "value": ""
+                },
+                "children": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "div",
+        "cls": "field is-horizontal",
+        "rect": [
+         356,
+         420,
+         853,
+         40
+        ],
+        "style": {
+         "display": "flex",
+         "direction": "row",
+         "margin": "0px 0px 12px",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": [
+         {
+          "tag": "div",
+          "cls": "field-label is-normal",
+          "rect": [
+           356,
+           420,
+           138,
+           40
+          ],
+          "style": {
+           "display": "block",
+           "padding": "6px 0px 0px",
+           "margin": "0px 24px 0px 0px",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "Half-life",
+          "control": null,
+          "children": [
+           {
+            "tag": "label",
+            "cls": "label",
+            "rect": [
+             356,
+             426,
+             138,
+             19
+            ],
+            "style": {
+             "display": "block",
+             "color": "rgb(54, 54, 54)",
+             "fontSize": "16px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Half-life",
+            "control": null,
+            "children": []
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "cls": "field-body",
+          "rect": [
+           518,
+           420,
+           691,
+           40
+          ],
+          "style": {
+           "display": "flex",
+           "direction": "row",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "",
+          "control": null,
+          "children": [
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             518,
+             420,
+             691,
+             40
+            ],
+            "style": {
+             "display": "block",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control is-expanded has-icons-right",
+              "rect": [
+               518,
+               420,
+               691,
+               40
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "input",
+                "cls": "input is-static",
+                "rect": [
+                 518,
+                 420,
+                 691,
+                 40
+                ],
+                "style": {
+                 "display": "inline-flex",
+                 "direction": "row",
+                 "padding": "7px 40px 7px 0px",
+                 "align": "center",
+                 "justify": "flex-start",
+                 "color": "rgb(54, 54, 54)",
+                 "border": "1px solid rgba(0, 0, 0, 0)",
+                 "radius": "4px",
+                 "fontSize": "16px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir",
+                 "overflow": "clip"
+                },
+                "label": "",
+                "control": {
+                 "tag": "input",
+                 "type": "text",
+                 "w": 691,
+                 "h": 40,
+                 "value": "5"
+                },
+                "children": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "div",
+        "cls": "field is-horizontal",
+        "rect": [
+         356,
+         472,
+         853,
+         54
+        ],
+        "style": {
+         "display": "flex",
+         "direction": "row",
+         "margin": "0px 0px 12px",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": [
+         {
+          "tag": "div",
+          "cls": "field-label is-normal",
+          "rect": [
+           356,
+           472,
+           138,
+           54
+          ],
+          "style": {
+           "display": "block",
+           "padding": "6px 0px 0px",
+           "margin": "0px 24px 0px 0px",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "Movement",
+          "control": null,
+          "children": [
+           {
+            "tag": "label",
+            "cls": "label",
+            "rect": [
+             356,
+             478,
+             138,
+             19
+            ],
+            "style": {
+             "display": "block",
+             "color": "rgb(54, 54, 54)",
+             "fontSize": "16px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Movement",
+            "control": null,
+            "children": []
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "cls": "field-body",
+          "rect": [
+           518,
+           472,
+           691,
+           54
+          ],
+          "style": {
+           "display": "flex",
+           "direction": "row",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "",
+          "control": null,
+          "children": [
+           {
+            "tag": "div",
+            "cls": "field is-grouped",
+            "rect": [
+             518,
+             472,
+             466,
+             54
+            ],
+            "style": {
+             "display": "flex",
+             "direction": "row",
+             "margin": "0px 12px 0px 0px",
+             "justify": "flex-start",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control",
+              "rect": [
+               518,
+               472,
+               50,
+               54
+              ],
+              "style": {
+               "display": "block",
+               "margin": "0px 12px 0px 0px",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "Speed",
+              "control": null,
+              "children": []
+             },
+             {
+              "tag": "div",
+              "cls": "field",
+              "rect": [
+               581,
+               472,
+               242,
+               54
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "div",
+                "cls": "control is-expanded has-icons-right",
+                "rect": [
+                 581,
+                 472,
+                 242,
+                 40
+                ],
+                "style": {
+                 "display": "block",
+                 "fontSize": "16px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir"
+                },
+                "label": "",
+                "control": null,
+                "children": [
+                 {
+                  "tag": "input",
+                  "cls": "input is-static",
+                  "rect": [
+                   581,
+                   472,
+                   242,
+                   40
+                  ],
+                  "style": {
+                   "display": "inline-flex",
+                   "direction": "row",
+                   "padding": "7px 40px 7px 0px",
+                   "align": "center",
+                   "justify": "flex-start",
+                   "color": "rgb(54, 54, 54)",
+                   "border": "1px solid rgba(0, 0, 0, 0)",
+                   "radius": "4px",
+                   "fontSize": "16px",
+                   "fontWeight": "400",
+                   "fontFamily": "Avenir",
+                   "overflow": "clip"
+                  },
+                  "label": "",
+                  "control": {
+                   "tag": "input",
+                   "type": "text",
+                   "w": 242,
+                   "h": 40,
+                   "value": "0.5"
+                  },
+                  "children": []
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             997,
+             472,
+             212,
+             54
+            ],
+            "style": {
+             "display": "block",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control",
+              "rect": [
+               997,
+               472,
+               212,
+               54
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "div",
+        "cls": "column is-full",
+        "rect": [
+         356,
+         538,
+         853,
+         343
+        ],
+        "style": {
+         "display": "block",
+         "padding": "8px",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "Boundary conditions",
+        "control": null,
+        "children": [
+         {
+          "tag": "label",
+          "cls": "label",
+          "rect": [
+           364,
+           546,
+           837,
+           19
+          ],
+          "style": {
+           "display": "block",
+           "margin": "0px 0px 8px",
+           "color": "rgb(54, 54, 54)",
+           "fontSize": "16px",
+           "fontWeight": "700",
+           "fontFamily": "Avenir"
+          },
+          "label": "Boundary conditions",
+          "control": null,
+          "children": []
+         }
+        ]
+       },
+       {
+        "tag": "div",
+        "cls": "field is-horizontal",
+        "rect": [
+         356,
+         881,
+         853,
+         60
+        ],
+        "style": {
+         "display": "flex",
+         "direction": "row",
+         "margin": "0px 0px 12px",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": [
+         {
+          "tag": "div",
+          "cls": "field-label is-normal",
+          "rect": [
+           356,
+           881,
+           142,
+           60
+          ],
+          "style": {
+           "display": "block",
+           "padding": "6px 0px 0px",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "Formula",
+          "control": null,
+          "children": [
+           {
+            "tag": "label",
+            "cls": "label",
+            "rect": [
+             356,
+             887,
+             142,
+             19
+            ],
+            "style": {
+             "display": "block",
+             "color": "rgb(54, 54, 54)",
+             "fontSize": "16px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Formula",
+            "control": null,
+            "children": []
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "cls": "field-body",
+          "rect": [
+           498,
+           881,
+           711,
+           60
+          ],
+          "style": {
+           "display": "flex",
+           "direction": "row",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "",
+          "control": null,
+          "children": [
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             508,
+             881,
+             53,
+             60
+            ],
+            "style": {
+             "display": "block",
+             "margin": "0px 10px",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control",
+              "rect": [
+               508,
+               881,
+               53,
+               30
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "button",
+                "cls": "button is-info is-small",
+                "rect": [
+                 508,
+                 881,
+                 53,
+                 30
+                ],
+                "style": {
+                 "display": "inline-flex",
+                 "direction": "row",
+                 "padding": "5px 12px",
+                 "align": "center",
+                 "justify": "center",
+                 "background": "rgb(101, 51, 167)",
+                 "color": "rgb(255, 255, 255)",
+                 "border": "1px solid rgba(0, 0, 0, 0)",
+                 "radius": "2px",
+                 "fontSize": "12px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir"
+                },
+                "label": "Help",
+                "control": {
+                 "tag": "button",
+                 "type": "submit",
+                 "text": "Help",
+                 "w": 53,
+                 "h": 30
+                },
+                "children": []
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "div",
+            "cls": "field centy-formula",
+            "rect": [
+             572,
+             881,
+             627,
+             60
+            ],
+            "style": {
+             "display": "block",
+             "margin": "0px 10px 0px 0px",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control is-expanded has-icons-right tooltip is-tooltip-activ",
+              "rect": [
+               572,
+               881,
+               627,
+               60
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "textarea",
+                "cls": "textarea is-static is-danger has-text-danger",
+                "rect": [
+                 572,
+                 881,
+                 627,
+                 60
+                ],
+                "style": {
+                 "display": "block",
+                 "padding": "11px",
+                 "align": "center",
+                 "justify": "flex-start",
+                 "background": "rgb(242, 241, 247)",
+                 "color": "rgb(210, 65, 147)",
+                 "border": "1px solid rgb(210, 65, 147)",
+                 "radius": "4px",
+                 "fontSize": "16px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir",
+                 "overflow": "auto hidden"
+                },
+                "label": "",
+                "control": {
+                 "tag": "textarea",
+                 "type": "textarea",
+                 "w": 627,
+                 "h": 60,
+                 "value": ""
+                },
+                "children": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "div",
+        "cls": "field",
+        "rect": [
+         356,
+         955,
+         853,
+         2
+        ],
+        "style": {
+         "display": "block",
+         "margin": "14.4px 0px 11.2px",
+         "border": "2px solid rgb(50, 115, 220)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": []
+       },
+       {
+        "tag": "div",
+        "cls": "field is-horizontal",
+        "rect": [
+         356,
+         968,
+         853,
+         40
+        ],
+        "style": {
+         "display": "flex",
+         "direction": "row",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "fontFamily": "Avenir"
+        },
+        "label": "",
+        "control": null,
+        "children": [
+         {
+          "tag": "div",
+          "cls": "field-label is-normal",
+          "rect": [
+           356,
+           968,
+           138,
+           40
+          ],
+          "style": {
+           "display": "block",
+           "padding": "6px 0px 0px",
+           "margin": "0px 24px 0px 0px",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "Opacity (%)",
+          "control": null,
+          "children": [
+           {
+            "tag": "label",
+            "cls": "label",
+            "rect": [
+             356,
+             974,
+             138,
+             19
+            ],
+            "style": {
+             "display": "block",
+             "color": "rgb(54, 54, 54)",
+             "fontSize": "16px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Opacity (%)",
+            "control": null,
+            "children": []
+           }
+          ]
+         },
+         {
+          "tag": "div",
+          "cls": "field-body",
+          "rect": [
+           518,
+           968,
+           691,
+           40
+          ],
+          "style": {
+           "display": "flex",
+           "direction": "row",
+           "fontSize": "16px",
+           "fontWeight": "400",
+           "fontFamily": "Avenir"
+          },
+          "label": "",
+          "control": null,
+          "children": [
+           {
+            "tag": "div",
+            "cls": "field",
+            "rect": [
+             518,
+             968,
+             691,
+             40
+            ],
+            "style": {
+             "display": "block",
+             "fontSize": "16px",
+             "fontWeight": "400",
+             "fontFamily": "Avenir"
+            },
+            "label": "",
+            "control": null,
+            "children": [
+             {
+              "tag": "div",
+              "cls": "control is-expanded has-icons-right",
+              "rect": [
+               518,
+               968,
+               691,
+               40
+              ],
+              "style": {
+               "display": "block",
+               "fontSize": "16px",
+               "fontWeight": "400",
+               "fontFamily": "Avenir"
+              },
+              "label": "",
+              "control": null,
+              "children": [
+               {
+                "tag": "input",
+                "cls": "input is-static",
+                "rect": [
+                 518,
+                 968,
+                 691,
+                 40
+                ],
+                "style": {
+                 "display": "inline-flex",
+                 "direction": "row",
+                 "padding": "7px 40px 7px 0px",
+                 "align": "center",
+                 "justify": "flex-start",
+                 "color": "rgb(54, 54, 54)",
+                 "border": "1px solid rgba(0, 0, 0, 0)",
+                 "radius": "4px",
+                 "fontSize": "16px",
+                 "fontWeight": "400",
+                 "fontFamily": "Avenir",
+                 "overflow": "clip"
+                },
+                "label": "",
+                "control": {
+                 "tag": "input",
+                 "type": "text",
+                 "w": 691,
+                 "h": 40,
+                 "value": "100"
+                },
+                "children": []
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

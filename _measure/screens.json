@@ -8,7 +8,7 @@
     "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/SimulatorViewController.kt",
     "anchor": "class SimulatorViewController",
     "note": "Espace de travail complet de l'onglet Simulation : barre principale, barres d'outils, barre de temps, barre d'affichage, journal et canevas.",
-    "measured_at": "2026-12-09"
+    "measured_at": "2026-12-11"
   },
   {
     "key": "model",
@@ -19,7 +19,7 @@
     "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt",
     "anchor": "class ModelController",
     "note": "Espace de travail de l'onglet Modèle en mode normal : barre principale, en-tête d'édition, colonne de structure (agents, champs, comportements) et zone d'édition.",
-    "measured_at": "2026-12-09"
+    "measured_at": "2026-12-11"
   },
   {
     "key": "model-expert",
@@ -30,7 +30,7 @@
     "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/ModelController.kt",
     "anchor": "private fun showModifiers(visible: Boolean)",
     "note": "Même espace de travail avec « Expert Mode » coché : la section « Simulation modifiers » et ses commandes apparaissent, les blocs de programmation sont dépliés. C'est le sur-ensemble du mode normal.",
-    "measured_at": "2026-12-09"
+    "measured_at": "2026-12-11"
   },
   {
     "key": "editor-agent",
@@ -41,7 +41,7 @@
     "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/GrainEditController.kt",
     "anchor": "class GrainEditController",
     "note": "Éditeur d'un agent : informations, affichage, description, demi-vie, déplacement, conditions aux limites, productions, influences, perméabilité, propriétés.",
-    "measured_at": "2026-12-09"
+    "measured_at": "2026-12-11"
   },
   {
     "key": "editor-behaviour",
@@ -52,7 +52,7 @@
     "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/BehaviourEditController.kt",
     "anchor": "class BehaviourEditController",
     "note": "Éditeur d'un comportement : nom, description, conditions (âge, seuils de champs, nombre de voisins), conditions aux limites, réactions (réactif, direction, produit, transfert de propriété), vitesse, influences de champs.",
-    "measured_at": "2026-12-09"
+    "measured_at": "2026-12-11"
   },
   {
     "key": "editor-field",
@@ -63,7 +63,7 @@
     "source": "web/src/jsMain/kotlin/com/centyllion/client/controller/model/FieldEditController.kt",
     "anchor": "class FieldEditController",
     "note": "Éditeur d'un champ : nom, identifiant, affichage, description, demi-vie, déplacement, domaine torique, formule d'évolution, opacité.",
-    "measured_at": "2026-12-09"
+    "measured_at": "2026-12-11"
   },
   {
     "key": "editor-modifier",
