@@ -10,7 +10,7 @@
    24,
    24,
    1377,
-   1324
+   1335
   ],
   "style": {
    "display": "flex",
@@ -745,7 +745,7 @@
      24,
      80,
      1377,
-     1268
+     1279
     ],
     "style": {
      "display": "block",
@@ -894,7 +894,7 @@
        32,
        140,
        1361,
-       1200
+       1211
       ],
       "style": {
        "display": "block",
@@ -913,7 +913,7 @@
          32,
          140,
          1361,
-         1200
+         1211
         ],
         "style": {
          "display": "flex",
@@ -6486,7 +6486,7 @@
            372,
            140,
            681,
-           1200
+           1211
           ],
           "style": {
            "display": "block",
@@ -6581,18 +6581,39 @@
             ]
            },
            {
+            "tag": "label",
+            "cls": "label is-size-7",
+            "rect": [
+             390,
+             222,
+             645,
+             14
+            ],
+            "style": {
+             "display": "block",
+             "margin": "0px 0px 3.2px",
+             "color": "rgb(47, 158, 68)",
+             "fontSize": "12px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Simulation",
+            "control": null,
+            "children": []
+           },
+           {
             "tag": "div",
             "cls": "columns is-multiline",
             "rect": [
-             372,
-             206,
-             681,
+             382,
+             231,
+             661,
              1110
             ],
             "style": {
              "display": "flex",
              "direction": "row",
-             "margin": "-8px -8px 16px",
+             "margin": "-8px",
              "wrap": "wrap",
              "fontSize": "16px",
              "fontWeight": "400",
@@ -6605,9 +6626,9 @@
               "tag": "div",
               "cls": "column is-full",
               "rect": [
-               372,
-               206,
-               681,
+               382,
+               231,
+               661,
                139
               ],
               "style": {
@@ -6624,9 +6645,9 @@
                 "tag": "div",
                 "cls": "level",
                 "rect": [
-                 380,
-                 214,
-                 665,
+                 390,
+                 239,
+                 645,
                  52
                 ],
                 "style": {
@@ -6646,8 +6667,8 @@
                   "tag": "div",
                   "cls": "level-left",
                   "rect": [
-                   380,
-                   214,
+                   390,
+                   239,
                    553,
                    52
                   ],
@@ -6667,8 +6688,8 @@
                     "tag": "div",
                     "cls": "field has-addons level-item",
                     "rect": [
-                     380,
-                     214,
+                     390,
+                     239,
                      236,
                      40
                     ],
@@ -6689,8 +6710,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       380,
-                       214,
+                       390,
+                       239,
                        48,
                        40
                       ],
@@ -6708,8 +6729,8 @@
                         "tag": "button",
                         "cls": "button is-rounded centy-tooltip is-primary",
                         "rect": [
-                         380,
-                         214,
+                         390,
+                         239,
                          48,
                          40
                         ],
@@ -6743,8 +6764,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       427,
-                       214,
+                       437,
+                       239,
                        48,
                        40
                       ],
@@ -6762,8 +6783,8 @@
                         "tag": "button",
                         "cls": "button is-rounded is-primary centy-tooltip",
                         "rect": [
-                         427,
-                         214,
+                         437,
+                         239,
                          48,
                          40
                         ],
@@ -6796,8 +6817,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       474,
-                       214,
+                       484,
+                       239,
                        48,
                        40
                       ],
@@ -6815,8 +6836,8 @@
                         "tag": "button",
                         "cls": "button is-rounded is-primary centy-tooltip",
                         "rect": [
-                         474,
-                         214,
+                         484,
+                         239,
                          48,
                          40
                         ],
@@ -6849,8 +6870,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       521,
-                       214,
+                       531,
+                       239,
                        48,
                        40
                       ],
@@ -6868,8 +6889,8 @@
                         "tag": "button",
                         "cls": "button is-rounded is-warning centy-tooltip",
                         "rect": [
-                         521,
-                         214,
+                         531,
+                         239,
                          48,
                          40
                         ],
@@ -6902,8 +6923,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       568,
-                       214,
+                       578,
+                       239,
                        48,
                        40
                       ],
@@ -6920,8 +6941,8 @@
                         "tag": "button",
                         "cls": "button is-rounded is-primary centy-tooltip",
                         "rect": [
-                         568,
-                         214,
+                         578,
+                         239,
                          48,
                          40
                         ],
@@ -6957,8 +6978,8 @@
                     "tag": "div",
                     "cls": "control level-item",
                     "rect": [
-                     643,
-                     220,
+                     653,
+                     245,
                      52,
                      40
                     ],
@@ -6979,8 +7000,8 @@
                       "tag": "button",
                       "cls": "button is-rounded is-success centy-tooltip",
                       "rect": [
-                       643,
-                       220,
+                       653,
+                       245,
                        52,
                        40
                       ],
@@ -7014,8 +7035,8 @@
                     "tag": "div",
                     "cls": "field is-grouped level-item",
                     "rect": [
-                     729,
-                     220,
+                     739,
+                     245,
                      204,
                      40
                     ],
@@ -7036,8 +7057,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       729,
-                       220,
+                       739,
+                       245,
                        100,
                        40
                       ],
@@ -7055,8 +7076,8 @@
                         "tag": "input",
                         "cls": "slider is-info is-circle",
                         "rect": [
-                         729,
-                         236,
+                         739,
+                         261,
                          100,
                          8
                         ],
@@ -7087,8 +7108,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       841,
-                       220,
+                       851,
+                       245,
                        92,
                        40
                       ],
@@ -7105,8 +7126,8 @@
                         "tag": "button",
                         "cls": "button is-rounded is-info centy-tooltip",
                         "rect": [
-                         841,
-                         220,
+                         851,
+                         245,
                          92,
                          40
                         ],
@@ -7146,9 +7167,9 @@
                 "tag": "div",
                 "cls": "level",
                 "rect": [
-                 380,
-                 290,
-                 665,
+                 390,
+                 315,
+                 645,
                  47
                 ],
                 "style": {
@@ -7167,9 +7188,9 @@
                   "tag": "div",
                   "cls": "level-left",
                   "rect": [
-                   380,
-                   290,
-                   274,
+                   390,
+                   315,
+                   259,
                    47
                   ],
                   "style": {
@@ -7188,9 +7209,9 @@
                     "tag": "div",
                     "cls": "field is-grouped level-item",
                     "rect": [
-                     396,
-                     290,
-                     246,
+                     406,
+                     315,
+                     231,
                      47
                     ],
                     "style": {
@@ -7215,9 +7236,9 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       407,
-                       304,
-                       83,
+                       417,
+                       329,
+                       68,
                        19
                       ],
                       "style": {
@@ -7227,7 +7248,7 @@
                        "fontWeight": "400",
                        "fontFamily": "Avenir"
                       },
-                      "label": "Saturation",
+                      "label": "Property",
                       "control": null,
                       "children": []
                      },
@@ -7235,8 +7256,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       510,
-                       293,
+                       505,
+                       318,
                        122,
                        40
                       ],
@@ -7253,8 +7274,8 @@
                         "tag": "div",
                         "cls": "dropdown",
                         "rect": [
-                         510,
-                         293,
+                         505,
+                         318,
                          122,
                          40
                         ],
@@ -7272,8 +7293,8 @@
                           "tag": "button",
                           "cls": "button is-rounded",
                           "rect": [
-                           510,
-                           293,
+                           505,
+                           318,
                            122,
                            40
                           ],
@@ -7313,8 +7334,8 @@
                   "tag": "div",
                   "cls": "level-right",
                   "rect": [
-                   937,
-                   293,
+                   927,
+                   318,
                    108,
                    40
                   ],
@@ -7334,8 +7355,8 @@
                     "tag": "div",
                     "cls": "field is-grouped level-item",
                     "rect": [
-                     937,
-                     293,
+                     927,
+                     318,
                      108,
                      40
                     ],
@@ -7355,8 +7376,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       937,
-                       293,
+                       927,
+                       318,
                        48,
                        40
                       ],
@@ -7374,8 +7395,8 @@
                         "tag": "button",
                         "cls": "button is-rounded centy-tooltip",
                         "rect": [
-                         937,
-                         293,
+                         927,
+                         318,
                          48,
                          40
                         ],
@@ -7409,8 +7430,8 @@
                       "tag": "div",
                       "cls": "control",
                       "rect": [
-                       997,
-                       293,
+                       987,
+                       318,
                        48,
                        40
                       ],
@@ -7427,8 +7448,8 @@
                         "tag": "button",
                         "cls": "button is-rounded centy-tooltip",
                         "rect": [
-                         997,
-                         293,
+                         987,
+                         318,
                          48,
                          40
                         ],
@@ -7470,9 +7491,9 @@
               "tag": "div",
               "cls": "column is-full",
               "rect": [
-               372,
-               345,
-               681,
+               382,
+               370,
+               661,
                972
               ],
               "style": {
@@ -7489,9 +7510,9 @@
                 "tag": "div",
                 "cls": "field has-addons",
                 "rect": [
-                 390,
-                 992,
-                 293,
+                 400,
+                 1017,
+                 278,
                  80
                 ],
                 "style": {
@@ -7511,8 +7532,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   390,
-                   992,
+                   400,
+                   1017,
                    48,
                    40
                   ],
@@ -7530,8 +7551,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     390,
-                     992,
+                     400,
+                     1017,
                      48,
                      40
                     ],
@@ -7565,8 +7586,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   437,
-                   992,
+                   447,
+                   1017,
                    48,
                    40
                   ],
@@ -7584,8 +7605,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-outlined is-primary centy-tooltip",
                     "rect": [
-                     437,
-                     992,
+                     447,
+                     1017,
                      48,
                      40
                     ],
@@ -7617,8 +7638,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   484,
-                   992,
+                   494,
+                   1017,
                    48,
                    40
                   ],
@@ -7636,8 +7657,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     484,
-                     992,
+                     494,
+                     1017,
                      48,
                      40
                     ],
@@ -7670,8 +7691,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   531,
-                   992,
+                   541,
+                   1017,
                    48,
                    40
                   ],
@@ -7689,8 +7710,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     531,
-                     992,
+                     541,
+                     1017,
                      48,
                      40
                     ],
@@ -7723,8 +7744,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   578,
-                   992,
+                   588,
+                   1017,
                    48,
                    40
                   ],
@@ -7742,8 +7763,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     578,
-                     992,
+                     588,
+                     1017,
                      48,
                      40
                     ],
@@ -7776,8 +7797,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   625,
-                   992,
+                   400,
+                   1057,
                    48,
                    40
                   ],
@@ -7795,8 +7816,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     625,
-                     992,
+                     400,
+                     1057,
                      48,
                      40
                     ],
@@ -7829,8 +7850,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   390,
-                   1032,
+                   447,
+                   1057,
                    48,
                    40
                   ],
@@ -7847,8 +7868,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     390,
-                     1032,
+                     447,
+                     1057,
                      48,
                      40
                     ],
@@ -7884,8 +7905,8 @@
                 "tag": "label",
                 "cls": "label is-size-7",
                 "rect": [
-                 699,
-                 992,
+                 694,
+                 1017,
                  44,
                  14
                 ],
@@ -7905,8 +7926,8 @@
                 "tag": "div",
                 "cls": "field",
                 "rect": [
-                 699,
-                 1009,
+                 694,
+                 1033,
                  44,
                  19
                 ],
@@ -7923,8 +7944,8 @@
                   "tag": "input",
                   "cls": "switch is-success is-small is-rounded",
                   "rect": [
-                   699,
-                   1009,
+                   694,
+                   1033,
                    13,
                    13
                   ],
@@ -7951,8 +7972,8 @@
                 "tag": "div",
                 "cls": "dropdown",
                 "rect": [
-                 749,
-                 992,
+                 745,
+                 1017,
                  93,
                  92
                 ],
@@ -7970,8 +7991,8 @@
                   "tag": "button",
                   "cls": "button is-rounded",
                   "rect": [
-                   749,
-                   992,
+                   745,
+                   1017,
                    93,
                    40
                   ],
@@ -8005,9 +8026,9 @@
                 "tag": "div",
                 "cls": "field has-addons",
                 "rect": [
-                 849,
-                 992,
-                 131,
+                 845,
+                 1017,
+                 126,
                  80
                 ],
                 "style": {
@@ -8027,8 +8048,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   849,
-                   992,
+                   845,
+                   1017,
                    98,
                    40
                   ],
@@ -8046,8 +8067,8 @@
                     "tag": "input",
                     "cls": "input is-rounded",
                     "rect": [
-                     849,
-                     992,
+                     845,
+                     1017,
                      98,
                      40
                     ],
@@ -8082,8 +8103,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   849,
-                   1032,
+                   845,
+                   1057,
                    48,
                    40
                   ],
@@ -8100,8 +8121,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary",
                     "rect": [
-                     849,
-                     1032,
+                     845,
+                     1057,
                      48,
                      40
                     ],
@@ -8137,8 +8158,8 @@
                 "tag": "button",
                 "cls": "button is-rounded is-danger",
                 "rect": [
-                 987,
-                 992,
+                 977,
+                 1017,
                  48,
                  40
                 ],
@@ -8170,8 +8191,8 @@
                 "tag": "div",
                 "cls": "field has-addons",
                 "rect": [
-                 390,
-                 1084,
+                 400,
+                 1109,
                  453,
                  40
                 ],
@@ -8191,8 +8212,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   390,
-                   1084,
+                   400,
+                   1109,
                    102,
                    40
                   ],
@@ -8210,8 +8231,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     390,
-                     1084,
+                     400,
+                     1109,
                      102,
                      40
                     ],
@@ -8245,8 +8266,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   491,
-                   1084,
+                   501,
+                   1109,
                    89,
                    40
                   ],
@@ -8264,8 +8285,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     491,
-                     1084,
+                     501,
+                     1109,
                      89,
                      40
                     ],
@@ -8298,8 +8319,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   578,
-                   1084,
+                   588,
+                   1109,
                    104,
                    40
                   ],
@@ -8317,8 +8338,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-primary centy-tooltip",
                     "rect": [
-                     578,
-                     1084,
+                     588,
+                     1109,
                      104,
                      40
                     ],
@@ -8351,8 +8372,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   682,
-                   1084,
+                   692,
+                   1109,
                    115,
                    40
                   ],
@@ -8370,8 +8391,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-info centy-tooltip",
                     "rect": [
-                     682,
-                     1084,
+                     692,
+                     1109,
                      115,
                      40
                     ],
@@ -8404,8 +8425,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   796,
-                   1084,
+                   806,
+                   1109,
                    48,
                    40
                   ],
@@ -8422,8 +8443,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-info centy-tooltip",
                     "rect": [
-                     796,
-                     1084,
+                     806,
+                     1109,
                      48,
                      40
                     ],
@@ -8459,9 +8480,9 @@
                 "tag": "div",
                 "cls": "field has-addons",
                 "rect": [
-                 390,
-                 1124,
-                 355,
+                 400,
+                 1149,
+                 343,
                  80
                 ],
                 "style": {
@@ -8481,8 +8502,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   390,
-                   1124,
+                   400,
+                   1149,
                    106,
                    40
                   ],
@@ -8500,8 +8521,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-danger centy-tooltip",
                     "rect": [
-                     390,
-                     1124,
+                     400,
+                     1149,
                      106,
                      40
                     ],
@@ -8535,8 +8556,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   495,
-                   1124,
+                   505,
+                   1149,
                    48,
                    40
                   ],
@@ -8554,8 +8575,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-info centy-tooltip",
                     "rect": [
-                     495,
-                     1124,
+                     505,
+                     1149,
                      48,
                      40
                     ],
@@ -8588,8 +8609,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   542,
-                   1124,
+                   552,
+                   1149,
                    48,
                    40
                   ],
@@ -8607,8 +8628,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-info centy-tooltip",
                     "rect": [
-                     542,
-                     1124,
+                     552,
+                     1149,
                      48,
                      40
                     ],
@@ -8641,8 +8662,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   589,
-                   1124,
+                   599,
+                   1149,
                    48,
                    40
                   ],
@@ -8660,8 +8681,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-info centy-tooltip",
                     "rect": [
-                     589,
-                     1124,
+                     599,
+                     1149,
                      48,
                      40
                     ],
@@ -8694,8 +8715,8 @@
                   "tag": "div",
                   "cls": "control",
                   "rect": [
-                   390,
-                   1164,
+                   400,
+                   1189,
                    131,
                    40
                   ],
@@ -8712,8 +8733,8 @@
                     "tag": "button",
                     "cls": "button is-rounded is-warning centy-tooltip",
                     "rect": [
-                     390,
-                     1164,
+                     400,
+                     1189,
                      131,
                      40
                     ],
@@ -8749,9 +8770,9 @@
                 "tag": "label",
                 "cls": "label is-size-7",
                 "rect": [
-                 772,
-                 1128,
-                 98,
+                 770,
+                 1152,
+                 89,
                  84
                 ],
                 "style": {
@@ -8769,8 +8790,8 @@
                 "tag": "label",
                 "cls": "label is-size-7",
                 "rect": [
-                 885,
-                 1130,
+                 875,
+                 1154,
                  44,
                  14
                 ],
@@ -8790,8 +8811,8 @@
                 "tag": "div",
                 "cls": "field",
                 "rect": [
-                 885,
-                 1146,
+                 875,
+                 1171,
                  44,
                  19
                 ],
@@ -8808,8 +8829,8 @@
                   "tag": "input",
                   "cls": "switch is-info is-small is-rounded",
                   "rect": [
-                   885,
-                   1146,
+                   875,
+                   1171,
                    13,
                    13
                   ],
@@ -8836,8 +8857,8 @@
                 "tag": "label",
                 "cls": "label is-size-7",
                 "rect": [
-                 948,
-                 1130,
+                 938,
+                 1154,
                  78,
                  14
                 ],
@@ -8857,8 +8878,8 @@
                 "tag": "div",
                 "cls": "field",
                 "rect": [
-                 948,
-                 1146,
+                 938,
+                 1171,
                  78,
                  19
                 ],
@@ -8875,8 +8896,8 @@
                   "tag": "input",
                   "cls": "switch is-warning is-small is-rounded",
                   "rect": [
-                   965,
-                   1146,
+                   955,
+                   1171,
                    13,
                    13
                   ],
@@ -8903,8 +8924,8 @@
                 "tag": "label",
                 "cls": "label journal-title",
                 "rect": [
-                 423,
-                 1242,
+                 433,
+                 1266,
                  95,
                  19
                 ],
@@ -8924,8 +8945,8 @@
                 "tag": "button",
                 "cls": "button is-rounded is-primary centy-tooltip",
                 "rect": [
-                 934,
-                 1235,
+                 924,
+                 1260,
                  48,
                  40
                 ],
@@ -8957,8 +8978,8 @@
                 "tag": "button",
                 "cls": "button is-rounded is-primary centy-tooltip",
                 "rect": [
-                 988,
-                 1235,
+                 978,
+                 1260,
                  48,
                  40
                 ],
@@ -8999,7 +9020,7 @@
            1053,
            140,
            340,
-           1200
+           1211
           ],
           "style": {
            "display": "block",
@@ -9012,12 +9033,33 @@
           "control": null,
           "children": [
            {
+            "tag": "label",
+            "cls": "label is-size-7",
+            "rect": [
+             1071,
+             156,
+             304,
+             14
+            ],
+            "style": {
+             "display": "block",
+             "margin": "0px 0px 3.2px",
+             "color": "rgb(50, 115, 220)",
+             "fontSize": "12px",
+             "fontWeight": "700",
+             "fontFamily": "Avenir"
+            },
+            "label": "Curves",
+            "control": null,
+            "children": []
+           },
+           {
             "tag": "div",
             "cls": "level is-mobile",
             "rect": [
-             1061,
-             148,
-             324,
+             1071,
+             173,
+             304,
              40
             ],
             "style": {
@@ -9037,9 +9079,9 @@
               "tag": "div",
               "cls": "level-item",
               "rect": [
-               1061,
-               159,
-               82,
+               1071,
+               183,
+               77,
                19
               ],
               "style": {
@@ -9059,8 +9101,8 @@
                 "tag": "label",
                 "cls": "label",
                 "rect": [
-                 1070,
-                 159,
+                 1078,
+                 183,
                  63,
                  19
                 ],
@@ -9081,9 +9123,9 @@
               "tag": "div",
               "cls": "level-item",
               "rect": [
-               1155,
-               148,
-               67,
+               1160,
+               173,
+               62,
                40
               ],
               "style": {
@@ -9103,8 +9145,8 @@
                 "tag": "button",
                 "cls": "button is-rounded is-info",
                 "rect": [
-                 1164,
-                 148,
+                 1167,
+                 173,
                  48,
                  40
                 ],
@@ -9139,8 +9181,8 @@
               "cls": "level-item",
               "rect": [
                1234,
-               159,
-               73,
+               183,
+               68,
                19
               ],
               "style": {
@@ -9160,8 +9202,8 @@
                 "tag": "label",
                 "cls": "label",
                 "rect": [
-                 1243,
-                 159,
+                 1241,
+                 183,
                  54,
                  19
                 ],
@@ -9182,9 +9224,9 @@
               "tag": "div",
               "cls": "level-item",
               "rect": [
-               1318,
-               148,
-               67,
+               1313,
+               173,
+               62,
                40
               ],
               "style": {
@@ -9203,8 +9245,8 @@
                 "tag": "button",
                 "cls": "button is-rounded is-info",
                 "rect": [
-                 1328,
-                 148,
+                 1320,
+                 173,
                  48,
                  40
                 ],
@@ -9240,9 +9282,9 @@
             "tag": "div",
             "cls": "tabs is-boxed",
             "rect": [
-             1061,
-             212,
-             324,
+             1071,
+             237,
+             304,
              42
             ],
             "style": {
@@ -9263,8 +9305,8 @@
               "tag": "li",
               "cls": "is-active",
               "rect": [
-               1061,
-               212,
+               1071,
+               237,
                122,
                41
               ],
@@ -9282,8 +9324,8 @@
               "tag": "li",
               "cls": "",
               "rect": [
-               1182,
-               212,
+               1192,
+               237,
                111,
                41
               ],
@@ -9303,9 +9345,9 @@
             "tag": "h1",
             "cls": "subtitle has-text-centered",
             "rect": [
-             1061,
-             278,
-             324,
+             1071,
+             303,
+             304,
              25
             ],
             "style": {
@@ -9323,10 +9365,10 @@
             "tag": "div",
             "cls": "columns is-multiline",
             "rect": [
-             1053,
-             666,
-             340,
-             160
+             1063,
+             651,
+             320,
+             200
             ],
             "style": {
              "display": "flex",
@@ -9344,8 +9386,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1053,
-               666,
+               1063,
+               651,
                70,
                40
               ],
@@ -9363,8 +9405,8 @@
                 "tag": "label",
                 "cls": "label",
                 "rect": [
-                 1061,
-                 674,
+                 1071,
+                 659,
                  54,
                  19
                 ],
@@ -9385,8 +9427,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1122,
-               666,
+               1132,
+               651,
                168,
                40
               ],
@@ -9404,8 +9446,8 @@
                 "tag": "div",
                 "cls": "level is-mobile",
                 "rect": [
-                 1130,
-                 674,
+                 1140,
+                 659,
                  152,
                  24
                 ],
@@ -9425,8 +9467,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1130,
-                   674,
+                   1140,
+                   659,
                    32,
                    24
                   ],
@@ -9448,8 +9490,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1174,
-                   677,
+                   1184,
+                   661,
                    69,
                    19
                   ],
@@ -9471,8 +9513,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1255,
-                   677,
+                   1265,
+                   661,
                    5,
                    19
                   ],
@@ -9494,8 +9536,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1272,
-                   677,
+                   1282,
+                   661,
                    10,
                    19
                   ],
@@ -9520,8 +9562,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1053,
-               706,
+               1063,
+               691,
                162,
                40
               ],
@@ -9539,8 +9581,8 @@
                 "tag": "div",
                 "cls": "level is-mobile",
                 "rect": [
-                 1061,
-                 714,
+                 1071,
+                 699,
                  146,
                  24
                 ],
@@ -9560,8 +9602,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1061,
-                   714,
+                   1071,
+                   699,
                    32,
                    24
                   ],
@@ -9583,8 +9625,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1105,
-                   717,
+                   1115,
+                   701,
                    62,
                    19
                   ],
@@ -9606,8 +9648,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1179,
-                   717,
+                   1189,
+                   701,
                    5,
                    19
                   ],
@@ -9629,8 +9671,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1197,
-                   717,
+                   1207,
+                   701,
                    10,
                    19
                   ],
@@ -9655,8 +9697,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1215,
-               706,
+               1063,
+               731,
                167,
                40
               ],
@@ -9674,8 +9716,8 @@
                 "tag": "div",
                 "cls": "level is-mobile",
                 "rect": [
-                 1223,
-                 714,
+                 1071,
+                 739,
                  151,
                  24
                 ],
@@ -9695,8 +9737,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1223,
-                   714,
+                   1071,
+                   739,
                    32,
                    24
                   ],
@@ -9718,8 +9760,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1267,
-                   717,
+                   1115,
+                   741,
                    68,
                    19
                   ],
@@ -9741,8 +9783,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1347,
-                   717,
+                   1195,
+                   741,
                    5,
                    19
                   ],
@@ -9764,8 +9806,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1364,
-                   717,
+                   1212,
+                   741,
                    10,
                    19
                   ],
@@ -9790,8 +9832,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1053,
-               746,
+               1063,
+               771,
                161,
                40
               ],
@@ -9809,8 +9851,8 @@
                 "tag": "div",
                 "cls": "level is-mobile",
                 "rect": [
-                 1061,
-                 754,
+                 1071,
+                 779,
                  145,
                  24
                 ],
@@ -9830,8 +9872,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1061,
-                   754,
+                   1071,
+                   779,
                    32,
                    24
                   ],
@@ -9853,8 +9895,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1105,
-                   757,
+                   1115,
+                   781,
                    62,
                    19
                   ],
@@ -9876,8 +9918,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1179,
-                   757,
+                   1189,
+                   781,
                    5,
                    19
                   ],
@@ -9899,8 +9941,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1196,
-                   757,
+                   1206,
+                   781,
                    10,
                    19
                   ],
@@ -9925,8 +9967,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1214,
-               746,
+               1224,
+               771,
                154,
                40
               ],
@@ -9944,8 +9986,8 @@
                 "tag": "div",
                 "cls": "level is-mobile",
                 "rect": [
-                 1222,
-                 754,
+                 1232,
+                 779,
                  138,
                  24
                 ],
@@ -9965,8 +10007,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1222,
-                   754,
+                   1232,
+                   779,
                    32,
                    24
                   ],
@@ -9988,8 +10030,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1266,
-                   757,
+                   1276,
+                   781,
                    55,
                    19
                   ],
@@ -10011,8 +10053,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1333,
-                   757,
+                   1343,
+                   781,
                    5,
                    19
                   ],
@@ -10034,8 +10076,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1350,
-                   757,
+                   1360,
+                   781,
                    10,
                    19
                   ],
@@ -10060,8 +10102,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1053,
-               786,
+               1063,
+               811,
                129,
                40
               ],
@@ -10079,8 +10121,8 @@
                 "tag": "div",
                 "cls": "level is-mobile",
                 "rect": [
-                 1061,
-                 794,
+                 1071,
+                 819,
                  113,
                  24
                 ],
@@ -10100,8 +10142,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1061,
-                   794,
+                   1071,
+                   819,
                    32,
                    24
                   ],
@@ -10123,8 +10165,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1105,
-                   797,
+                   1115,
+                   821,
                    30,
                    19
                   ],
@@ -10146,8 +10188,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1147,
-                   797,
+                   1157,
+                   821,
                    5,
                    19
                   ],
@@ -10169,8 +10211,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1164,
-                   797,
+                   1174,
+                   821,
                    10,
                    19
                   ],
@@ -10197,9 +10239,9 @@
             "tag": "h1",
             "cls": "subtitle has-text-centered",
             "rect": [
-             1061,
-             818,
-             324,
+             1071,
+             843,
+             304,
              25
             ],
             "style": {
@@ -10217,9 +10259,9 @@
             "tag": "div",
             "cls": "columns is-multiline",
             "rect": [
-             1053,
-             1326,
-             340,
+             1063,
+             1351,
+             320,
              40
             ],
             "style": {
@@ -10238,8 +10280,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1053,
-               1326,
+               1063,
+               1351,
                70,
                40
               ],
@@ -10257,8 +10299,8 @@
                 "tag": "label",
                 "cls": "label",
                 "rect": [
-                 1061,
-                 1334,
+                 1071,
+                 1359,
                  54,
                  19
                 ],
@@ -10279,8 +10321,8 @@
               "tag": "div",
               "cls": "column is-narrow",
               "rect": [
-               1122,
-               1326,
+               1132,
+               1351,
                144,
                40
               ],
@@ -10298,8 +10340,8 @@
                 "tag": "div",
                 "cls": "level is-mobile",
                 "rect": [
-                 1130,
-                 1334,
+                 1140,
+                 1359,
                  128,
                  24
                 ],
@@ -10319,8 +10361,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1130,
-                   1334,
+                   1140,
+                   1359,
                    32,
                    24
                   ],
@@ -10342,8 +10384,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1174,
-                   1337,
+                   1184,
+                   1361,
                    44,
                    19
                   ],
@@ -10365,8 +10407,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1231,
-                   1337,
+                   1241,
+                   1361,
                    5,
                    19
                   ],
@@ -10388,8 +10430,8 @@
                   "tag": "div",
                   "cls": "level-item",
                   "rect": [
-                   1248,
-                   1337,
+                   1258,
+                   1361,
                    10,
                    19
                   ],
